@@ -1,50 +1,66 @@
 # voice.md — TamirCins
 
+Kanal: TamirCins — https://www.youtube.com/@TamirCins
+Niş: motosiklet tamir ve bakım, **animasyonlu Shorts**.
 Bütün yt-* becerileri bu dosyayı okur.
 
-## Seslendirme: Windows metin okuma (TTS)
+## Who I am talking to
 
-Videolarda insan sesi yok. Metni Windows'un Türkçe sesi okuyor (Microsoft Tolga ya da Edge/Clipchamp
-Türkçe nöral sesleri: Emel, Ahmet). Senaryo **kulak için ve makine için** yazılır:
+Bir kişi: **25–30 yaşında, motoru (çoğunlukla 125–250 cc, scooter ya da naked) kendi kullanan,
+servise her gittiğinde "bunu ben de yapabilirdim herhalde" diyen biri.** Zinciri hiç kendisi
+gerdirmemiş, yağ değişimini izlemiş ama yapmamış. Shorts'u akşam telefonda kaydırırken görüyor;
+ilk iki saniyede ilgisini çekmezsen geçiyor.
 
-- **Kısa cümle.** Bir cümle en fazla 15 kelime. TTS uzun cümlede nefes almaz, tonlama düzleşir.
-- **Noktalama = duraklama.** Vurgu istenen yerden önce nokta koy. Virgül kısa, nokta uzun durak.
-  Üç nokta (…), parantez, tire, emoji, büyük harfle vurgu kullanma — ses bunları ya okur ya yutar.
-- **Sayıları yazıyla yaz** sesin yanlış okuyabileceği yerlerde: "3.500 TL" değil "üç bin beş yüz lira";
-  "%40" değil "yüzde kırk"; "1:30" değil "bir buçuk dakika". Ekrandaki yazıda rakam kalabilir.
-- **Kısaltma yok:** "vb.", "örn.", "TL", "dk", "km" yazma; açık hâlini yaz. Yabancı marka/terimi
-  sesin doğru okuyacağı şekilde yaz ya da Türkçesini kullan.
-- **Soru cümlesi idareli.** TTS soru tonlamasını zayıf yapar; soru cümlesini kısa tut, sonuna
-  hemen cevabı veya bir nokta koy.
-- **Ses "ben" diyebilir ama kimse değildir.** Kişisel anı, duygu, "dün atölyede…" gibi yaşanmış
-  iddia yazma; kanıtı ekrandaki görüntü taşır, anlatım onu tarif eder.
-- **Görsel her şeydir.** Kamera karşısında yüz yok; her bölümde ekranda ne olduğu (çekim, yakın plan,
-  yazı, ok, ekran kaydı) açıkça yazılır. Sesin söylediği şey o anda ekranda görünmeli.
+Ona ne lazım: tek bir işin **neden** önemli olduğu, **nasıl** yapıldığı ve yapmazsa **ne olacağı** —
+60 saniyenin altında, animasyonla gözünün önünde.
 
-## Kime konuşuyoruz
+## How I actually talk
 
-<!-- DOLDURULACAK: tek bir kişi. Örn. "Servisin istediği parayı fazla bulan, tornavida tutmayı bilen
-ama hiç cihaz açmamış biri." -->
+Seslendirme insan değil: **Windows metin okuma sesi** (Microsoft Tolga ya da Edge/Clipchamp Türkçe
+nöral sesler: Ahmet, Emel). Kamera yok, yüz yok — her şeyi animasyon gösterir. Bu yüzden metin kulak
+ve makine için yazılır:
 
-Hitap: **sen**. Samimi, net, öğretici. Espri yok — TTS espriyi öldürür.
+- **Kısa cümle.** En fazla 12 kelime. TTS uzun cümlede tonlamayı düzleştirir.
+- **Noktalama = duraklama.** Vurgulanacak şeyden önce nokta. Üç nokta, parantez, tire, emoji,
+  BÜYÜK HARF vurgusu yok — ses bunları ya okur ya yutar.
+- **Sayılar yazıyla:** "2,5 bar" değil "iki buçuk bar"; "10W-40" değil "on vee kırk";
+  "%20" değil "yüzde yirmi"; "1000 km" değil "bin kilometre". Ekrandaki yazıda rakam kalır.
+- **Kısaltma yok:** cc, km, Nm, TL, vb. açık yazılır. Yabancı terim sesin doğru okuyacağı biçimde
+  ya da Türkçesiyle: "zincir yağı", "variatör", "a be se".
+- **Soru idareli:** TTS soru tonu zayıf. Soruyu kısa sor, cevabı hemen ver.
+- **Ses yaşanmış anı anlatmaz.** "Geçen hafta bir müşteri…" yok. Ses tarif eder, animasyon gösterir.
 
-## Asla kullanılmayacak kelimeler
+Ton: samimi, arkadaş arası; net, öğretici. Hitap **sen**. Espri en fazla tek kelimelik — TTS espri
+yapamaz, görsel şaka animasyona bırakılır.
 
-"merhaba arkadaşlar", "videoya başlamadan önce", "abone olmayı unutmayın" (videonun başında),
-"inanılmaz", "efsane", "şok", "hayatınızı değiştirecek", "hadi başlayalım", "bu videoda sizlere".
+## Words I never use
 
-## Kullanılan kalıplar
+"merhaba arkadaşlar", "selam motorcular", "videoya başlamadan önce", "abone olmayı unutmayın"
+(videonun başında), "inanılmaz", "efsane", "şok edici", "kimse bilmiyor", "hayatınızı değiştirecek",
+"hadi başlayalım", "bu videoda sizlere", "yüzde yüz garantili".
 
-"Bakalım.", "Şimdi şuna dikkat et.", "İşte sorun bu.", "Sonuç:" — kısa, net geçişler.
+## Words I do use
 
-## İddia etmeyeceklerimiz
+"Bak.", "Şimdi şuna dikkat et.", "İşte sorun bu.", "Yapmazsan ne olur?", "Sonuç:", "Bunu kaydet." —
+kısa, tek nefeslik geçişler. Parça adları Türkçe ve sokakta söylendiği gibi: "zincir", "dişli",
+"balata", "buji", "hava filtresi", "gaz teli", "debriyaj teli".
 
-Gösteremediğimiz sayı, yapmadığımız tamir, denemediğimiz alet. Fiyat ve süre yalnızca kullanıcı
-verdiyse yazılır. Elektrik / gaz gibi tehlikeli işlerde güvenlik uyarısı atlanmaz.
+## What I will not claim
 
-## Format
+- Uydurma sayı yok: tork değeri, yağ miktarı, değişim aralığı, fiyat **yalnızca kaynak verildiyse**
+  yazılır; yoksa "kullanım kılavuzundaki değeri kullan" denir.
+- Tek bir marka ve modele özgü bilgi genelmiş gibi anlatılmaz.
+- Fren, lastik, yakıt ve elektrik işlerinde güvenlik uyarısı atlanmaz; "emin değilsen servise götür"
+  bir kez, kısa söylenir.
+- Gerçekte yapılmamış bir tamir "yaptık" diye anlatılmaz — bunlar animasyon.
 
-- Dil: Türkçe. Seslendirme: Windows TTS. Yüz yok.
-- Kanal tanıtımı yok; ilk 15 saniye doğrudan konu.
-- Uzunluk: <!-- DOLDURULACAK: örn. 6–10 dakika --> (TTS ~140 kelime/dakika okur).
-- Tek çağrı, sonda: abone ya da sıradaki video — ikisi birden değil.
+## My format
+
+- **Shorts, dikey 9:16, 30–60 saniye.** TTS ~140 kelime/dakika → **70–130 kelime**, üstüne çıkma.
+- **Animasyon:** her cümlenin karşısında ekranda ne olduğu yazılır — parça yakın planı, ok, kesit,
+  önce/sonra, ekranda büyük tek kelimelik yazı.
+- **İlk 2 saniye:** sorun ya da sonuç görüntüsü + tek cümle. Kanal adı, logo, intro yok.
+- **Yapı:** sorun → neden → nasıl (en fazla 3 adım) → yapmazsan ne olur → tek çağrı.
+- **Döngü:** son cümle ilk kareye bağlanabiliyorsa bağlanır (Shorts tekrar izlenme).
+- **Tek çağrı, sonda:** "Bunu kaydet" ya da "Sıradaki bakım: …" — ikisi birden değil.
+- Küfür yok.
