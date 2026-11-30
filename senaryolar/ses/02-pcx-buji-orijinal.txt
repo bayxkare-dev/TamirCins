@@ -1,9 +1,0 @@
-s1|Motorun zor çalışıyor ya da tekliyorsa, bujiye bak. Honda PCX'te kontrol edip değiştirmeyi göstereyim.
-s2|Gerekenler: buji anahtarı, kılavuzdaki yeni buji, sentil ve fırça.
-s3|Motor soğuk, kontak kapalı olsun. Bujiye kılavuzdaki bakım kapağından ulaşırsın.
-s4|Başlığı kablodan değil, kendisinden tutup çek. Etrafını fırçala, deliğe toz kaçmasın.
-s5|Buji anahtarını tam oturt, saat yönünün tersine çevirerek sök.
-s6|Uca bak: açık kahverengi normal. Kurum ya da aşınma varsa değiştir.
-s7|Yeni bujinin tırnak aralığını sentille kontrol et. Değer kılavuzda.
-s8|Önce elle başlat ki çapraz dişe girmesin. Sonra kılavuzdaki torkla sık, başlığı tak.
-s9|Çalıştır, rölanti düzgünse iş tamam. Başka hangi bakımı çekeyim? Yorumlara yaz, kanala da abone ol.
