@@ -46,4 +46,34 @@ Böylece baharda marşa bastığında tık tık değil, bunu duyarsın.
 
 - [ ] Lityum akü notu: şarj cihazı lityumla uyumlu olmalı - açıklamaya ya da sabitlenmiş yoruma ekle.
 - [ ] Senaryoda sayı yok (akım, boşalma süresi, donma sıcaklığı); eklenecekse kaynağı olsun.
-- [ ] Açıklama ve etiketler (`/yt-seo`).
+- [x] Açıklama ve etiketler (`/yt-seo`) - aşağıda.
+
+## Açıklama (kopyala-yapıştır)
+
+```
+Motosikletini kışın bırakıyorsan akü dururken bile boşalır; baharda marşa bastığında sadece tık tık duyarsın.
+Motor aküsü bitmesin diye iki yol: kutup başını sökmek ya da akıllı akü bakım şarj cihazı bağlamak.
+
+⚠️ Lityum akü kullanıyorsan şarj cihazının lityumla uyumlu olduğundan emin ol.
+🔧 Söküm sırası: önce eksi (-), takarken önce artı (+).
+
+Motosiklet tamiri ve bakımını kısa animasyonlarla anlatıyoruz.
+
+#motosiklet #akü #Shorts
+```
+
+## Etiketler (kopyala-yapıştır)
+
+```
+motosiklet akü, motor aküsü, motosiklet akü kışın, motor aküsü bitiyor, akü şarj cihazı, akıllı şarj cihazı, akü bakım şarjı, motosiklet kış bakımı, motoru kışa hazırlama, motorsiklet akü, motosiklet aku, akü kutup başı sökme, marş basmıyor, tık tık sesi, TamirCins
+```
+
+## Sorgu testi
+
+| Sorgu | Başlıkta | Açıklamanın ilk 2 satırında |
+|---|---|---|
+| motosiklet akü kışın | motor, kış, akü | motosiklet, kışın, akü |
+| motor aküsü bitiyor | motor, akü | motor aküsü, bitmesin |
+| motosiklet akü şarj cihazı | akü | motosiklet, akü, şarj cihazı |
+
+Başlıkta "şarj cihazı" yok; bu sorgu açıklamaya dayanıyor. Shorts'ta asıl trafik aramadan değil akıştan geldiği için başlık değiştirilmedi.
