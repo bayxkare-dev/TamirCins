@@ -22,3 +22,17 @@ Akün şu an ölüyor olabilir. On saniyede kontrol edebilirsin. Nasıl mı?
 
 Voltaj değerleri (12,6 / 12,4 / 12,0 V) 12 voltluk kurşun-asit ve AGM aküler için genel
 başvuru değerleridir; lityum akülerde farklıdır. Kendi kaynağınla doğrula.
+
+## Yükleme metni
+
+**Başlık:** Yeni akü almadan önce 1 kontrol #shorts
+
+**Açıklama:**
+Marşa basınca tık tık sesi geliyor ve motor çalışmıyorsa akü her zaman ölmüş değildir.
+1) Kutup başlarını kontrol et: gevşeklik ve beyaz oksit.
+2) Multimetreyle ölç (motor kapalı): 12,6 V ve üstü dolu, 12,4 V civarı şarj ister, 12,0 V altı iyice boşalmış.
+3) Akıllı şarj cihazıyla doldur, 1 gün sonra tekrar ölç. Şarjı tutmuyorsa değiştir.
+Sökerken önce eksi, takarken önce artı.
+Değerler 12 V kurşun-asit / AGM aküler içindir; lityum akülerde kullanım kılavuzuna bak.
+
+#motosiklet #motorbakım #akü #shorts
