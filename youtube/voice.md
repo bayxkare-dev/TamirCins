@@ -1,33 +1,50 @@
-# voice.md
+# voice.md — TamirCins
 
-Copy this to `~/.claude/youtube/voice.md` and fill it in. Every skill in this pack reads it. Ten
-minutes here is worth more than any prompt you will ever write, because on YouTube you have to say
-the words out loud and a script in the wrong voice is unreadable on camera.
+Bütün yt-* becerileri bu dosyayı okur.
 
-## Who I am talking to
+## Seslendirme: Windows metin okuma (TTS)
 
-One person. Name them properly - not "creators", but "someone with under a thousand subs who has
-made nine videos and cannot work out why none of them break 400 views".
+Videolarda insan sesi yok. Metni Windows'un Türkçe sesi okuyor (Microsoft Tolga ya da Edge/Clipchamp
+Türkçe nöral sesleri: Emel, Ahmet). Senaryo **kulak için ve makine için** yazılır:
 
-## How I actually talk
+- **Kısa cümle.** Bir cümle en fazla 15 kelime. TTS uzun cümlede nefes almaz, tonlama düzleşir.
+- **Noktalama = duraklama.** Vurgu istenen yerden önce nokta koy. Virgül kısa, nokta uzun durak.
+  Üç nokta (…), parantez, tire, emoji, büyük harfle vurgu kullanma — ses bunları ya okur ya yutar.
+- **Sayıları yazıyla yaz** sesin yanlış okuyabileceği yerlerde: "3.500 TL" değil "üç bin beş yüz lira";
+  "%40" değil "yüzde kırk"; "1:30" değil "bir buçuk dakika". Ekrandaki yazıda rakam kalabilir.
+- **Kısaltma yok:** "vb.", "örn.", "TL", "dk", "km" yazma; açık hâlini yaz. Yabancı marka/terimi
+  sesin doğru okuyacağı şekilde yaz ya da Türkçesini kullan.
+- **Soru cümlesi idareli.** TTS soru tonlamasını zayıf yapar; soru cümlesini kısa tut, sonuna
+  hemen cevabı veya bir nokta koy.
+- **Ses "ben" diyebilir ama kimse değildir.** Kişisel anı, duygu, "dün atölyede…" gibi yaşanmış
+  iddia yazma; kanıtı ekrandaki görüntü taşır, anlatım onu tarif eder.
+- **Görsel her şeydir.** Kamera karşısında yüz yok; her bölümde ekranda ne olduğu (çekim, yakın plan,
+  yazı, ok, ekran kaydı) açıkça yazılır. Sesin söylediği şey o anda ekranda görünmeli.
 
-Paste the transcript of your best-performing video here, or three of them. Not what you wish you
-sounded like.
+## Kime konuşuyoruz
 
-## Words I never use
+<!-- DOLDURULACAK: tek bir kişi. Örn. "Servisin istediği parayı fazla bulan, tornavida tutmayı bilen
+ama hiç cihaz açmamış biri." -->
 
-The ones that are not mine. Be specific: "unlock", "game-changer", "dive in", "let's get into it".
+Hitap: **sen**. Samimi, net, öğretici. Espri yok — TTS espriyi öldürür.
 
-## Words I do use
+## Asla kullanılmayacak kelimeler
 
-Your tics. The phrases that are yours. Keep them.
+"merhaba arkadaşlar", "videoya başlamadan önce", "abone olmayı unutmayın" (videonun başında),
+"inanılmaz", "efsane", "şok", "hayatınızı değiştirecek", "hadi başlayalım", "bu videoda sizlere".
 
-## What I will not claim
+## Kullanılan kalıplar
 
-Numbers I cannot show, results that are not mine, tools I have not used. Write them down so the
-skills refuse them for you instead of you catching it in the edit.
+"Bakalım.", "Şimdi şuna dikkat et.", "İşte sorun bu.", "Sonuç:" — kısa, net geçişler.
 
-## My format
+## İddia etmeyeceklerimiz
 
-Length, how a video opens, whether there is an intro, whether you swear, whether you appear on
-camera, what the desk looks like.
+Gösteremediğimiz sayı, yapmadığımız tamir, denemediğimiz alet. Fiyat ve süre yalnızca kullanıcı
+verdiyse yazılır. Elektrik / gaz gibi tehlikeli işlerde güvenlik uyarısı atlanmaz.
+
+## Format
+
+- Dil: Türkçe. Seslendirme: Windows TTS. Yüz yok.
+- Kanal tanıtımı yok; ilk 15 saniye doğrudan konu.
+- Uzunluk: <!-- DOLDURULACAK: örn. 6–10 dakika --> (TTS ~140 kelime/dakika okur).
+- Tek çağrı, sonda: abone ya da sıradaki video — ikisi birden değil.
