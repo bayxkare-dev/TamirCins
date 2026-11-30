@@ -1,49 +1,57 @@
 ---
 name: yt-package
 description: >-
-  Write and lint the title and thumbnail for a YouTube video as one pairing,
-  checking truncation, duplication and vagueness before publish. Use for
-  "title ideas", "what should I call this", "thumbnail text", "my CTR is
-  bad", packaging, or any request to rename or repackage an existing video.
+  Bir YouTube videosunun başlığını ve kapak görselini tek bir eşleşme olarak
+  yaz ve denetle; yayından önce kesilme, tekrar ve muğlaklığı kontrol eder.
+  "Başlık fikirleri", "bunun adı ne olsun", "kapak yazısı", "thumbnail",
+  "tıklanma oranım düşük", paketleme ya da mevcut bir videoyu yeniden
+  adlandırma isteklerinde kullan.
 ---
 
 # yt-package
 
-The title and the thumbnail are ONE unit. Writing them separately is why most packaging fails: the
-thumbnail repeats the title, and half the click surface says the same thing twice.
+Başlık ve kapak görseli TEK birimdir. Bunları ayrı ayrı yazmak, paketlemenin çoğunlukla neden
+başarısız olduğunun sebebidir: kapak başlığı tekrarlar ve tıklama yüzeyinin yarısı aynı şeyi iki
+kez söyler.
 
 ```bash
-python3 title.py --title "..." --thumb "AI RAN IT"
-python3 title.py titles.txt            # one per line, ranked
+python3 title.py --title "..." --thumb "YAPAY ZEKA YÖNETTİ"
+python3 title.py basliklar.txt         # satır başına bir başlık, sıralı
 ```
 
-## Before you write
+## Dil
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
-2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+Tüm çıktı Türkçedir: başlıklar, kapak yazıları, kapak brifi ve kullanıcıyla konuşma. Türkçe
+karakterleri (ç, ğ, ı, İ, ö, ş, ü) doğru kullan; büyük harfli kapak yazısında "i" → "İ" olur.
 
-## Rules the tool enforces, and why
+## Yazmadan önce
 
-- **60 characters** is where desktop search truncates, **40** is a mobile home feed. Both are
-  reported because they fail differently: a desktop cut loses the tail, a mobile cut can lose the
-  subject.
-- **The thumbnail must not repeat the title.** Different words, same promise.
-- **Three words maximum on the thumbnail.** At feed size a fourth word is a grey smear.
-- **A number, a name or a date** beats every adjective available to you.
-- **Two all-caps words is the ceiling** before a title reads as spam.
+1. Ses profilini oku: önce projedeki `.claude/youtube/voice.md`, yoksa `~/.claude/youtube/voice.md`.
+   Bu, kullanıcının ses profilidir: kamerada nasıl konuştuğu, asla kullanmadığı kelimeler, kime
+   konuştuğu, neyi iddia etmeyeceği. Dosya yoksa **kendi videolarından üçünü** iste, oku ya da
+   transkriptini çıkar, sesini çıkar ve dosyayı projedeki `.claude/youtube/voice.md` yoluna yaz
+   (şablon: `.claude/youtube/voice.template.md`).
+2. Asla bir sayı, sonuç ya da kaynak uydurma. Bir rakam başlığı güçlendirecekse ve elinde yoksa,
+   iste ya da rakamsız yaz.
 
-## Write ten, keep two
+## Aracın uyguladığı kurallar ve nedenleri
 
-Generate ten titles, run them all through `title.py`, show the user the top three with their scores
-and the specific issue on each. For the winner, write the thumbnail brief: the expression, the
-framing, the three words, and what the background has to do to hold contrast at feed size.
+- **60 karakter** masaüstü aramanın kestiği yer, **40** mobil ana akış. İkisi de raporlanır çünkü
+  farklı başarısız olurlar: masaüstü kesmesi kuyruğu, mobil kesme konuyu kaybettirebilir. Türkçe
+  kelimeler uzundur; konuyu ilk 40 karaktere sığdırmaya özen göster.
+- **Kapak başlığı tekrarlamamalı.** Farklı kelimeler, aynı vaat. Araç kaba bir kök
+  karşılaştırması yapar, yani "videoyu" ile "video" da tekrar sayılır.
+- **Kapakta en fazla üç kelime.** Akış boyutunda dördüncü kelime gri bir lekedir.
+- **Bir sayı, bir isim ya da bir tarih**, elindeki her sıfatı yener.
+- **En fazla iki tamamı büyük harfli kelime**; ötesi spam gibi okunur.
 
-## The gate
+## On yaz, ikisini tut
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+On başlık üret, hepsini `title.py`'den geçir, kullanıcıya en iyi üçünü puanları ve her birindeki
+belirli sorunla birlikte göster. Kazanan için kapak brifini yaz: yüz ifadesi, kadraj, üç kelime ve
+arka planın akış boyutunda kontrastı korumak için ne yapması gerektiği.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

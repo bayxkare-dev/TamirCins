@@ -1,58 +1,68 @@
 ---
 name: yt-script
 description: >-
-  Write a YouTube video script from a raw idea - hook options off 21
-  formulas, scored, then the full spoken script with the retention beats
-  marked. Use whenever the user wants a video script, a hook, an opening
-  line, "what should I say", "write my next video", or is about to record
-  and does not have the first fifteen seconds yet.
+  Ham bir fikirden YouTube video senaryosu yaz - 21 formülden kanca seçenekleri,
+  puanlanmış, ardından izleyici tutma noktaları işaretli tam konuşma metni.
+  Kullanıcı video senaryosu, kanca, açılış cümlesi, "ne söyleyeyim", "sonraki
+  videomu yaz" istediğinde ya da çekime girmek üzereyken ilk 15 saniyesi hazır
+  olmadığında kullan.
 ---
 
 # yt-script
 
-One idea into a script somebody finishes.
+Bir fikirden, izleyicinin sonuna kadar izlediği bir senaryoya.
 
-Two tools live in this folder and both actually run. Use them. Do not eyeball the hook.
+Bu klasördeki iki araç gerçekten çalışır. Onları kullan. Kancayı gözle tartma.
 
 ```bash
-python3 hookscore.py hooks.txt              # rank your hook options
-python3 hookscore.py --hook "one line"      # score a single one
+python3 hookscore.py kancalar.txt           # kanca seçeneklerini sırala
+python3 hookscore.py --hook "tek satır"     # tek bir kancayı puanla
 ```
 
-## Before you write
+## Dil
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
-2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+Tüm çıktı Türkçedir: senaryo, kancalar, ekran notları, açıklamalar ve kullanıcıyla konuşma. Ses
+dosyası aksini söylemedikçe izleyiciye "sen" diye hitap et. Doğal, konuşulan Türkçe yaz; çeviri
+kokan kalıplardan ("hadi içine dalalım", "oyunun kurallarını değiştiren") kaçın.
 
-## The shape
+## Yazmadan önce
 
-**The first 15 seconds is the whole job.** It does three things or the video leaks: confirm the
-click the title promised, open a question the viewer cannot close, and prove the payoff exists.
+1. Ses profilini oku: önce projedeki `.claude/youtube/voice.md`, yoksa `~/.claude/youtube/voice.md`.
+   Bu, kullanıcının ses profilidir: kamerada nasıl konuştuğu, asla kullanmadığı kelimeler, kime
+   konuştuğu, neyi iddia etmeyeceği. Dosya yoksa **kendi videolarından üçünü** iste, oku ya da
+   transkriptini çıkar, sesini çıkar ve dosyayı projedeki `.claude/youtube/voice.md` yoluna yaz
+   (şablon: `.claude/youtube/voice.template.md`). Yanlış seste yazılmış senaryo hiç senaryo
+   olmamasından kötüdür, çünkü kullanıcı onu yüksek sesle okumak zorundadır.
+2. Asla bir sayı, sonuç ya da kaynak uydurma. Bir rakam cümleyi güçlendirecekse ve elinde yoksa,
+   iste ya da cümleyi rakamsız yaz.
 
-1. **Hook.** Write FIVE against [the 21 formulas](hooks.json), run them through `hookscore.py`,
-   keep the top two, and show the user both with their scores. Never hand over one hook.
-2. **The turn** (0:15-0:45). Say what the video is going to do, in one sentence, and start doing it.
-   No channel intro, no "before we get started", no subscribe pitch. Those are the single most
-   common cause of the 0:30 cliff.
-3. **The body.** One idea per beat. Mark each beat with what is ON SCREEN, not just what is said -
-   a talking head with nothing to look at is a podcast.
-4. **The payoff.** Deliver the thing the hook promised, explicitly, and say that you are delivering
-   it: "that is the prompt, it is in the description".
-5. **The close.** One ask. Not three.
+## Yapı
 
-## What to hand back
+**İlk 15 saniye işin tamamıdır.** Üç şey yapar, yoksa video izleyici kaçırır: başlığın vaat
+ettiği tıklamayı doğrular, izleyicinin kapatamayacağı bir soru açar ve ödülün var olduğunu kanıtlar.
 
-- the two best hooks with their scored panels
-- the script, beat by beat, with `[ON SCREEN: ...]` on every beat
-- the runtime estimate at 150 words per minute
-- one line naming which formula the winning hook used and why it fits this idea
+1. **Kanca.** [21 formüle](hooks.json) göre BEŞ tane yaz, `hookscore.py`'den geçir, en iyi ikisini
+   tut ve ikisini de puanlarıyla kullanıcıya göster. Asla tek kanca teslim etme.
+2. **Dönüş** (0:15-0:45). Videonun ne yapacağını tek cümlede söyle ve yapmaya başla. Kanal
+   tanıtımı yok, "başlamadan önce" yok, abone ol çağrısı yok. Bunlar 0:30 uçurumunun en yaygın
+   tek sebebidir.
+3. **Gövde.** Her vuruşta tek fikir. Her vuruşu sadece söylenenle değil, EKRANDA ne olduğuyla
+   işaretle - bakacak bir şey olmayan konuşan kafa bir podcast'tir.
+4. **Ödül.** Kancanın vaat ettiği şeyi açıkça teslim et ve teslim ettiğini söyle: "prompt bu,
+   açıklamada duruyor".
+5. **Kapanış.** Tek bir çağrı. Üç değil.
 
-## The gate
+## Teslim edilecekler
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+- puan panelleriyle birlikte en iyi iki kanca
+- vuruş vuruş senaryo, her vuruşta `[EKRANDA: ...]`
+- dakikada 130 kelimeyle süre tahmini (Türkçe konuşma hızı)
+- kazanan kancanın hangi formülü kullandığını ve bu fikre neden uyduğunu söyleyen tek satır
+
+`hookscore.py` sezgisel bir araçtır: Türkçe ekleri kelime listeleriyle yakalar ve bazen yanılır
+(örneğin "videoların" ile "açanların" ekini ayıramaz). Puanı bir kontrol olarak kullan, hüküm olarak değil.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

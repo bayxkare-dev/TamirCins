@@ -1,39 +1,45 @@
 ---
 name: yt-edit
 description: >-
-  Turn a raw recording's transcript into an edit decision list - dead air,
-  filler cues and retakes, with timecodes. Use for "edit this", "cut the
-  dead space", "tighten this video", "I rambled", or any request to shorten
-  footage from a transcript.
+  Ham bir kaydın transkriptini kurgu karar listesine çevir - sessizlikler,
+  dolgu satırları ve tekrar çekimler, zaman koduyla. "Bunu kurgula", "boşlukları
+  kes", "videoyu sıkılaştır", "çok uzattım" ya da transkriptten görüntüyü
+  kısaltma isteklerinde kullan.
 ---
 
 # yt-edit
 
-An edit decision list from a timestamped transcript. It prints the cuts. You apply them.
+Zaman damgalı bir transkriptten kurgu karar listesi (EDL). Kesimleri yazdırır. Uygulayan sensin.
 
 ```bash
-python3 deadair.py transcript.srt              # srt, vtt or whisper json
-python3 deadair.py transcript.srt --floor 0.35 --json
+python3 deadair.py transkript.srt              # srt, vtt ya da whisper json
+python3 deadair.py transkript.srt --floor 0.35 --json
 ```
 
-No transcript yet? Ask for one, or produce one first - `whisper`, `faster-whisper`, or the caption
-track YouTube generates on an unlisted upload all work. Do not guess at timings.
+Henüz transkript yok mu? İste ya da önce bir tane üret - `whisper --language tr`,
+`faster-whisper` ya da liste dışı bir yüklemede YouTube'un oluşturduğu Türkçe altyazı işe yarar.
+Zamanlamaları tahmin etme.
 
-## What it finds
+## Dil
 
-- **DEAD** - gaps longer than the floor, trimmed from the MIDDLE so both sides keep a breath.
-  Cutting flush against speech is what makes a tightened take sound gasping.
-- **FILLER** - cues that are nothing but "um", "so yeah", "basically".
-- **REPEAT** - a sentence restarted. Compared against the last cue that was actually speech, not
-  the literal previous cue, because most retakes have an "um" between the two attempts.
+Tüm çıktı ve kullanıcıyla konuşma Türkçedir.
 
-## What it will not do
+## Ne bulur
 
-It does not touch media. It has no opinion about your B-roll. A 40% cut on the report is a 40% cut
-of SPEECH, and if the video has a long silent demo in it that number is wrong - check the report
-against the footage before you trust the runtime at the bottom.
+- **BOŞLUK** - eşikten uzun sessizlikler; iki taraf da nefes payı tutsun diye ORTADAN kırpılır.
+  Konuşmaya yapışık kesmek, sıkılaştırılmış çekimin nefes nefese duyulmasına yol açar.
+- **DOLGU** - sadece "ııı", "yani", "işte", "şey", "hani" gibi dolgulardan oluşan satırlar.
+- **TEKRAR** - yeniden başlanan cümle. Bir önceki satırla değil, gerçekten konuşma olan son
+  satırla karşılaştırılır, çünkü çoğu tekrar çekimin iki denemesi arasında bir "ıı" vardır. Türkçe
+  sondan eklemeli olduğu için ilk üç kelime karşılaştırılır.
 
-## The gate
+## Ne yapmaz
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+Medyaya dokunmaz. Ara görüntülerin hakkında fikri yoktur. Rapordaki %40'lık kesim KONUŞMANIN
+%40'ıdır; videoda uzun, sessiz bir demo varsa bu sayı yanlıştır - alttaki süreye güvenmeden önce
+raporu görüntüyle karşılaştır.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

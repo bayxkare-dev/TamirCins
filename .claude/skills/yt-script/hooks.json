@@ -1,267 +1,272 @@
 {
- "version": "1.0",
- "note": "21 hook formulas for YouTube. A YouTube hook is the first 15 seconds and it does three jobs: confirm the click the title promised, raise a question the viewer cannot close, and prove the payoff exists. A hook that only does the third is a summary and it leaks. Every formula here carries the shape, a worked example, the failure mode, and the patterns hookscore.py classifies transcribed speech against.",
+ "version": "1.0-tr",
+ "note": "YouTube için 21 kanca formülü. Bir YouTube kancası ilk 15 saniyedir ve üç iş yapar: başlığın vaat ettiği tıklamayı doğrular, izleyicinin kapatamayacağı bir soru açar ve ödülün var olduğunu kanıtlar. Sadece üçüncüsünü yapan kanca bir özettir ve izleyici kaçırır. Her formülde biçim, çalışılmış bir örnek, başarısız olduğu durum ve hookscore.py'nin Türkçe konuşmayı sınıflandırdığı kalıplar var. Kalıplar Türkçe küçük harfe çevrilmiş metne uygulanır.",
  "rules": [
-  "Confirm the title in the first sentence. A hook that ignores its own title is why people leave at 0:08.",
-  "One idea. A hook carrying two promises keeps neither.",
-  "Specific beats big. '400 to 200,000 in seven months' outperforms 'massive growth'.",
-  "Show the artifact inside 20 seconds if you promised one.",
-  "Never open with who you are. The subscribe pitch has not been earned yet."
+  "Başlığı ilk cümlede doğrula. Kendi başlığını görmezden gelen bir kanca, insanların 0:08'de çıkmasının sebebidir.",
+  "Tek fikir. İki vaat taşıyan kanca ikisini de tutamaz.",
+  "Spesifik olan büyük olanı yener. 'Yedi ayda 400'den 200.000'e', 'devasa büyüme'den iyi çalışır.",
+  "Bir şey göstermeyi vaat ettiysen 20 saniye içinde göster.",
+  "Asla kim olduğunla açma. Abone ol çağrısı henüz hak edilmedi."
  ],
  "hooks": [
   {
    "id": "the-statistic",
-   "name": "The Statistic",
-   "shape": "A number the viewer did not know, stated flat, then the consequence.",
-   "example": "97% of the people who start a channel quit before video 30. Here is what the other 3% do differently.",
-   "fails_when": "Dies if the number is vague or unverifiable. Say the source out loud.",
+   "name": "İstatistik",
+   "shape": "İzleyicinin bilmediği bir sayı, düz bir şekilde söylenir; ardından sonucu gelir.",
+   "example": "Kanal açanların %97'si 30. videodan önce bırakıyor. Geri kalan %3'ün farklı yaptığı şey şu.",
+   "fails_when": "Sayı muğlaksa ya da doğrulanamıyorsa ölür. Kaynağı yüksek sesle söyle.",
    "match": [
-    "\\b\\d+(\\.\\d+)?\\s?%",
-    "\\b\\d+ (out of|in) \\d+\\b",
-    "\\b\\d{2,}(,\\d{3})+\\b"
+    "\\b\\d+([.,]\\d+)?\\s?%|%\\s?\\d+",
+    "\\b\\d+ kişiden \\d+",
+    "\\b\\d{1,3}(\\.\\d{3})+\\b",
+    "\\bher \\d+ kişiden\\b"
    ]
   },
   {
    "id": "someone-elses-result",
-   "name": "Someone Else's Result",
-   "shape": "A named person's outcome, then the mechanism.",
-   "example": "This channel went from 400 subscribers to 200,000 in seven months on one format. I mapped it.",
-   "fails_when": "Do not invent the number. If you cannot name the channel, use a different formula.",
+   "name": "Başkasının Sonucu",
+   "shape": "Adı verilen birinin sonucu, ardından mekanizması.",
+   "example": "Bu kanal tek bir formatla yedi ayda 400 aboneden 200.000'e çıktı. Haritasını çıkardım.",
+   "fails_when": "Sayıyı uydurma. Kanalın adını veremiyorsan başka bir formül kullan.",
    "match": [
-    "\\bthis (channel|guy|creator|account)\\b",
-    "\\bwent from .* to\\b",
-    "\\bin (a|one|two|three|\\d+) (week|month|year)s?\\b"
+    "\\bbu (kanal|adam|kadın|hesap|üretici|youtuber)\\b",
+    "\\b\\d[\\d.]*'?\\s?\\w*den .*\\d[\\d.]*'?\\s?\\w*(e|a|ye|ya) (çıktı|ulaştı)",
+    "\\b(bir|iki|üç|\\d+) (hafta|ay|yıl)(da|ta)\\b"
    ]
   },
   {
    "id": "the-mistake",
-   "name": "The Mistake",
-   "shape": "Name the error the viewer is probably making right now.",
-   "example": "Your first 30 seconds are why nobody finishes your videos. It is not the topic.",
-   "fails_when": "Only works if the mistake is common and the viewer can check it in one second.",
+   "name": "Hata",
+   "shape": "İzleyicinin muhtemelen şu an yaptığı hatayı adlandır.",
+   "example": "Videolarını kimsenin bitirmemesinin sebebi ilk 30 saniyen. Konu değil.",
+   "fails_when": "Ancak hata yaygınsa ve izleyici bir saniyede kontrol edebiliyorsa işe yarar.",
    "match": [
-    "\\byou('re| are) (probably |still )?(doing|making)\\b",
-    "\\bthe (mistake|reason) (everyone|most people|nobody)\\b",
-    "\\bstop (doing )?\\b"
+    "\\b(muhtemelen |hâlâ |hala )?(yapıyorsun|yapıyorsunuz)\\b",
+    "\\b(herkesin|çoğu kişinin|kimsenin) (yaptığı|yapmadığı) (hata|şey)\\b",
+    "\\bhata(n|nız|sı)?\\b",
+    "\\b(bırak|vazgeç)\\b",
+    "\\b(sebebi|yüzünden) .*\\b(ilk|senin|kendi)\\b|\\b\\w+(ın|in|un|ün|n) (sebebi|yüzünden)\\b|\\bsebebi\\b.*\\bdeğil\\b"
    ]
   },
   {
    "id": "contrarian-flip",
-   "name": "Contrarian Flip",
-   "shape": "State the accepted advice, then reject it.",
-   "example": "Everyone says post daily. I posted once a week for a year and tripled the channel.",
-   "fails_when": "Needs evidence in the next 15 seconds or it reads as contrarian for its own sake.",
+   "name": "Ters Köşe",
+   "shape": "Kabul görmüş tavsiyeyi söyle, sonra reddet.",
+   "example": "Herkes her gün paylaş diyor. Bir yıl boyunca haftada bir paylaştım ve kanalı üçe katladım.",
+   "fails_when": "Sonraki 15 saniyede kanıt gerekir, yoksa sırf aykırı olmak için aykırı görünür.",
    "match": [
-    "\\beveryone (says|thinks|tells you)\\b",
-    "\\bis (actually )?wrong\\b",
-    "\\bnobody (tells|talks about)\\b"
+    "\\bherkes .*(diyor|söylüyor|sanıyor|düşünüyor)\\b",
+    "\\b(aslında )?yanlış\\b",
+    "\\bkimse(nin)? (söylemiyor|bahsetmiyor|anlatmıyor)\\b"
    ]
   },
   {
    "id": "the-reveal",
-   "name": "The Reveal",
-   "shape": "Promise a specific thing will be shown, then show it.",
-   "example": "I am going to show you the exact prompt, on screen, that wrote this video.",
-   "fails_when": "You have to actually show it, early. A reveal at 8:00 is a retention cliff at 1:00.",
+   "name": "İfşa",
+   "shape": "Belirli bir şeyin gösterileceğini vaat et, sonra göster.",
+   "example": "Bu videoyu yazan prompt'un tam halini sana ekranda göstereceğim.",
+   "fails_when": "Gerçekten, erkenden göstermen gerekir. 8:00'deki bir ifşa, 1:00'de bir izleyici uçurumudur.",
    "match": [
-    "\\bI('m| am) going to show you\\b",
-    "\\bhere('s| is) (the|exactly)\\b",
-    "\\bon screen\\b"
+    "\\b(sana|size) .*göstereceğim\\b",
+    "\\bişte (tam olarak|o|bu)\\b",
+    "\\bekranda\\b"
    ]
   },
   {
    "id": "the-superlative",
-   "name": "The Superlative",
-   "shape": "The single best/worst/fastest of a category.",
-   "example": "This is the fastest way to turn one long video into thirty Shorts.",
-   "fails_when": "Superlatives are cheap. Earn it by naming what it beat.",
+   "name": "Enüstünlük",
+   "shape": "Bir kategorinin en iyisi/en kötüsü/en hızlısı.",
+   "example": "Tek bir uzun videoyu otuz Shorts'a çevirmenin en hızlı yolu bu.",
+   "fails_when": "Enüstünlük ucuzdur. Neyi geçtiğini söyleyerek hak et.",
    "match": [
-    "\\bthe (best|worst|fastest|easiest|only)\\b",
-    "\\bnumber one\\b"
+    "\\ben (iyi|kötü|hızlı|kolay|ucuz|etkili)\\b",
+    "\\b(tek|bir numaralı)\\b"
    ]
   },
   {
    "id": "the-clock",
-   "name": "The Clock",
-   "shape": "Bound the payoff in time.",
-   "example": "In the next six minutes you will have a working title, thumbnail and script for your next video.",
-   "fails_when": "The clock has to be true. Overrun it and the next video's hook is not believed.",
+   "name": "Saat",
+   "shape": "Kazancı zamanla sınırla.",
+   "example": "Önümüzdeki altı dakikada bir sonraki videon için hazır bir başlığın, kapağın ve senaryon olacak.",
+   "fails_when": "Süre doğru olmalı. Aşarsan bir sonraki videonun kancasına inanılmaz.",
    "match": [
-    "\\bin (the next )?\\d+ (seconds|minutes|hours)\\b",
-    "\\bby the end of this video\\b",
-    "\\bunder \\d+\\b"
+    "\\b(önümüzdeki )?\\d+ (saniye|dakika|saat)(de|da|te|ta|içinde)?\\b",
+    "\\bbu videonun sonunda\\b",
+    "\\b\\d+ (saniyeden|dakikadan) (kısa|az)\\b"
    ]
   },
   {
    "id": "i-tried-it",
-   "name": "I Tried It",
-   "shape": "First-person experiment with a stated cost.",
-   "example": "I let an AI run my channel for 30 days. I did not touch the uploads.",
-   "fails_when": "Needs a real cost - time, money, risk - or there is no stake.",
+   "name": "Denedim",
+   "shape": "Bedeli belirtilmiş, birinci ağızdan deney.",
+   "example": "30 gün boyunca kanalımı bir yapay zekâya yönettirdim. Yüklemelere hiç dokunmadım.",
+   "fails_when": "Gerçek bir bedel gerekir (zaman, para, risk), yoksa ortada risk yoktur.",
    "match": [
-    "\\bI (tried|spent|tested|let|gave)\\b",
-    "\\bfor \\d+ (days|weeks|months)\\b",
-    "\\bso you don'?t have to\\b"
+    "\\b(denedim|harcadım|test ettim|bıraktım|verdim|yönettirdim)\\b",
+    "\\b\\d+ (gün|hafta|ay) (boyunca)?\\b",
+    "\\b(sen|siz) (uğraşma|uğraşmayın)\\b"
    ]
   },
   {
    "id": "the-question",
-   "name": "The Question",
-   "shape": "Ask the exact question the viewer typed into search.",
-   "example": "Why do your videos die at 30 seconds when the topic is fine?",
-   "fails_when": "Must be the viewer's question, not yours. Pull it from your own comments.",
+   "name": "Soru",
+   "shape": "İzleyicinin aramaya yazdığı sorunun aynısını sor.",
+   "example": "Konu iyiyken videoların neden 30. saniyede ölüyor?",
+   "fails_when": "İzleyicinin sorusu olmalı, senin değil. Kendi yorumlarından çek.",
    "match": [
-    "^(why|how|what|when|should|can|do|does|is)\\b",
+    "^(neden|niye|nasıl|ne|hangi|kim|nerede)\\b",
+    "\\b(mı|mi|mu|mü|mısın|misin|musun|müsün)\\b",
     "\\?\\s*$"
    ]
   },
   {
    "id": "the-before-after",
-   "name": "Before and After",
-   "shape": "Two states, one cut between them.",
-   "example": "This was my thumbnail. This is my thumbnail now. Same video, four times the click-through.",
-   "fails_when": "Only works with a visual. Do not use it on a talking-head-only video.",
+   "name": "Önce ve Sonra",
+   "shape": "İki durum, aralarında tek bir kesme.",
+   "example": "Bu benim kapağımdı. Bu da şimdiki kapağım. Aynı video, dört kat tıklanma.",
+   "fails_when": "Ancak görselle çalışır. Sadece konuşan kafa olan videoda kullanma.",
    "match": [
-    "\\bbefore\\b.*\\bafter\\b",
-    "\\bthis was\\b.*\\bthis is\\b",
-    "\\bused to\\b"
+    "\\bönce(si)?\\b.*\\bsonra(sı)?\\b",
+    "\\bbu (eskiden|benim) .*(idi|dı|di|du|dü)\\b",
+    "\\beskiden\\b"
    ]
   },
   {
    "id": "the-teardown",
-   "name": "The Teardown",
-   "shape": "Take a real thing apart in public.",
-   "example": "I pulled the nine most-viewed AI videos of the month and broke down what the titles share.",
-   "fails_when": "Name what you pulled and how many. A teardown of one example is an anecdote.",
+   "name": "Söküm",
+   "shape": "Gerçek bir şeyi herkesin önünde parçalarına ayır.",
+   "example": "Ayın en çok izlenen dokuz yapay zekâ videosunu çektim ve başlıklarının ortak noktasını ayrıştırdım.",
+   "fails_when": "Neyi ve kaç tane çektiğini söyle. Tek örnekli söküm bir anekdottur.",
    "match": [
-    "\\b(broke|break|breaking) (it )?down\\b",
-    "\\bteardown\\b",
-    "\\banalys(ed|ed|is|e)\\b",
-    "\\bI pulled\\b"
+    "\\b(parçaladım|parçalarına ayırdım|ayrıştırdım|inceledim)\\b",
+    "\\banaliz\\w*\\b",
+    "\\b(topladım|çektim)\\b"
    ]
   },
   {
    "id": "the-stack",
-   "name": "The Stack",
-   "shape": "Two named tools combined into one outcome.",
-   "example": "Claude plus your YouTube Studio export gives you next week's upload schedule in one prompt.",
-   "fails_when": "Both tools must be nameable and the outcome must need both.",
+   "name": "Kombinasyon",
+   "shape": "Adı verilen iki aracın tek bir sonuçta birleşmesi.",
+   "example": "Claude artı YouTube Studio dışa aktarımın, tek prompt'ta haftanın yükleme takvimini verir.",
+   "fails_when": "İki araç da adlandırılabilmeli ve sonuç ikisini birden gerektirmeli.",
    "match": [
-    "\\b\\w+ (plus|\\+) \\w+\\b",
-    "\\bcombine\\b",
-    "\\btogether\\b"
+    "\\b\\w+ (artı|\\+|ile) \\w+\\b",
+    "\\bbirleştir\\w*\\b",
+    "\\bbirlikte\\b"
    ]
   },
   {
    "id": "the-warning",
-   "name": "The Warning",
-   "shape": "A cost the viewer is about to pay.",
-   "example": "Do not upload another video until you check this one setting.",
-   "fails_when": "If the cost is small the hook is a lie. Reserve it.",
+   "name": "Uyarı",
+   "shape": "İzleyicinin ödemek üzere olduğu bir bedel.",
+   "example": "Bu tek ayarı kontrol etmeden bir video daha yükleme.",
+   "fails_when": "Bedel küçükse kanca yalandır. Bunu sakla.",
    "match": [
-    "\\bdo not\\b",
-    "\\bdon'?t (upload|post|publish|start)\\b",
-    "\\bbefore you\\b",
-    "\\bstop\\b"
+    "\\b(yükleme|paylaşma|yayınlama|başlama|yapma)\\b",
+    "\\b\\w+(madan|meden) önce\\b",
+    "\\bdur\\b",
+    "\\bsakın\\b"
    ]
   },
   {
    "id": "the-list",
-   "name": "The List",
-   "shape": "A counted set, with the count in the first line.",
-   "example": "Seven things I would do differently if I started a channel in 2026.",
-   "fails_when": "The count must be exact and every item must be different in kind.",
+   "name": "Liste",
+   "shape": "Sayılmış bir küme; sayı ilk cümlede.",
+   "example": "2026'da kanal açsaydım farklı yapacağım yedi şey.",
+   "fails_when": "Sayı kesin olmalı ve her madde türce farklı olmalı.",
    "match": [
     "^\\d+ \\w+",
-    "\\b(here are|these are) \\d+\\b"
+    "\\b(işte|şu) \\d+\\b",
+    "^(bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on) \\w+"
    ]
   },
   {
    "id": "the-receipt",
-   "name": "The Receipt",
-   "shape": "Show the artifact first, explain second.",
-   "example": "This is the analytics page. This video did 40% of the channel's watch time. Here is why.",
-   "fails_when": "Requires a real screenshot. A described receipt is not a receipt.",
+   "name": "Makbuz",
+   "shape": "Önce kanıtı göster, sonra açıkla.",
+   "example": "Bu analiz sayfası. Bu video kanalın izlenme süresinin %40'ını yaptı. Nedeni şu.",
+   "fails_when": "Gerçek bir ekran görüntüsü gerekir. Anlatılan makbuz, makbuz değildir.",
    "match": [
-    "\\bthis is (the|my)\\b",
-    "\\bscreenshot\\b",
-    "\\bproof\\b",
-    "\\breceipts?\\b"
+    "\\bbu (benim|o|işte)\\b",
+    "\\bekran görüntüsü\\b",
+    "\\bkanıt\\w*\\b",
+    "\\bmakbuz\\w*\\b"
    ]
   },
   {
    "id": "the-insider",
-   "name": "The Insider",
-   "shape": "Information from inside a system.",
-   "example": "YouTube tells you which videos are underperforming. Almost nobody opens the report.",
-   "fails_when": "Do not claim insider access you do not have.",
+   "name": "İçeriden",
+   "shape": "Bir sistemin içinden bilgi.",
+   "example": "YouTube hangi videolarının düşük performans gösterdiğini sana söylüyor. Neredeyse kimse o raporu açmıyor.",
+   "fails_when": "Sahip olmadığın içeriden erişimi iddia etme.",
    "match": [
-    "\\b(nobody|almost nobody|most people) (knows?|opens?|uses?)\\b",
-    "\\bhidden\\b",
-    "\\bburied\\b"
+    "\\b(kimse|neredeyse kimse|çoğu kişi) .*(bilmiyor|açmıyor|kullanmıyor|fark etmiyor)\\b",
+    "\\bgizli\\b",
+    "\\bsaklı\\b",
+    "\\bgömülü\\b"
    ]
   },
   {
    "id": "the-impossible",
-   "name": "The Impossible Claim",
-   "shape": "State something that sounds untrue, then prove it.",
-   "example": "You can write, title, thumbnail and schedule a week of videos without opening a single editor.",
-   "fails_when": "The proof has to start within 20 seconds or it reads as clickbait.",
+   "name": "İmkânsız İddia",
+   "shape": "Doğru olmayacak gibi duran bir şey söyle, sonra kanıtla.",
+   "example": "Tek bir editör açmadan bir haftalık videoyu yazabilir, başlıklandırabilir, kapaklayabilir ve planlayabilirsin.",
+   "fails_when": "Kanıt 20 saniye içinde başlamalı, yoksa tık tuzağı gibi okunur.",
    "match": [
-    "\\bwithout\\b",
-    "\\bnever\\b",
-    "\\bin one\\b",
-    "\\bzero\\b"
+    "\\b\\w+(madan|meden)\\b",
+    "\\bhiç\\b",
+    "\\btek (bir )?\\w+(de|da|te|ta)\\b",
+    "\\bsıfır\\b"
    ]
   },
   {
    "id": "the-comparison",
-   "name": "The Comparison",
-   "shape": "Two named options, one winner.",
-   "example": "I wrote the same video three ways. One of them held 62% and the other two did not.",
-   "fails_when": "Say the losing option out loud. A comparison with no loser is an advert.",
+   "name": "Karşılaştırma",
+   "shape": "Adı verilen iki seçenek, bir kazanan.",
+   "example": "Aynı videoyu üç farklı şekilde yazdım. Biri %62 tuttu, diğer ikisi tutamadı.",
+   "fails_when": "Kaybeden seçeneği yüksek sesle söyle. Kaybedeni olmayan karşılaştırma reklamdır.",
    "match": [
     "\\bvs\\.?\\b",
-    "\\bversus\\b",
-    "\\bwhich (one )?(is|wins)\\b",
-    "\\bsame .* (three|two) ways\\b"
+    "\\bkarşı\\b",
+    "\\bhangisi (kazan|daha)\\w*\\b",
+    "\\baynı .* (iki|üç) (farklı )?(şekilde|yolla)\\b"
    ]
   },
   {
    "id": "the-origin",
-   "name": "The Origin",
-   "shape": "Where a result actually came from.",
-   "example": "Every video on this channel starts in the same 12-line file. Here it is.",
-   "fails_when": "Works once per channel. It is a reveal about you, and you only have one.",
+   "name": "Köken",
+   "shape": "Bir sonucun gerçekte nereden geldiği.",
+   "example": "Bu kanaldaki her video aynı 12 satırlık dosyada başlıyor. İşte o dosya.",
+   "fails_when": "Kanal başına bir kez işe yarar. Senin hakkında bir ifşadır ve sadece bir tane hakkın var.",
    "match": [
-    "\\bevery (video|post) .* starts\\b",
-    "\\bit all (starts|started)\\b",
-    "\\bthe (real )?reason\\b"
+    "\\bher (video|paylaşım) .*başlıyor\\b",
+    "\\bher şey .*(başlıyor|başladı)\\b",
+    "\\b(asıl |gerçek )?sebep\\w*\\b"
    ]
   },
   {
    "id": "the-deadline",
-   "name": "The Deadline",
-   "shape": "Something is changing on a date.",
-   "example": "The old description format stops mattering this month. Here is what replaces it.",
-   "fails_when": "Only use with a real, checkable date. This is the fastest formula to lose trust with.",
+   "name": "Son Tarih",
+   "shape": "Bir tarihte bir şey değişiyor.",
+   "example": "Eski açıklama formatı bu ay önemini yitiriyor. Yerine geçen şey şu.",
+   "fails_when": "Sadece gerçek, kontrol edilebilir bir tarihle kullan. Güveni en hızlı kaybettiren formül budur.",
    "match": [
-    "\\b(this|next) (week|month|year)\\b",
-    "\\bis changing\\b",
-    "\\bno longer\\b",
-    "\\bas of\\b"
+    "\\b(bu|gelecek|önümüzdeki) (hafta|ay|yıl)\\b",
+    "\\bdeğişiyor\\b",
+    "\\bartık\\b",
+    "\\bitibaren(\\b|$)"
    ]
   },
   {
    "id": "the-direct-address",
-   "name": "The Direct Address",
-   "shape": "Name the exact viewer in the first six words.",
-   "example": "If you have under a thousand subscribers, this is the only video you need this week.",
-   "fails_when": "Narrow beats broad. 'If you make videos' addresses nobody.",
+   "name": "Doğrudan Hitap",
+   "shape": "İlk altı kelimede tam izleyiciyi adlandır.",
+   "example": "Bin aboneden azın varsa, bu hafta ihtiyacın olan tek video bu.",
+   "fails_when": "Dar olan geniş olanı yener. 'Video yapıyorsan' kimseye hitap etmez.",
    "match": [
-    "^if you\\b",
-    "\\bfor (anyone|everyone|people) who\\b",
-    "\\byou specifically\\b"
+    "^(\\S+\\s){0,5}\\S+(san|sen|sanız|seniz|sa|se)\\b,?",
+    "\\b(olanlar|isteyenler|yapanlar) için\\b",
+    "\\btam (olarak )?sana\\b"
    ]
   }
  ]

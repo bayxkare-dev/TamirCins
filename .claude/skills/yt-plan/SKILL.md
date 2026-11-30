@@ -1,46 +1,48 @@
 ---
 name: yt-plan
 description: >-
-  Plan a week or a month of YouTube uploads - what to post, when, and in
-  what order, sized to the creator's actual capacity. Use for "plan my
-  week", "content calendar", "what should I post", "I have no idea what to
-  make next".
+  Bir haftalık ya da aylık YouTube yüklemelerini planla - ne, ne zaman ve hangi
+  sırayla paylaşılacak, üreticinin gerçek kapasitesine göre. "Haftamı planla",
+  "içerik takvimi", "ne paylaşayım", "sırada ne yapacağımı bilmiyorum"
+  isteklerinde kullan.
 ---
 
 # yt-plan
 
-A plan that does not fit the week is a list of regrets. Ask two questions before writing anything:
-**how many hours do you actually have**, and **what is already half-made**.
+Haftaya sığmayan plan bir pişmanlık listesidir. Bir şey yazmadan önce iki soru sor: **gerçekte kaç
+saatin var** ve **yarısı hazır olan ne var**.
 
-## Before you write
+## Dil
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
-2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+Tüm çıktı ve kullanıcıyla konuşma Türkçedir. Günleri Türkçe yaz (Pazartesi, Salı...).
 
-## The shape of a week
+## Yazmadan önce
 
-- **One anchor.** The video the week is for. It gets the most time and it goes out on the day the
-  channel's own analytics say is best - ask for that, do not assume Tuesday.
-- **One cheap one.** Built from something that exists: a clip, a reaction, a follow-up to the
-  comment that got the most replies last week.
-- **Shorts from the anchor.** Three, cut from the long video, not written separately. `/yt-shorts`
-  finds them.
+1. Ses profilini oku: önce projedeki `.claude/youtube/voice.md`, yoksa `~/.claude/youtube/voice.md`.
+   Bu, kullanıcının ses profilidir: kamerada nasıl konuştuğu, asla kullanmadığı kelimeler, kime
+   konuştuğu, neyi iddia etmeyeceği. Dosya yoksa **kendi videolarından üçünü** iste, oku ya da
+   transkriptini çıkar, sesini çıkar ve dosyayı projedeki `.claude/youtube/voice.md` yoluna yaz
+   (şablon: `.claude/youtube/voice.template.md`).
+2. Asla bir sayı, sonuç ya da kaynak uydurma.
 
-Three uploads on a seven-day week, not seven. A plan that posts daily is not a plan anyone
-recognises, and the empty days are what make the filled ones survive a bad week.
+## Bir haftanın şekli
 
-## What to hand back
+- **Bir çapa.** Haftanın asıl videosu. En çok zamanı o alır ve kanalın kendi analizlerinin en
+  iyi dediği gün yayınlanır - bunu sor, salı olduğunu varsayma.
+- **Bir ucuz video.** Var olan bir şeyden yapılır: bir klip, bir tepki, geçen hafta en çok yanıt
+  alan yoruma bir devam.
+- **Çapadan Shorts.** Üç tane, ayrı yazılmaz, uzun videodan kesilir. `/yt-shorts` bulur.
 
-A table: day, format, working title, the one sentence it promises, and what already exists for it.
-Then the honest line at the bottom - how many hours this costs, and what to drop first if the week
-goes wrong.
+Yedi günlük haftada yedi değil, üç yükleme. Her gün paylaşan bir plan kimsenin tanıdığı bir plan
+değildir ve boş günler, dolu günlerin kötü bir haftayı atlatmasını sağlayan şeydir.
 
-## The gate
+## Teslim edilecekler
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+Bir tablo: gün, format, çalışma başlığı, vaat ettiği tek cümle ve bunun için zaten var olan şey.
+Sonra en alta dürüst satır - bunun kaç saate mal olduğu ve hafta ters giderse önce neyin
+bırakılacağı.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

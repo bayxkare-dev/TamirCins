@@ -1,47 +1,53 @@
 ---
 name: yt-seo
 description: >-
-  Write the description, tags and search-facing text for a YouTube video,
-  aimed at the query a real person types. Use for "write my description",
-  "tags", "SEO", "help this video get found", "nobody is finding this".
+  Bir YouTube videosunun açıklamasını, etiketlerini ve aramaya dönük metnini,
+  gerçek bir insanın yazdığı sorguya göre yaz. "Açıklamamı yaz", "etiketler",
+  "SEO", "bu video bulunsun", "kimse bu videoyu bulamıyor" isteklerinde kullan.
 ---
 
 # yt-seo
 
-Search is a smaller lever than packaging and a bigger one than people think for evergreen videos.
-For a video aimed at the subscriber feed, say so and spend the effort on `/yt-package` instead.
+Arama, paketlemeden daha küçük bir kaldıraçtır ama her zaman geçerli (evergreen) videolar için
+sanıldığından büyüktür. Abone akışına yönelik bir videoysa bunu söyle ve çabayı `/yt-package`'a harca.
 
-## Before you write
+## Dil
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
-2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+Tüm çıktı ve kullanıcıyla konuşma Türkçedir. Açıklama ve etiketler, Türkiye'deki izleyicilerin
+gerçekten yazdığı sorgulara göre yazılır - Türkçe karakterli ve karaktersiz yazımlar dahil
+("çekim" / "cekim").
 
-## The description
+## Yazmadan önce
 
-- **The first two lines are the only ones anyone reads.** They show above "...more" and they are
-  the search snippet. Say what the video gives them, in the words they would have typed.
-- Then the link or the resource, if there is one, so it is above the fold.
-- Then chapters (`/yt-chapters` writes them).
-- Then the long version: what is covered, who it is for, what it assumes.
+1. Ses profilini oku: önce projedeki `.claude/youtube/voice.md`, yoksa `~/.claude/youtube/voice.md`.
+   Bu, kullanıcının ses profilidir: kamerada nasıl konuştuğu, asla kullanmadığı kelimeler, kime
+   konuştuğu, neyi iddia etmeyeceği. Dosya yoksa **kendi videolarından üçünü** iste, oku ya da
+   transkriptini çıkar, sesini çıkar ve dosyayı projedeki `.claude/youtube/voice.md` yoluna yaz
+   (şablon: `.claude/youtube/voice.template.md`).
+2. Asla bir sayı, sonuç ya da kaynak uydurma. Bir rakam metni güçlendirecekse ve elinde yoksa,
+   iste ya da rakamsız yaz.
 
-## Tags, honestly
+## Açıklama
 
-Tags are a weak signal and YouTube has said so. Use them for disambiguation - spellings, the tool
-names, the abbreviations people actually type - and stop. Fifteen is plenty. A wall of tags is not
-a strategy and stuffing unrelated ones is against the terms.
+- **Herkesin okuduğu tek kısım ilk iki satırdır.** "...devamı"nın üstünde görünürler ve arama
+  önizlemesidirler. Videonun onlara ne verdiğini, onların yazacağı kelimelerle söyle.
+- Sonra, varsa bağlantı ya da kaynak, ki katlamanın üstünde kalsın.
+- Sonra bölümler (`/yt-chapters` yazar).
+- Sonra uzun versiyon: neler anlatılıyor, kimin için, neyi varsayıyor.
 
-## The query test
+## Etiketler, dürüstçe
 
-Before handing anything over, write the three search queries this video should win, and check the
-title and first two description lines contain the words in those queries. If they do not, the
-problem is the title, not the description.
+Etiketler zayıf bir sinyaldir ve YouTube bunu söyledi. Onları ayırt etmek için kullan - yazım
+varyantları, araç adları, insanların gerçekten yazdığı kısaltmalar - ve orada dur. On beş tane
+fazlasıyla yeter. Etiket duvarı bir strateji değildir ve alakasız etiket doldurmak kurallara aykırıdır.
 
-## The gate
+## Sorgu testi
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+Teslim etmeden önce bu videonun kazanması gereken üç arama sorgusunu yaz ve başlık ile açıklamanın
+ilk iki satırının bu sorgulardaki kelimeleri içerdiğini kontrol et. İçermiyorsa sorun açıklamada
+değil, başlıktadır.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

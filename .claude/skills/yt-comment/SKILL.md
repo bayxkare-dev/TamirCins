@@ -1,51 +1,58 @@
 ---
 name: yt-comment
 description: >-
-  Draft replies to YouTube comments in the creator's voice, triaged by which
-  ones are worth answering. Use for "reply to my comments", "handle the
-  comment section", "someone asked X", or a pasted comment thread.
+  YouTube yorumlarına üreticinin sesiyle yanıt taslakları yaz; hangilerinin
+  cevaplanmaya değer olduğuna göre ayıkla. "Yorumlarıma cevap ver", "yorum
+  bölümünü hallet", "biri şunu sordu" ya da yapıştırılmış bir yorum dizisi
+  için kullan.
 ---
 
 # yt-comment
 
-The comment section is a retention surface, not a chore. Replies in the first few hours are what
-decide whether a thread becomes a conversation other people read.
+Yorum bölümü bir angarya değil, izleyici tutma yüzeyidir. İlk birkaç saatteki yanıtlar, bir
+dizinin başkalarının okuduğu bir sohbete dönüşüp dönüşmeyeceğini belirler.
 
-## Before you write
+## Dil
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
-2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+Tüm çıktı ve kullanıcıyla konuşma Türkçedir. Yorum başka bir dilde yazılmışsa bile yanıt Türkçe
+taslaklanır; kullanıcı açıkça istemedikçe bunu değiştirme.
 
-## Triage first, always
+## Yazmadan önce
 
-Sort what the user pastes into four piles and say how many are in each before writing anything:
+1. Ses profilini oku: önce projedeki `.claude/youtube/voice.md`, yoksa `~/.claude/youtube/voice.md`.
+   Bu, kullanıcının ses profilidir: kamerada nasıl konuştuğu, asla kullanmadığı kelimeler, kime
+   konuştuğu, neyi iddia etmeyeceği. "Sen" mi "siz" mi dediğini buradan al. Dosya yoksa **kendi
+   videolarından üçünü** iste, oku ya da transkriptini çıkar, sesini çıkar ve dosyayı projedeki
+   `.claude/youtube/voice.md` yoluna yaz (şablon: `.claude/youtube/voice.template.md`).
+2. Asla bir sayı, sonuç ya da kaynak uydurma.
 
-1. **Questions** - answer them. These are your next video's topics, so note the repeats.
-2. **Corrections** - if they are right, say so plainly and thank them. Never argue a fact you
-   cannot check.
-3. **Praise** - reply to a few, briefly, with something specific from their comment. A wall of
-   identical "thank you!" replies reads as automated because it is.
-4. **Bait** - do not reply. Say so and move on. Never write a comeback, however deserved.
+## Her zaman önce ayıkla
 
-## Writing the reply
+Kullanıcının yapıştırdıklarını dört yığına ayır ve bir şey yazmadan önce her birinde kaç tane
+olduğunu söyle:
 
-- Under 30 words. A long reply in a comment thread is a blog post nobody asked for.
-- Answer the actual question in the first sentence.
-- One question back, only when it is real.
-- No emoji unless the user's own replies use them. Check their voice file.
-- Never promise a video you have not agreed to make.
+1. **Sorular** - cevapla. Bunlar bir sonraki videonun konularıdır, tekrar edenleri not et.
+2. **Düzeltmeler** - haklılarsa bunu açıkça söyle ve teşekkür et. Kontrol edemediğin bir gerçeği
+   asla tartışma.
+3. **Övgüler** - birkaçına, kısaca, yorumlarından belirli bir şeyle yanıt ver. Birbirinin aynısı
+   "teşekkürler!" duvarı otomatik gibi okunur, çünkü öyledir.
+4. **Kışkırtma** - yanıt verme. Bunu söyle ve geç. Ne kadar hak edilmiş olursa olsun asla laf
+   sokan bir cevap yazma.
 
-## The heart and the pin
+## Yanıtı yazmak
 
-Say which ONE comment to pin and why. Pin the question the most people also have, not the nicest
-one. Heart generously - it costs nothing and it is visible.
+- 30 kelimenin altında. Yorum dizisinde uzun yanıt, kimsenin istemediği bir blog yazısıdır.
+- Asıl soruyu ilk cümlede cevapla.
+- Sadece gerçekten merak ediyorsan, karşılığında tek bir soru.
+- Kullanıcının kendi yanıtlarında yoksa emoji yok. Ses dosyasına bak.
+- Yapmayı kabul etmediğin bir videoyu asla vaat etme.
 
-## The gate
+## Kalp ve sabitleme
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+Hangi TEK yorumun sabitleneceğini ve nedenini söyle. En güzel olanı değil, en çok kişinin de
+sorduğu soruyu sabitle. Kalbi cömertçe ver - hiçbir şeye mal olmaz ve görünürdür.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

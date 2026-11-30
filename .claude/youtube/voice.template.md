@@ -1,33 +1,39 @@
 # voice.md
 
-Copy this to `~/.claude/youtube/voice.md` and fill it in. Every skill in this pack reads it. Ten
-minutes here is worth more than any prompt you will ever write, because on YouTube you have to say
-the words out loud and a script in the wrong voice is unreadable on camera.
+Bunu aynı klasörde `voice.md` adıyla kopyala (`.claude/youtube/voice.md`) ve doldur. Bu paketteki
+her skill onu okur. Burada harcanan on dakika, yazacağın her prompt'tan değerlidir; çünkü
+YouTube'da kelimeleri yüksek sesle söylemek zorundasın ve yanlış seste yazılmış bir senaryo
+kamerada okunmaz.
 
-## Who I am talking to
+## Kime konuşuyorum
 
-One person. Name them properly - not "creators", but "someone with under a thousand subs who has
-made nine videos and cannot work out why none of them break 400 views".
+Tek bir kişiye. Onu düzgünce tarif et - "içerik üreticileri" değil, "dokuz video yapmış, bin
+aboneyi geçememiş ve hiçbirinin neden 400 izlenmeyi aşmadığını çözemeyen biri".
 
-## How I actually talk
+## İzleyiciye nasıl hitap ediyorum
 
-Paste the transcript of your best-performing video here, or three of them. Not what you wish you
-sounded like.
+"Sen" mi, "siz" mi? Samimi mi, mesafeli mi? Argo kullanıyor musun?
 
-## Words I never use
+## Gerçekte nasıl konuşuyorum
 
-The ones that are not mine. Be specific: "unlock", "game-changer", "dive in", "let's get into it".
+En iyi performans gösteren videonun transkriptini buraya yapıştır, ya da üç tanesini. Nasıl
+konuşmak istediğini değil, nasıl konuştuğunu.
 
-## Words I do use
+## Asla kullanmadığım kelimeler
 
-Your tics. The phrases that are yours. Keep them.
+Senin olmayanlar. Spesifik ol: "hadi içine dalalım", "oyunun kurallarını değiştiren", "inanılmaz",
+"hemen başlayalım".
 
-## What I will not claim
+## Kullandığım kelimeler
 
-Numbers I cannot show, results that are not mine, tools I have not used. Write them down so the
-skills refuse them for you instead of you catching it in the edit.
+Tiklerin. Sana ait ifadeler. Onları koru.
 
-## My format
+## Neyi iddia etmem
 
-Length, how a video opens, whether there is an intro, whether you swear, whether you appear on
-camera, what the desk looks like.
+Gösteremediğim sayılar, bana ait olmayan sonuçlar, kullanmadığım araçlar. Bunları yaz ki skill'ler
+senin yerine reddetsin, sen kurguda yakalamak zorunda kalma.
+
+## Formatım
+
+Süre, bir video nasıl açılır, giriş var mı, küfür var mı, kamerada görünüyor musun, masa nasıl
+görünüyor.

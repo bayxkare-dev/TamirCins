@@ -1,41 +1,46 @@
 ---
 name: yt-retention
 description: >-
-  Read a YouTube Studio audience-retention export and find where viewers
-  actually leave, then say what to change. Use for "why do people stop
-  watching", "my retention is bad", a pasted retention chart or CSV, or "fix
-  my pacing".
+  YouTube Studio izleyiciyi elde tutma dışa aktarımını oku, izleyicilerin
+  gerçekte nerede ayrıldığını bul ve neyin değişmesi gerektiğini söyle.
+  "İnsanlar neden izlemeyi bırakıyor", "izlenme sürem kötü", "retention",
+  yapıştırılmış bir grafik ya da CSV, veya "temposunu düzelt" isteklerinde kullan.
 ---
 
 # yt-retention
 
-The retention graph is the only honest feedback YouTube gives you. Almost nobody exports it.
+İzleyiciyi elde tutma grafiği, YouTube'un sana verdiği tek dürüst geri bildirimdir. Neredeyse
+kimse onu dışa aktarmaz.
 
 ```bash
 python3 retention.py retention.csv --duration 600
-python3 retention.py retention.csv --transcript transcript.srt
+python3 retention.py retention.csv --transcript transkript.srt
 ```
 
-Getting the file: Studio -> a video -> Analytics -> Engagement -> the audience-retention chart ->
-the download icon -> "Audience retention".
+Dosyayı almak: Studio -> bir video -> Analytics -> Etkileşim -> izleyiciyi elde tutma grafiği ->
+indirme simgesi -> "İzleyiciyi elde tutma".
 
-## Three different problems
+## Dil
 
-- **HOOK LEAK** - what is lost in the first 30 seconds. Under 25% is healthy. This is always the
-  first thing to fix and it is always the first fifteen seconds of script, never the edit.
-- **CLIFFS** - single steep drops. A cliff is a moment: a topic change with no signposting, a
-  sponsor read, a long setup. With `--transcript` the tool prints what was being said there, which
-  is what makes the report actionable instead of interesting.
-- **SLIDE** - the steady bleed across the middle. A flat slide is pacing. The fix is cutting, not
-  rewriting.
+Tüm çıktı ve kullanıcıyla konuşma Türkçedir.
 
-## What to hand back
+## Üç farklı sorun
 
-Name the single biggest leak and one change for it. Not a list of five. Then, only if asked, the
-rest. And if the hook leak is healthy and the slide is flat, say the video is fine and the problem
-is packaging - send them to `/yt-package`.
+- **KANCA KAÇAĞI** - ilk 30 saniyede kaybedilen. %25'in altı sağlıklıdır. Her zaman ilk
+  düzeltilecek şey budur ve her zaman senaryonun ilk on beş saniyesidir, asla kurgu değil.
+- **UÇURUMLAR** - tek seferlik dik düşüşler. Uçurum bir andır: haber verilmeden yapılan konu
+  değişikliği, sponsor okuması, uzun bir hazırlık. `--transcript` ile araç orada ne söylendiğini
+  yazar; raporu ilginç olmaktan çıkarıp üzerinde işlem yapılabilir kılan budur.
+- **KAYMA** - ortadaki sabit kan kaybı. Düz bir kayma tempo sorunudur. Çözüm yeniden yazmak
+  değil, kesmektir.
 
-## The gate
+## Teslim edilecekler
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+En büyük tek kaçağı adlandır ve onun için tek bir değişiklik öner. Beşli bir liste değil. Sonra,
+ancak istenirse, gerisini. Kanca kaçağı sağlıklı ve kayma düzse, videonun iyi olduğunu ve sorunun
+paketlemede olduğunu söyle - `/yt-package`'a yönlendir.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

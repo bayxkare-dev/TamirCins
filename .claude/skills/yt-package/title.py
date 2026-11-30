@@ -1,66 +1,69 @@
 #!/usr/bin/env python3
-"""title.py - lint a YouTube title and thumbnail pairing before you publish it.
+"""title.py - bir YouTube başlığı ile kapak görselini yayınlamadan önce birlikte denetle.
 
-    python3 title.py --title "..." --thumb "AI RAN IT"
-    python3 title.py titles.txt            # one per line, ranked
+    python3 title.py --title "..." --thumb "YAPAY ZEKA YÖNETTİ"
+    python3 title.py basliklar.txt         # satır başına bir başlık, sıralı
     python3 title.py --title "..." --json
 
-The pairing is the unit, not the title. A title that repeats the thumbnail text wastes half the
-click surface, and that is the single most common mistake this checks for.
+Birim başlık değil, eşleşmedir. Kapak yazısını tekrarlayan bir başlık tıklama yüzeyinin yarısını
+boşa harcar ve bu, burada kontrol edilen en yaygın hatadır.
 
-Length: YouTube truncates around 60 characters on desktop search and around 40 on a mobile home
-feed. Both limits are reported because they are different failures - a desktop truncation loses the
-tail, a mobile one can lose the subject.
+Uzunluk: YouTube masaüstü aramada yaklaşık 60, mobil ana akışta yaklaşık 40 karakterde keser. İki
+sınır da raporlanır çünkü farklı hatalardır: masaüstü kesmesi kuyruğu, mobil kesme konuyu kaybettirebilir.
 """
 import json, re, sys, os
 
 DESKTOP, MOBILE, HARD = 60, 40, 100
-VAGUE = {"amazing","incredible","insane","crazy","huge","massive","ultimate","best","powerful",
-         "secret","revolutionary","mindblowing","epic","perfect","complete","everything"}
-STOP = {"the","a","an","of","for","to","in","on","and","or","is","are","with","your","you","my","i",
-        "this","that","it","how","what","why"}
+MUGLAK = {"inanılmaz","müthiş","harika","süper","efsane","çılgın","devasa","muazzam","mükemmel",
+          "en","iyi","güçlü","sır","sırrı","gizli","devrim","şok","epik","eksiksiz","her","şey","herşey"}
+STOP = {"ve","ile","bir","bu","şu","o","de","da","ki","mi","mı","mu","mü","için","gibi","ama","veya",
+        "ya","ben","sen","biz","siz","benim","senin","nasıl","ne","neden","niye","çok","daha"}
 
-def words(t): return re.findall(r"[a-z0-9']+", t.lower())
+def tr_lower(t): return t.replace("İ", "i").replace("I", "ı").lower().replace("â", "a").replace("î", "i").replace("û", "u")
+def tr_upper(t): return t.replace("i", "İ").replace("ı", "I").upper()
+def words(t): return re.findall(r"[\w']+", tr_lower(t))
+def stem(w): return w.split("'")[0][:5]   # kaba Türkçe kök: "videoyu" ve "video" eşleşsin
 
 def check(title, thumb=None):
     t = title.strip()
     n = len(t)
     issues, good = [], []
-    if n > HARD: issues.append(("length", f"{n} characters - YouTube's hard limit is {HARD}"))
-    elif n > DESKTOP: issues.append(("length", f"{n} characters - desktop search cuts near {DESKTOP}"))
-    else: good.append(f"{n} characters, inside the {DESKTOP}-character desktop cut")
+    if n > HARD: issues.append(("uzunluk", f"{n} karakter - YouTube'un kesin sınırı {HARD}"))
+    elif n > DESKTOP: issues.append(("uzunluk", f"{n} karakter - masaüstü arama {DESKTOP} civarında keser"))
+    else: good.append(f"{n} karakter, {DESKTOP} karakterlik masaüstü sınırının içinde")
     if n > MOBILE:
         head = t[:MOBILE].rsplit(" ", 1)[0]
-        issues.append(("mobile", f'a mobile feed shows about "{head}..." - check the subject survives'))
-    caps = [w for w in t.split() if len(w) > 2 and w.isupper()]
-    if len(caps) > 2: issues.append(("shouting", f"{len(caps)} all-caps words - two is the ceiling before it reads as spam"))
-    elif caps: good.append(f"{len(caps)} all-caps word for emphasis")
-    v = [w for w in words(t) if w in VAGUE]
-    if v: issues.append(("vague", f"{', '.join(sorted(set(v)))} - swap for a number, a name or a date"))
-    nums = re.findall(r"\d[\d,.]*%?", t)
-    if nums: good.append(f"carries a concrete figure ({', '.join(nums[:3])})")
-    else: issues.append(("no-number", "no number, date or name - the most reliable single fix"))
-    if t.endswith("?"): good.append("open question in the title")
+        issues.append(("mobil", f'mobil akış yaklaşık "{head}..." gösterir - konunun görünür kaldığını kontrol et'))
+    caps = [w for w in t.split() if len(w) > 2 and any(c.isalpha() for c in w) and w == tr_upper(w)]
+    if len(caps) > 2: issues.append(("bağırma", f"{len(caps)} tamamı büyük harf kelime - spam gibi okunmadan önceki tavan iki"))
+    elif caps: good.append(f"vurgu için {len(caps)} büyük harfli kelime")
+    v = [w for w in words(t) if w in MUGLAK]
+    if v: issues.append(("muğlak", f"{', '.join(sorted(set(v)))} - bir sayı, bir isim ya da bir tarihle değiştir"))
+    nums = re.findall(r"%?\d[\d,.]*%?", t)
+    if nums: good.append(f"somut bir sayı taşıyor ({', '.join(nums[:3])})")
+    else: issues.append(("sayı-yok", "sayı, tarih ya da isim yok - en güvenilir tek düzeltme"))
+    if t.endswith("?"): good.append("başlıkta açık bir soru var")
     front = [w for w in words(t)[:3] if w not in STOP]
-    if not front: issues.append(("front-load", "the first three words are all filler - move the subject forward"))
+    if not front: issues.append(("öne-al", "ilk üç kelimenin hepsi dolgu - konuyu öne al"))
     if thumb:
-        tw, hw = set(words(t)) - STOP, set(words(thumb)) - STOP
-        shared = tw & hw
+        tw = {stem(w): w for w in words(t) if w not in STOP}
+        hw = {stem(w) for w in words(thumb) if w not in STOP}
+        shared = sorted(tw[k] for k in set(tw) & hw)
         if shared:
-            issues.append(("duplicate", f"thumbnail repeats the title on {', '.join(sorted(shared))} - "
-                                        "the thumbnail should say what the title does not"))
+            issues.append(("tekrar", f"kapak başlığı şu kelimelerde tekrarlıyor: {', '.join(shared)} - "
+                                     "kapak, başlığın söylemediğini söylemeli"))
         else:
-            good.append("thumbnail and title carry different words")
+            good.append("kapak ve başlık farklı kelimeler taşıyor")
         if len(words(thumb)) > 4:
-            issues.append(("thumb-length", f"{len(words(thumb))} words on the thumbnail - three is the ceiling at feed size"))
+            issues.append(("kapak-uzunluğu", f"kapakta {len(words(thumb))} kelime - akış boyutunda tavan üç"))
     score = max(0, min(100, 100 - 14 * len(issues) + 4 * len(good)))
     return {"title": t, "chars": n, "score": score, "issues": issues, "good": good}
 
 def show(r):
     print(f'\n  "{r["title"]}"')
-    print(f"  {r['chars']} chars   score {r['score']}/100")
+    print(f"  {r['chars']} karakter   puan {r['score']}/100")
     for k, m in r["issues"]: print(f"    x  {k:<12} {m}")
-    for m in r["good"]:      print(f"    ok              {m}")
+    for m in r["good"]:      print(f"    tamam           {m}")
 
 def main():
     a = sys.argv[1:]
@@ -69,11 +72,11 @@ def main():
     if "--title" in a:
         rows = [check(a[a.index("--title") + 1], thumb)]
     elif a and os.path.exists(a[0]):
-        rows = [check(l, thumb) for l in open(a[0]).read().splitlines() if l.strip()]
+        rows = [check(l, thumb) for l in open(a[0], encoding="utf-8").read().splitlines() if l.strip()]
     else:
         print(__doc__); sys.exit(1)
     rows.sort(key=lambda r: -r["score"])
-    if as_json: print(json.dumps(rows, indent=1)); return
+    if as_json: print(json.dumps(rows, indent=1, ensure_ascii=False)); return
     for r in rows: show(r)
     print()
 

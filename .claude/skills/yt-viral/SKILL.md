@@ -1,45 +1,50 @@
 ---
 name: yt-viral
 description: >-
-  Find what is actually working in the user's niche on YouTube and rank it
-  by how far each video beat its own channel, then name the formula. Use for
-  "what's working right now", "find viral videos in my niche", "why did this
-  blow up", competitor research, or a swipe file.
+  Kullanıcının nişinde YouTube'da gerçekten neyin işe yaradığını bul; her
+  videoyu kendi kanalını ne kadar geçtiğine göre sırala, sonra formülü
+  adlandır. "Şu an ne tutuyor", "nişimdeki viral videoları bul", "bu neden
+  patladı", rakip araştırması ya da ilham dosyası için kullan.
 ---
 
 # yt-viral
 
-Raw view counts rank channel size, not ideas. This ranks by **multiple over each channel's own
-median**, which is the only version of the question that is about the video.
+Ham izlenme sayıları fikirleri değil kanal büyüklüğünü sıralar. Bu skill **her kanalın kendi
+medyanının katına** göre sıralar; videoyla ilgili sorunun tek doğru versiyonu budur.
 
 ```bash
-python3 swipe.py collected.json --min 2.0
+python3 swipe.py toplanan.json --min 2.0
 ```
 
-## Collecting the input
+## Dil
 
-You need at least **four videos per channel** or a median means nothing, and the tool will skip the
-channel and tell you it did. Collect them however the user prefers - `yt-dlp --flat-playlist -J`
-against a channel URL is the fastest, the public page works, a manual list works.
+Tüm çıktı ve kullanıcıyla konuşma Türkçedir. Varsayılan olarak Türkçe kanallara bak; kullanıcı
+istemedikçe yabancı kanalları karıştırma. Formül eşleştirmesi Türkçe başlıklar için yazılmıştır.
+
+## Girdiyi toplamak
+
+Kanal başına **en az dört video** gerekir, yoksa medyan bir şey ifade etmez ve araç kanalı atlayıp
+bunu söyler. Kullanıcı nasıl tercih ederse öyle topla - bir kanal bağlantısına karşı
+`yt-dlp --flat-playlist -J` en hızlısıdır, herkese açık sayfa da olur, elle yazılmış liste de.
 
 ```json
 [{"channel":"...","title":"...","views":412000,"url":"...","duration":613}]
 ```
 
-**Read, do not scrape.** Public listings only, never a logged-in session, never the user's own
-account credentials.
+**Oku, kazıma.** Sadece herkese açık listeler; asla oturum açılmış bir oturum, asla kullanıcının
+kendi hesap bilgileri.
 
-## Reading the output
+## Çıktıyı okumak
 
-The multiple is the signal. The formula line is a judgement about the TITLE, matched against
-[the 21 formulas](../yt-script/hooks.json) - it is not a claim about why the video worked, and you
-should say so when you present it.
+Kat, sinyalin kendisidir. Formül satırı, [21 formüle](../yt-script/hooks.json) göre eşleştirilmiş
+BAŞLIK hakkında bir yargıdır - videonun neden tuttuğuna dair bir iddia değildir ve sunarken bunu
+söylemelisin.
 
-What to hand back: the top five with their multiples, the formula each used, and the ONE structural
-thing they share. Then the harder line - which of those the user could actually make this week, in
-their voice, with what they have.
+Teslim edilecekler: katlarıyla birlikte en iyi beş video, her birinin kullandığı formül ve
+paylaştıkları TEK yapısal özellik. Sonra daha zor olan satır - bunlardan hangisini kullanıcının bu
+hafta, kendi sesiyle, elindekilerle gerçekten yapabileceği.
 
-## The gate
+## Kapı
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

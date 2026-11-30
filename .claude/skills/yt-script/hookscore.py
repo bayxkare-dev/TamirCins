@@ -1,79 +1,99 @@
 #!/usr/bin/env python3
-"""hookscore.py - score a YouTube hook before you waste a take on it.
+"""hookscore.py - bir YouTube kancasını, çekim harcamadan önce puanla.
 
-Five properties, 0-100 each, and a verdict that is 60% the mean and 40% the weakest one. The
-weakest-link weighting is deliberate: a hook with four strong properties and one dead one is a hook
-that leaks at the dead one, and averaging hides that.
+Beş özellik, her biri 0-100, ve %60'ı ortalama, %40'ı en zayıf özellik olan bir karar puanı. En
+zayıf halkaya ağırlık vermek kasıtlı: dört güçlü, bir ölü özelliği olan kanca, ölü olan yerden
+izleyici kaçırır ve ortalama almak bunu gizler.
 
-    python3 hookscore.py hooks.txt            # one hook per line, ranked
-    python3 hookscore.py --hook "one line"    # score a single hook
-    python3 hookscore.py --json hooks.txt     # machine-readable
+    python3 hookscore.py kancalar.txt          # satır başına bir kanca, sıralı
+    python3 hookscore.py --hook "tek satır"    # tek bir kancayı puanla
+    python3 hookscore.py --json kancalar.txt   # makine tarafından okunabilir
 
-WHAT THIS CAN AND CANNOT TELL YOU. Measured against 74 real short-form hooks (first 15 seconds of
-auto-captions, top-8 and bottom-8 by views across five channels): it separates deliberately bad
-hooks from real ones well, and it separates a creator's own hits from their own misses barely at
-all. Treat a low score as a reason to look again, never a high score as a promise.
+NEYİ SÖYLEYEBİLİR, NEYİ SÖYLEYEMEZ. Kelime listeleri ve kalıplar Türkçe konuşma metni içindir.
+Kasıtlı olarak kötü yazılmış kancaları gerçeklerinden iyi ayırır; bir üreticinin kendi tutan
+videolarını tutmayanlarından ise neredeyse hiç ayıramaz. Düşük puanı tekrar bakmak için bir sebep
+say, yüksek puanı asla bir garanti sayma.
 """
 import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FORMULAS = json.load(open(os.path.join(HERE, "hooks.json")))["hooks"]
+FORMULAS = json.load(open(os.path.join(HERE, "hooks.json"), encoding="utf-8"))["hooks"]
 
-FILLER = {"basically","actually","literally","just","really","very","so","kind","sort","like",
-          "guys","hey","welcome","today","video","subscribe","channel"}
-VAGUE = {"amazing","incredible","insane","crazy","huge","massive","game","changer","secret",
-         "powerful","ultimate","best","revolutionary","mind","blowing","unbelievable"}
-CONCRETE = re.compile(r"\b(\d[\d,.]*\s?(%|k|m|x|s|m|h)?|\$\d|\d+\s?(second|minute|hour|day|week|month|year)s?)\b", re.I)
-YOU = re.compile(r"\b(you|your|you're|youre|yourself)\b", re.I)
-STAKE = re.compile(r"\b(lose|lost|wasting|waste|quit|fail|broke|cost|risk|before|stop|never|die|dying|dead)\b", re.I)
-CURIOSITY = re.compile(r"\b(why|how|what|which|until|before|but|nobody|almost|except|reason|actually)\b", re.I)
+def tr_lower(t): return t.replace("İ", "i").replace("I", "ı").lower().replace("â", "a").replace("î", "i").replace("û", "u")
 
-def words(t): return re.findall(r"[a-z0-9'%$.]+", t.lower())
+DOLGU = {"yani","işte","şey","hani","aslında","resmen","sadece","gerçekten","çok","böyle","şöyle",
+         "arkadaşlar","merhaba","selam","bugün","videoda","video","abone","kanal","kanala","tamam",
+         "evet","ee","eee","ıı","ııı","hmm"}
+MUGLAK = {"inanılmaz","müthiş","harika","süper","efsane","çılgın","devasa","muazzam","mükemmel",
+          "sır","sırrı","gizem","güçlü","ultimate","devrim","devrimsel","akıl","almaz","şok","şok edici",
+          "olağanüstü","büyüleyici"}
+SOMUT = re.compile(r"(\d[\d.,]*\s?(%|bin|milyon|k|m|x|kat)?|%\s?\d+|\d+\s?(saniye|dakika|saat|gün|hafta|ay|yıl)|\d+\s?(tl|₺|\$|€))", re.I)
+# Türkçede "sen/siz" çoğu zaman bir ektir: yapıyorsun, biliyor musunuz, kanalın, ihtiyacın.
+SEN = re.compile(r"\b(sen|siz|sana|size|seni|sizi|senin|sizin|sende|sizde|senden|sizden)\b"
+                 r"|\b\w+(sın|sin|sun|sün|sınız|siniz|sunuz|sünüz|san|sen|sanız|seniz)\b"
+                 r"|\b\w+(ınız|iniz|unuz|ünüz|ını|ini|unu|ünü|ına|ine|una|üne|ında|inde|unda|ünde)\b"
+                 r"|\b\w{2,}[^l\W](ın|in|un|ün|n)\b")
+# "-ın" eki kökü de bu harflerle biten yaygın kelimeleri yakalamasın
+SEN_DEGIL = {"bugün","için","dün","bütün","sonun","olan","nasıl","şimdi","neden","ben","beni","benim",
+             "hepsinin","bunun","şunun","onun","kimin","neyin","video","videon","zaman","insan","insanın",
+             "kanal","yılın","ayın","günün","haftanın","birin","herkesin","kimsenin","mi̇n","son","sen"}
+RISK = re.compile(r"\b(kaybed\w*|kaybett\w*|boşa|israf|bırak\w*|başarısız|batır\w*|batt\w*|maliyet\w*|bedel\w*|risk\w*|önce|dur|asla|ölü\w*|öl\w*|zarar\w*|kaçır\w*)\b")
+MERAK = re.compile(r"\b(neden|niye|nasıl|ne|hangi|kadar|ama|fakat|kimse\w*|neredeyse|hariç|sebe[pb]\w*|aslında|meğer|oysa|değil|asıl|yüzünden|gizli\w*|bilmiyor\w*)\b")
+KAPALI = re.compile(r"\b(çünkü|bu yüzden|bu da demek oluyor ki|yani şu)\b")
+
+def words(t): return re.findall(r"[\w'%$.]+", tr_lower(t))
 
 def specificity(t):
     w = words(t)
     if not w: return 0
-    nums = len(CONCRETE.findall(t))
-    vague = sum(1 for x in w if x in VAGUE)
-    filler = sum(1 for x in w if x in FILLER)
+    nums = len(SOMUT.findall(t))
+    vague = sum(1 for x in w if x in MUGLAK)
+    filler = sum(1 for x in w if x in DOLGU)
     s = 34 + nums * 22 - vague * 16 - filler * 5
-    # proper nouns that are not sentence-initial read as named things
+    # cümle başında olmayan büyük harfli kelimeler adı konmuş şeyler gibi okunur
     s += min(18, 6 * sum(1 for x in t.split()[1:] if x[:1].isupper()))
     return max(0, min(100, s))
 
 def address(t):
-    n = len(YOU.findall(t))
-    first = 30 if YOU.search(" ".join(t.split()[:6])) else 0
+    lt = tr_lower(t)
+    ws = [w.strip(".,!?;:'\"") for w in lt.split()]
+    hits = [i for i, w in enumerate(ws) if w and w not in SEN_DEGIL and SEN.fullmatch(w)]
+    hits += [i for i, w in enumerate(ws) if w in ("sen", "siz")]
+    n = len(hits)
+    first = 30 if any(i < 6 for i in hits) else 0
     return max(0, min(100, 26 + n * 20 + first))
 
 def stakes(t):
-    n = len(STAKE.findall(t))
-    return max(0, min(100, 22 + n * 26 + (14 if CONCRETE.search(t) else 0)))
+    n = len(RISK.findall(tr_lower(t)))
+    return max(0, min(100, 22 + n * 26 + (14 if SOMUT.search(t) else 0)))
 
 def curiosity(t):
-    n = len(CURIOSITY.findall(t))
+    lt = tr_lower(t)
+    n = len(MERAK.findall(lt))
     q = 18 if t.strip().endswith("?") else 0
-    # a hook that resolves itself has no gap left
-    closed = -18 if re.search(r"\b(because|so that|which means)\b", t, re.I) else 0
+    # kendi sorusunu kendisi cevaplayan kancada açık kalan merak yoktur
+    closed = -18 if KAPALI.search(lt) else 0
     return max(0, min(100, 24 + n * 17 + q + closed))
 
 def brevity(t):
     n = len(words(t))
     if n == 0: return 0
-    # 9-24 words is the band a spoken hook lands in at ~150wpm inside 10 seconds
-    if 9 <= n <= 24: return 100
-    if n < 9:  return max(30, 100 - (9 - n) * 11)
-    return max(10, 100 - (n - 24) * 7)
+    # Türkçe sondan eklemeli; aynı süre daha az kelimeye sığar. 7-20 kelime, ~130 kelime/dk
+    # hızla 10 saniyede söylenen bir kancanın düştüğü aralıktır.
+    if 7 <= n <= 20: return 100
+    if n < 7:  return max(30, 100 - (7 - n) * 12)
+    return max(10, 100 - (n - 20) * 8)
 
-PROPS = [("SPECIFICITY", specificity), ("ADDRESS", address), ("STAKES", stakes),
-         ("CURIOSITY", curiosity), ("BREVITY", brevity)]
+PROPS = [("ÖZGÜLLÜK", specificity), ("HİTAP", address), ("RİSK", stakes),
+         ("MERAK", curiosity), ("KISALIK", brevity)]
 
 def classify(t):
+    lt = tr_lower(t)
     best, hits = None, 0
     for f in FORMULAS:
-        n = sum(1 for p in f["match"] if re.search(p, t, re.I))
+        n = sum(1 for p in f["match"] if re.search(p, lt))
         if n > hits: best, hits = f, n
-    return (best["name"] if best else "Unclassified"), hits
+    return (best["name"] if best else "Sınıflandırılamadı"), hits
 
 def score(t):
     parts = {n: fn(t) for n, fn in PROPS}
@@ -82,25 +102,25 @@ def score(t):
     name, hits = classify(t)
     return parts, verdict, name, hits
 
-def band(v): return "STRONG" if v >= 72 else "WORKABLE" if v >= 55 else "WEAK"
+def band(v): return "GÜÇLÜ" if v >= 72 else "İDARE EDER" if v >= 55 else "ZAYIF"
+
+FIX = {
+ "ÖZGÜLLÜK": "bir sıfatı bir sayı, bir isim ya da bir tarihle değiştir",
+ "HİTAP": "ilk altı kelimede izleyiciye doğrudan seslen ('sen', '-sın', '-ın')",
+ "RİSK": "mevcut yolda devam etmenin ona neye mal olduğunu söyle",
+ "MERAK": "cümlenin kendi kendini cevaplayan yarısını at",
+ "KISALIK": "7 ile 20 kelime. Yüksek sesle oku, nefesin bittiği yerde dur",
+}
 
 def report(t, parts, verdict, name, hits):
     print(f"\n  {t.strip()}")
     print(f"  {'-' * min(72, max(20, len(t.strip())))}")
     for k, v in parts.items():
         print(f"    {k:<12} {v:3d}  {'#' * (v // 5)}")
-    print(f"    {'VERDICT':<12} {verdict:3d}  {band(verdict)}")
-    print(f"    formula      {name}" + (f"  ({hits} pattern{'s' if hits != 1 else ''} matched)" if hits else "  (no formula matched - that is usually a summary, not a hook)"))
+    print(f"    {'KARAR':<12} {verdict:3d}  {band(verdict)}")
+    print(f"    formül       {name}" + (f"  ({hits} kalıp eşleşti)" if hits else "  (hiçbir formül eşleşmedi - bu genelde kanca değil, özettir)"))
     low = min(parts, key=parts.get)
-    print(f"    weakest      {low} - {FIX[low]}")
-
-FIX = {
- "SPECIFICITY": "swap one adjective for a number, a name or a date",
- "ADDRESS": "say 'you' in the first six words",
- "STAKES": "name what it costs them to keep doing it the current way",
- "CURIOSITY": "cut the half of the sentence that answers itself",
- "BREVITY": "9 to 24 words. Read it out loud and stop where you run out of breath",
-}
+    print(f"    en zayıf     {low} - {FIX[low]}")
 
 def main():
     a = sys.argv[1:]
@@ -109,21 +129,21 @@ def main():
     if "--hook" in a:
         lines = [a[a.index("--hook") + 1]]
     elif a and os.path.exists(a[0]):
-        lines = [l for l in open(a[0]).read().splitlines() if l.strip()]
+        lines = [l for l in open(a[0], encoding="utf-8").read().splitlines() if l.strip()]
     else:
         print(__doc__); sys.exit(1 if not a else 0)
     out = []
     for t in lines:
         parts, verdict, name, hits = score(t)
-        out.append({"hook": t.strip(), "properties": parts, "verdict": verdict,
-                    "band": band(verdict), "formula": name, "matched": hits})
-    out.sort(key=lambda r: -r["verdict"])
+        out.append({"kanca": t.strip(), "ozellikler": parts, "karar": verdict,
+                    "seviye": band(verdict), "formul": name, "eslesme": hits})
+    out.sort(key=lambda r: -r["karar"])
     if as_json:
-        print(json.dumps([{k: v for k, v in r.items() if k != "matched"} for r in out], indent=1)); return
+        print(json.dumps([{k: v for k, v in r.items() if k != "eslesme"} for r in out], indent=1, ensure_ascii=False)); return
     for r in out:
-        report(r["hook"], r["properties"], r["verdict"], r["formula"], r["matched"])
+        report(r["kanca"], r["ozellikler"], r["karar"], r["formul"], r["eslesme"])
     if len(out) > 1:
-        print(f"\n  winner: {out[0]['hook'].strip()}  ({out[0]['verdict']}, {out[0]['band']})\n")
+        print(f"\n  kazanan: {out[0]['kanca'].strip()}  ({out[0]['karar']}, {out[0]['seviye']})\n")
 
 if __name__ == "__main__":
     main()

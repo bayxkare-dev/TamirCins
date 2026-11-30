@@ -1,39 +1,43 @@
 ---
 name: yt-chapters
 description: >-
-  Write YouTube chapters from a transcript, validated against YouTube's own
-  rules so they actually render. Use for "add chapters", "timestamps",
-  "break this video into sections".
+  Bir transkriptten YouTube bölümleri yaz; gerçekten görünsünler diye
+  YouTube'un kendi kurallarına göre doğrulanır. "Bölüm ekle", "zaman damgaları",
+  "timestamp", "bu videoyu bölümlere ayır" isteklerinde kullan.
 ---
 
 # yt-chapters
 
 ```bash
-python3 chapters.py transcript.srt --target 8
+python3 chapters.py transkript.srt --target 8
 ```
 
-## The rules, which are not optional
+## Dil
 
-A chapter list that breaks any of these silently does not become chapters at all - the block just
-sits in the description doing nothing:
+Tüm çıktı ve kullanıcıyla konuşma Türkçedir. Bölüm başlıkları Türkçe yazılır.
 
-- The first entry must be **00:00**.
-- There must be **at least three**.
-- Each must be **at least 10 seconds** long.
+## İsteğe bağlı olmayan kurallar
 
-The tool checks all three and tells you when a list is invalid rather than letting you paste it.
+Bunlardan birini bozan bölüm listesi sessizce bölüme dönüşmez - blok açıklamada hiçbir şey
+yapmadan durur:
 
-## Retitle every line
+- İlk giriş **00:00** olmalı.
+- **En az üç** giriş olmalı.
+- Her biri **en az 10 saniye** sürmeli.
 
-`chapters.py` finds the BOUNDARIES well - it scores the pauses you actually took by how much the
-vocabulary shifts across them. The titles it emits are the topic words, and they are a draft. A
-chapter called "Thumbnails Titles Packaging" is a placeholder. Rewrite each one as the promise of
-that section, in the user's voice, three to five words.
+Araç üçünü de kontrol eder ve geçersiz bir listeyi yapıştırmana izin vermek yerine söyler.
 
-Chapters are also a retention diagnostic: if a section cannot be named in five words, it is two
-sections or it is filler.
+## Her satırı yeniden adlandır
 
-## The gate
+`chapters.py` SINIRLARI iyi bulur - gerçekten verdiğin duraklamaları, iki yanındaki kelime
+değişimine göre puanlar. Ürettiği başlıklar konu kelimeleridir ve taslaktır. "Kapak Görselleri
+Başlıkları" adlı bir bölüm yer tutucudur. Her birini o bölümün vaadi olarak, kullanıcının sesiyle,
+üç ila beş kelimeyle yeniden yaz.
 
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+Bölümler aynı zamanda bir izleyici tutma teşhisidir: bir bölüm beş kelimeyle adlandırılamıyorsa,
+ya iki bölümdür ya da dolgudur.
+
+## Kapı
+
+Burada hiçbir şey yayınlanmaz. Bu skill yazar, yayınlayan kullanıcıdır. Her çıktı kullanıcının
+kopyalayacağı bir blokla biter ve her çalışmanın son satırı şu sorudur: **yayınlayalım mı, değiştirelim mi?**

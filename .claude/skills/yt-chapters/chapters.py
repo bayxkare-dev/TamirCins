@@ -1,29 +1,33 @@
 #!/usr/bin/env python3
-"""chapters.py - YouTube chapters from a timestamped transcript.
+"""chapters.py - zaman damgalı bir transkriptten YouTube bölümleri.
 
-    python3 chapters.py transcript.srt            # or .vtt / whisper .json
-    python3 chapters.py transcript.srt --target 8 --json
+    python3 chapters.py transkript.srt            # ya da .vtt / whisper .json
+    python3 chapters.py transkript.srt --target 8 --json
 
-Prints a description block you can paste straight under a video. YouTube's own rules, enforced here
-rather than assumed: the list must start at 00:00, needs at least three entries, and each chapter
-must be at least 10 seconds long. A block that breaks any of those silently does not become
-chapters, which is why this checks instead of trusting.
+Doğrudan video açıklamasına yapıştırabileceğin bir blok yazdırır. YouTube'un kendi kuralları burada
+varsayılmaz, denetlenir: liste 00:00'da başlamalı, en az üç giriş olmalı ve her bölüm en az 10
+saniye sürmeli. Bunlardan birini bozan blok sessizce bölüme dönüşmez; bu yüzden güvenmek yerine
+kontrol eder.
 
-Boundaries come from the gaps - the pauses you actually took between sections - scored by how long
-the pause was and how much the vocabulary changes across it. It is a first draft you retitle, not a
-summariser.
+Sınırlar boşluklardan gelir - bölümler arasında gerçekten verdiğin duraklamalar - ve duraklamanın
+uzunluğu ile iki yanındaki kelime değişimine göre puanlanır. Yeniden adlandıracağın ilk taslaktır,
+özetleyici değildir.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "yt-edit"))
 from deadair import load, parse_ts  # noqa: E402  (same parser, one implementation)
 
-STOP = set("the a an of for to in on and or is are was were be been with this that it as at by from "
-           "you your i my we our they them he she but so if then than there here what which who how "
-           "when where why not no yes do does did just really very like about into over out up down "
-           "can could will would should have has had get got make made go going went one two".split())
+STOP = set("ve ile bir bu şu o de da ki mi mı mu mü için gibi ama fakat veya ya ben sen biz siz onlar "
+           "benim senin bizim sizin onun bunu şunu bunun şimdi sonra önce daha çok en hem ise eğer "
+           "nasıl neden niye hangi kadar yani işte şey hani tamam evet hayır değil var yok olan olarak "
+           "oldu olur olsun olacak yapıyoruz yapalım bakalım gelelim geçelim diyorum diye böyle şöyle "
+           "artık zaten aslında sadece bütün hepsi tane bugün burada orada şimdiki şeyden şeyi şeyler "
+           "konuşacağız bakacağız göreceğiz anlatacağım göstereceğim hakkında üzerine".split())
+
+def tr_lower(t): return t.replace("İ", "i").replace("I", "ı").lower()
 
 def keywords(text):
-    return {w for w in re.findall(r"[a-z']{4,}", text.lower()) if w not in STOP}
+    return {w for w in re.findall(r"[^\W\d_]{4,}", tr_lower(text)) if w not in STOP}
 
 def mmss(t):
     t = int(t); h, m, s = t // 3600, (t % 3600) // 60, t % 60
@@ -36,7 +40,7 @@ def main():
     a = [x for x in a if not x.startswith("--") and not x.isdigit()]
     if not a or not os.path.exists(a[0]): print(__doc__); sys.exit(1)
     cues = load(a[0])
-    if len(cues) < 6: print("too few cues to chapter"); sys.exit(1)
+    if len(cues) < 6: print("bölümlemek için çok az satır var"); sys.exit(1)
     dur = cues[-1][1]
     cand = []
     for i in range(1, len(cues)):
@@ -58,18 +62,18 @@ def main():
         end = picked[n + 1] if n + 1 < len(picked) else dur
         text = " ".join(c[2] for c in cues if c[0] >= t and c[1] <= end)
         kw = [w for w in keywords(text)]
-        kw.sort(key=lambda w: -text.lower().count(w))
-        title = " ".join(w.capitalize() for w in kw[:3]) or "Section"
+        kw.sort(key=lambda w: -tr_lower(text).count(w))
+        title = " ".join((w[:1].replace("i", "İ").upper() + w[1:]) for w in kw[:3]) or "Bölüm"
         chapters.append({"start": round(t, 2), "label": mmss(t), "draft_title": title,
                          "seconds": round(end - t, 2)})
     ok = len(chapters) >= 3 and chapters[0]["start"] == 0 and all(c["seconds"] >= MIN for c in chapters)
     if as_json:
-        print(json.dumps({"valid": ok, "chapters": chapters}, indent=1)); return
+        print(json.dumps({"valid": ok, "chapters": chapters}, indent=1, ensure_ascii=False)); return
     print()
     for c in chapters: print(f"  {c['label']} {c['draft_title']}")
-    print(f"\n  {len(chapters)} chapters"
-          f"{'' if ok else '  -- INVALID: YouTube needs 3+, a 00:00 first entry and 10s minimum each'}")
-    print("  Retitle every line before pasting. These are the topic words, not your words.\n")
+    print(f"\n  {len(chapters)} bölüm"
+          f"{'' if ok else '  -- GEÇERSİZ: YouTube en az 3 bölüm, 00:00 ile başlayan ilk giriş ve her biri için en az 10sn ister'}")
+    print("  Yapıştırmadan önce her satırı yeniden adlandır. Bunlar konu kelimeleri, senin cümlelerin değil.\n")
 
 if __name__ == "__main__":
     main()
