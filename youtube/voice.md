@@ -16,8 +16,7 @@ Ona ne lazım: tek bir işin **neden** önemli olduğu, **nasıl** yapıldığı
 
 ## How I actually talk
 
-Seslendirme insan değil: **Windows metin okuma sesi** (Microsoft Tolga ya da Edge/Clipchamp Türkçe
-nöral sesler: Ahmet, Emel). Kamera yok, yüz yok — her şeyi animasyon gösterir. Bu yüzden metin kulak
+Seslendirme insan değil: **ElevenLabs — "Yolcu – Charismatic Energetic Expressive"** (voice_id `BBDrztZkxBGUtbn7HTXa`, model `eleven_v4`, İstanbul aksanı, enerjik erkek sesi). Her videoda bu ses kullanılır; değiştirmek için kanal sahibine sorulur. Yedek: Piper `tr_TR-dfki-medium`. Kamera yok, yüz yok — her şeyi animasyon gösterir. Bu yüzden metin kulak
 ve makine için yazılır:
 
 - **Kısa cümle.** En fazla 12 kelime. TTS uzun cümlede tonlamayı düzleştirir.
