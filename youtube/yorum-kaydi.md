@@ -13,3 +13,4 @@ UgzSsvXWbIFV72GEaZx4AaABAg, Ugyfk5_uKpEJKard1094AaABAg, UgwjJDofP85QcJjffWd4AaAB
 - Yorum silme / gizleme / yazar engelleme yapılmaz; yalnızca kanal sahibine önerilir.
 
 ## Kayıt
+- 2026-12-02 · iCyVtzqmpak · UgwjJDofP85QcJjffWd4AaABAg (@TamirCins) · kanal sahibinin onayıyla cevap eklendi: Shorts 04 bağlantısı (cevap id UgwjJDofP85QcJjffWd4AaABAg.AdpUA4BxgcPAdvYDK6E_3t)
