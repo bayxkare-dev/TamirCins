@@ -1,0 +1,15 @@
+# Yorum kaydı — TamirCins
+
+Otomatik yorum takibi bu dosyaya yazar. Her satır: tarih · video · yorum id · yazar · ne yapıldı.
+Bu satırdan önceki yorumlar kanal sahibi tarafından cevaplandı (2026-12-02):
+UgzSsvXWbIFV72GEaZx4AaABAg, Ugyfk5_uKpEJKard1094AaABAg, UgwjJDofP85QcJjffWd4AaABAg
+
+## Kurallar
+- Hitap "sen", samimi, kısa (en fazla 2-3 cümle), kanalın sesi: youtube/voice.md.
+- Uydurma sayı yok: tork, boşluk, basınç, aralık → "kullanım kılavuzundaki değer".
+- Fren, lastik, yakıt, elektrik sorularında güvenlik notu; emin değilse "ustaya göster".
+- Cevaplanmaz, kanal sahibine bildirilir: hakaret/küfür, spam/link, şikâyet, para/iş teklifi,
+  modele özel ve kaynak gerektiren teknik soru, kanalın yanlış bilgi verdiğini söyleyen itiraz.
+- Yorum silme / gizleme / yazar engelleme yapılmaz; yalnızca kanal sahibine önerilir.
+
+## Kayıt
