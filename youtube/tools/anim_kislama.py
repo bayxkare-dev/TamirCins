@@ -129,6 +129,33 @@ def gauge(d, cx, cy, r, k):
     d.line([(cx, cy), (cx + math.cos(ang) * r * .7, cy - math.sin(ang) * r * .7)], fill=YEL, width=8)
     d.ellipse([cx - 12, cy - 12, cx + 12, cy + 12], fill=YEL)
 
+def thumb(d, cx, cy, s, col):
+    d.rounded_rectangle([cx - s * .55, cy - s * .05, cx - s * .25, cy + s * .55], 4, fill=col)
+    d.rounded_rectangle([cx - s * .18, cy - s * .05, cx + s * .55, cy + s * .55], 10, fill=col)
+    d.rounded_rectangle([cx - s * .12, cy - s * .55, cx + s * .12, cy + s * .05], 8, fill=col)
+
+def cta(fr, a):
+    """Abone ol + beğen butonları: kayarak gelir, parmak önce beğen'e sonra abone ol'a basar."""
+    if a <= 0: return
+    lay = fr.layer(); d = ImageDraw.Draw(lay)
+    y = 900; subbed = a > 2.1; liked = a > 1.2
+    lx0, lx1 = 80, 300                                   # BEĞEN
+    d.rounded_rectangle([lx0, y, lx1, y + 96], 48, fill=WHT if not liked else (220, 235, 255))
+    thumb(d, lx0 + 54, y + 46, 42, (40, 110, 230) if liked else NAVY1)
+    d.text((lx0 + 96, y + 28), "BEĞEN", font=font(34), fill=NAVY1)
+    sx0, sx1 = 330, 640                                  # ABONE OL
+    d.rounded_rectangle([sx0, y, sx1, y + 96], 48, fill=(204, 0, 0) if not subbed else (90, 90, 100))
+    ctext(d, y + 26, "ABONE OLUNDU ✓" if subbed else "ABONE OL", font(34 if not subbed else 30), WHT, x=(sx0 + sx1) // 2)
+    # parmak / dokunma halkası
+    if 0.6 < a < 2.8:
+        tx, ty = ((lx0 + lx1) // 2, y + 70) if a < 1.6 else ((sx0 + sx1) // 2, y + 70)
+        press = (a - (1.2 if a < 1.6 else 2.1))
+        r = 26 + max(0, press) * 90
+        if press > 0: d.ellipse([tx - r, ty - r, tx + r, ty + r], outline=(255, 255, 255, int(255 * max(0, 1 - press * 2))), width=6)
+        d.ellipse([tx - 22, ty - 22 + 40, tx + 22, ty + 22 + 40], fill=(255, 220, 190))
+        d.rounded_rectangle([tx - 22, ty + 40, tx + 22, ty + 130], 18, fill=(255, 220, 190))
+    fr.put(lay, ramp(a, 0, .3), dy=int(60 * (1 - ramp(a, 0, .3))))
+
 def snow(fr, t, a=1.0):
     lay = fr.layer(); d = ImageDraw.Draw(lay)
     for x, y, r, v in SNOW:
@@ -233,9 +260,10 @@ def render(t):
         header(fr, a, 0, "KIŞ BAKIMI", ["Baharda ilk", "marşta çalışsın!"], None,
                ["Aküyü sök · Depoyu doldur · Sehpaya al"])
         lay = fr.layer(); d = ImageDraw.Draw(lay)
-        battery(d, W // 2, 640, 330, 160, 1.0, GRN)
-        pill(d, W // 2, 860, "KAYDET", RED, f=font(40))
+        battery(d, W // 2, 600, 330, 160, 1.0, GRN)
+        pill(d, W // 2, 760, "KAYDET", YEL, NAVY1, f=font(36))
         fr.put(lay, ramp(a, .3))
+        cta(fr, a - 0.4)
     return fr.im.convert("RGB")
 
 def main():
