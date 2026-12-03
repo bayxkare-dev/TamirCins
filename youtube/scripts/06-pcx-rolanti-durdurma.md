@@ -29,3 +29,6 @@ Bunu PCX'li bir arkadaşına gönder.
 #hondapcx #pcx125 #scooter #motosiklet #shorts
 **Etiketler:** honda pcx, pcx 125, honda pcx 125, pcx rölanti durdurma, idling stop, pcx stop ediyor, scooter, motosiklet, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-03 · Zapier ile yüklendi · https://www.youtube.com/watch?v=l6qwT8J8GKY · public, kategori 2.
