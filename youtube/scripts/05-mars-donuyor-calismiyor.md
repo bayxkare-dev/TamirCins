@@ -30,3 +30,8 @@ Marşa basınca sadece "tık tık" sesi mi geliyor? O akü: kanaldaki akü video
 #motosiklet #motorbakım #marş #motorçalışmıyor #shorts
 **Etiketler:** motor çalışmıyor, marş basıyor çalışmıyor, motosiklet çalışmıyor, motor marş almıyor, motosiklet arıza, jikle, motor bakımı, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-03 · Zapier (YouTube) ile yüklendi · https://www.youtube.com/watch?v=_hDOZKAQ6OI · public, kategori 2.
+Windsor yüklemesi "rate-limited" dönüyordu: sebep Windsor'ın günlük YouTube API kotasının dolmasıydı.
+Bundan sonra yükleme Zapier'den, okuma/yorum/düzenleme Windsor'dan.
