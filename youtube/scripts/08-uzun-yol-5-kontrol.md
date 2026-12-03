@@ -15,7 +15,7 @@ Bunu kaydet. Yola çıkmadan aç, sırayla bak.
 ```
 Sahneler (sn): 0, 9.6, 16.32, 22.56, 26.8, 34.8, 38.96 · son 42.4 · ipucu stop=30.08
 
-## Yükleme (planlı: 2026-12-04 20:23 TSİ, Zapier)
+## Yükleme (planlı: 2026-12-04 06:00 TSİ, Zapier)
 **Başlık:** Uzun yoldan önce 5 kontrol: 4.'yü kimse yapmıyor 🏍️ #shorts
 **Açıklama:**
 Uzun yola çıkmadan önce 5 dakikalık kontrol:
