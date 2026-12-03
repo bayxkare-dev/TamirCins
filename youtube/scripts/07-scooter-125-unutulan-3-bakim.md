@@ -27,3 +27,6 @@ Scooter'ın bir yıl sonra yavaşladıysa sebep bunlardan biri olabilir. Bir son
 #scooter #125cc #motosiklet #motorbakım #shorts
 **Etiketler:** 125cc scooter, scooter bakımı, scooter bakım nasıl yapılır, şanzıman yağı, varyatör kayışı, varyatör makarası, scooter, motor bakımı, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-03 · Zapier ile yüklendi · https://www.youtube.com/watch?v=1Y10OrRym_0 · public, kategori 2.
