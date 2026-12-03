@@ -4,6 +4,12 @@ Kanal: TamirCins — https://www.youtube.com/@TamirCins
 Niş: motosiklet tamir ve bakım, **animasyonlu Shorts**.
 Bütün yt-* becerileri bu dosyayı okur.
 
+## KESİN KURAL: Kanal yalnızca MOTOSİKLET (ve scooter) kanalıdır
+
+- Araba / otomobil videosu, araba görseli, araba ikonu, araba örneği YOK. Kanal sahibinin kesin talimatı.
+- Kıyas gerekiyorsa bile araba gösterilmez; "yanlış yağ", "uygun olmayan yağ" gibi motosiklet içinden anlatılır.
+- Etiket ve açıklamalarda araba / otomotiv kelimeleri kullanılmaz.
+
 ## Who I am talking to
 
 Bir kişi: **25–30 yaşında, motoru (çoğunlukla 125–250 cc, scooter ya da naked) kendi kullanan,
