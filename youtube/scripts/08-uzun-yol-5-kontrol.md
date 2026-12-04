@@ -29,3 +29,6 @@ Bunu kaydet, yola çıkmadan aç.
 #motosiklet #uzunyol #motorbakım #scooter #shorts
 **Etiketler:** motosiklet uzun yol bakımı, uzun yola çıkmadan önce, motosiklet kontrol listesi, motor bakımı, stop lambası, lastik basıncı, motosiklet, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-04 06:00 TSİ · Zapier ile yüklendi · https://www.youtube.com/watch?v=cuHsDREsqIk · public, kategori 2.
