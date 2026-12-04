@@ -5,7 +5,7 @@ Profil → Profili düzenle.
 
 | Alan | Değer |
 |---|---|
-| Profil fotoğrafı | `instagram/profil-fotografi.png` (1080×1080, yuvarlak kırpmaya uygun) |
+| Profil fotoğrafı | `instagram/profil-fotografi-maskot.png` (maskot yüz kırpması, 1080×1080). Yedek: `instagram/profil-fotografi.png` |
 | Ad (aramada çıkar, en fazla 30) | `TamirCins \| Motosiklet Bakım` |
 | Kullanıcı adı | `tamircins` (değişmedi) |
 | Kategori | Video İçerik Üreticisi |
