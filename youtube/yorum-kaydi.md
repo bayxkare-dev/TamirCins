@@ -1,8 +1,10 @@
-# Yorum kaydı — TamirCins
+# Yorum kaydı — TamirCins (YouTube + Instagram @tamircins)
 
 Otomatik yorum takibi bu dosyaya yazar. Her satır: tarih · video · yorum id · yazar · ne yapıldı.
 Bu satırdan önceki yorumlar kanal sahibi tarafından cevaplandı (2026-12-02):
 UgzSsvXWbIFV72GEaZx4AaABAg, Ugyfk5_uKpEJKard1094AaABAg, UgwjJDofP85QcJjffWd4AaABAg
+
+Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satırlarında platform yazılır (YT / IG).
 
 ## Kurallar
 - Hitap "sen", samimi, kısa (en fazla 2-3 cümle), kanalın sesi: youtube/voice.md.
