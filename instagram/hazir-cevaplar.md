@@ -31,7 +31,7 @@ Instagram: Ayarlar → İşletme/İçerik üreticisi araçları → Kayıtlı ya
 | `/model` | Motorunun marka, model ve yılını yazar mısın? Ona göre daha net cevap vereyim 👍 |
 | `/konu` | Güzel fikir! Konu listemize ekledik, video gelince haber veririz 🏍️ |
 | `/aku` | Önce motor kapalıyken akü voltajını ölç. Marşa basınca sadece "tık tık" geliyorsa sorun büyük ihtimalle akü ya da kutup başları. Akü videomuza bak 🔋 |
-| `/marş` | Marş dönüyor ama çalışmıyorsa önce kırmızı durdurma düğmesine, yan sehpaya ve vitese bak. Videoda 3 kontrolü anlattık 🔧 |
+| `/mars` | Marş dönüyor ama çalışmıyorsa önce kırmızı durdurma düğmesine, yan sehpaya ve vitese bak. Videoda 3 kontrolü anlattık 🔧 |
 | `/fren` | Fren hidroliği azaldıysa eklemeden önce balataya baktır; balata aşındıkça seviye düşer. Fren hayati, emin değilsen ustaya göster 🛑 |
 | `/lastik` | Lastiğin yanında DOT yazısının sonundaki 4 rakam üretim tarihi: ilk ikisi hafta, son ikisi yıl. Çatlak ya da şişlik varsa bekleme 🏍️ |
 | `/isbirligi` | Teşekkürler! İş birliği teklifleri için kanal sahibi sana dönüş yapacak 🤝 |
