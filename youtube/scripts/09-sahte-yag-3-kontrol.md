@@ -28,3 +28,6 @@ Seninkine hangisi gerekiyor, kullanım kılavuzunda yazar. Bunu kaydet.
 #motosiklet #motoryağı #motorbakım #scooter #shorts
 **Etiketler:** sahte motor yağı, motosiklet yağı, motor yağı seçimi, hangi motor yağı kullanılmalı, jaso ma2, debriyaj kayması, motosiklet bakımı, motor bakımı, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-04 06:30 TSİ · Zapier ile yüklendi · https://www.youtube.com/watch?v=4H0-6d5pCAY · public, kategori 2.
