@@ -27,3 +27,6 @@ Ne zaman değişeceği lastiğe göre değişir; emin değilsen ustaya baktır. 
 #motosiklet #motosikletlastiği #motorbakım #scooter #shorts
 **Etiketler:** motosiklet lastik değişimi, motosiklet lastiği, lastik dot kodu, lastik üretim tarihi, lastik aşınma göstergesi, motosiklet bakımı, motor bakımı, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-05 06:02 TSİ · Zapier ile yüklendi · https://www.youtube.com/shorts/KrMwv60N9mE · public, kategori 2.
