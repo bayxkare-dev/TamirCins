@@ -27,3 +27,6 @@ Fren hayati: emin değilsen işi ustaya bırak. Bunu kaydet.
 #motosiklet #frenbalatası #motorbakım #scooter #shorts
 **Etiketler:** motosiklet balata değişimi, motosiklet fren balatası, fren balatası değişimi, fren hidroliği, balata ne zaman değişir, motosiklet bakımı, motor bakımı, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-05 06:30 TSİ · Zapier ile yüklendi · https://www.youtube.com/shorts/8hFgIV8Ylss · public, kategori 2.
