@@ -30,3 +30,6 @@ Bujiyi motor soğukken sök. Tırnak aralığı ve değişim zamanı kullanım k
 #motosiklet #buji #motorbakım #scooter #shorts
 **Etiketler:** motosiklet buji, buji rengi, buji değiştirme, buji nasıl sökülür, buji bakımı, motosiklet tekleme sorunu, motosiklet bakımı, motor bakımı, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-06 06:00 TSİ · Zapier ile yüklendi · https://www.youtube.com/shorts/-R8TWKeAVFo · public, kategori 2.
