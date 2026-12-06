@@ -28,3 +28,6 @@ Hâlâ tekliyorsa yakıt ve elektrik işini ustaya bırak. Bunu kaydet.
 #motosiklet #tekleme #motorbakım #scooter #shorts
 **Etiketler:** motor tekliyor, motor neden tekler, motosiklet tekleme sorunu, tekleme sorunu, motosiklet hava filtresi, buji kapağı, motosiklet buji, motosiklet bakımı, motor bakımı, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-06 06:30 TSİ · Zapier ile yüklendi · https://www.youtube.com/shorts/tMKQz0BaqS8 · public, kategori 2.
