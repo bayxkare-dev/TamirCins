@@ -31,3 +31,6 @@ Eklerken hazne kapağında yazan tipten başkasını koyma. Değişim ve hava al
 #motosiklet #frenhidroliği #motorbakım #scooter #shorts
 **Etiketler:** fren hidroliği, fren hidroliği değişimi, fren hidroliği ne zaman değişir, fren hidroliği değişmezse ne olur, fren yağı değişimi, motosiklet fren hidroliği, motosiklet bakımı, motor bakımı, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-07 09:17 TSİ · Zapier ile yüklendi (06:30 planı engellendi, kanal sahibinin onayıyla elle) · https://www.youtube.com/shorts/AFFGj8Fnp9k · public, kategori 2.

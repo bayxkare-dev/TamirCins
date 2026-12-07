@@ -30,3 +30,6 @@ Sıcak mı soğuk mu ölçüleceği de kullanım kılavuzunda yazar. Bunu kaydet
 #motosiklet #motoryağı #motorbakım #scooter #shorts
 **Etiketler:** motor yağ kontrolü, motor yağı nasıl kontrol edilir, motor yağı seviyesi nasıl ölçülür, motor yağ seviyesi nerede olmalı, yağ çubuğu min max, motosiklet yağ kontrolü, motosiklet bakımı, motor bakımı, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+2026-12-07 09:17 TSİ · Zapier ile yüklendi (06:00 planı engellendi, kanal sahibinin onayıyla elle) · https://www.youtube.com/shorts/lHYsVblxYow · public, kategori 2.
