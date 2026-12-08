@@ -31,3 +31,6 @@ Yağ da önemli: kılavuzda yazmayan yağ debriyajı kaydırabilir. Kaçıran de
 #motosiklet #debriyaj #motorbakım #motorcu #shorts
 **Etiketler:** motor debriyaj, motosiklet debriyaj, debriyaj kaçırıyor, debriyaj kaçırma belirtileri, motosiklet debriyaj balatası, debriyaj kol boşluğu, motosiklet bakımı, motor bakımı, motorcu, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-08 06:00 TSİ (Zapier, public): https://youtube.com/shorts/LGZEGGyQHAY (video id LGZEGGyQHAY)
