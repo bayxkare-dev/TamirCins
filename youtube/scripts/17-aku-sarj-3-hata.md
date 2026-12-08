@@ -31,3 +31,6 @@ Akü şişmiş ya da ısınıyorsa şarjı hemen kes ve ustaya göster. Akım ve
 #motosiklet #akü #motorbakım #scooter #shorts
 **Etiketler:** motosiklet aküsü nasıl şarj edilir, motosiklet akü şarj, akü şarj cihazı, akü nasıl şarj edilir, akü şarj etme, motosiklet aküsü, lityum akü şarj, motosiklet bakımı, scooter, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-08 06:30 TSİ (Zapier, public): https://youtube.com/shorts/diNpyEfNuLQ (video id diNpyEfNuLQ)
