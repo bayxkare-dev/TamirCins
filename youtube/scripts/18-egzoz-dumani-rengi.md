@@ -31,3 +31,6 @@ Duman sürüyorsa usta baksın; motor içi iş tahminle yapılmaz. Bunu kaydet.
 #motosiklet #egzoz #motorbakım #motorcu #shorts
 **Etiketler:** egzoz dumanı, motosiklet egzoz dumanı, mavi duman, siyah duman, beyaz duman, motor yağ yakıyor, motosiklet bakımı, motor bakımı, motorcu, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-09 06:00 TSİ (Zapier, public): https://youtube.com/shorts/spy29NgpGcY (video id spy29NgpGcY)
