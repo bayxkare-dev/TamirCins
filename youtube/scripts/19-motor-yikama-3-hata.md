@@ -29,3 +29,6 @@ Yıkadıktan sonra zinciri kurula ve yağla, yoksa paslanır. İlk çıkışta f
 #motosiklet #motoryıkama #motorbakım #motorcu #shorts
 **Etiketler:** motor yıkama, motosiklet yıkama, motor nasıl yıkanır, basınçlı yıkama, fren diski cila, zincir yağlama, motosiklet bakımı, motor bakımı, motorcu, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-09 06:30 TSİ (Zapier, public): https://youtube.com/shorts/y8Sw_1mTf48 (video id y8Sw_1mTf48)
