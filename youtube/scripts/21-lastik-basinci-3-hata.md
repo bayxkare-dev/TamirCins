@@ -29,3 +29,6 @@ Motosiklet lastik basıncını ölçerken yapılan 3 hata:
 #motosiklet #lastikbasıncı #motorbakım #motorcu #shorts
 **Etiketler:** lastik basıncı, motosiklet lastik basıncı, motor lastik basıncı kaç olmalı, lastik basıncı nasıl ölçülür, manometre, sibop kapağı, motosiklet lastik, motosiklet bakımı, motorcu, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-10 06:30 TSİ (Zapier, public): https://youtube.com/shorts/330hmj6b8aA (video id 330hmj6b8aA)
