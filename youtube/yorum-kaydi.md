@@ -27,3 +27,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-08 · YT · 3KEeyZ1fTqk · UgylRq675StzmUoMhOx4AaABAg (@Mavumoto) · yanlış akü deneyimi; otomatik cevap: akü tipi/değerleri kılavuzda, elektrikte emin değilsen ustaya göster (cevap id UgylRq675StzmUoMhOx4AaABAg.Ae7sB1r1uYXAe99ElKPrfv)
 - 2026-12-08 · YT · diNpyEfNuLQ · UgwmPZ-q5iiTcSxU2Il4AaABAg (@Mavumoto) · 🎉; otomatik cevap: teşekkür (cevap id UgwmPZ-q5iiTcSxU2Il4AaABAg.Ae8qWYySsiSAe99GKZFZdZ)
 - 2026-12-08 · YT · LGZEGGyQHAY · UgwKOx4dkLnyfU8hwt94AaABAg (@Mavumoto) · 🎉; otomatik cevap: teşekkür (cevap id UgwKOx4dkLnyfU8hwt94AaABAg.Ae8qMbKSLkJAe99HByDC0Q)
+- 2026-12-10 · YT · y8Sw_1mTf48 · UgzxewfzJPmvVhECXKJ4AaABAg (@Mavumoto) · 🎉; otomatik cevap: teşekkür + zincir yağlama (cevap id UgzxewfzJPmvVhECXKJ4AaABAg.AeCk0MhIOqJAeE07MBAm1S)
