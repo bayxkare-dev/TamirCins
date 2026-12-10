@@ -30,3 +30,6 @@ Filtreyi motor soğukken sök; yuva açıkken içine toz kaçmasın. Tozlu yolda
 #motosiklet #havafiltresi #motorbakım #motorcu #shorts
 **Etiketler:** hava filtresi, motor hava filtresi, motosiklet hava filtresi, hava filtresi ne zaman değişir, motor gaz yemiyor, siyah duman, buji kararması, motosiklet bakımı, motorcu, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-10 06:00 TSİ (Zapier, public): https://youtube.com/shorts/OT_gNd2-4qM (video id OT_gNd2-4qM)
