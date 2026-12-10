@@ -2,6 +2,7 @@
 
 - Video: https://youtu.be/Ua0qPcK4nJA (10:07, 2026-12-10 yayın)
 - Kaynak: kullanıcı yükledi; başlık/açıklama/etiket Claude tarafından eklendi. Bölüm zamanları otomatik altyazıdan çıkarıldı.
+- Kapak: youtube/kapak/uzun-01.jpg (youtube/tools/kapak_uzun01.py), 2026-12-10 yüklendi
 
 ## Başlık
 Motosiklet Bakımı: Servise Gitmeden 16 Kontrol | Akü, Fren, Lastik, Zincir, Yağ
