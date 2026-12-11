@@ -17,7 +17,7 @@ Sahneler (sn): 0, 6, 13.52, 19.6, 25.84 · son 31.6
 Render: `python3 youtube/tools/anim_yaglama.py youtube/audio/26-yaglama-yolcu.mp3 youtube/audio/26-yaglama-yolcu.mp4 0,6,13.52,19.6,25.84,31.6`
 
 ## Yükleme (planlı: 2026-12-13 06:00 TSİ, Zapier)
-**Başlık:** Zinciri yağlarken bu 3 hatayı yapma! 2.si herkeste var ⛓️ #shorts
+**Başlık:** Zinciri yağlarken bu 3 hatayı yapma! İkincisini herkes yapıyor ⛓️ #shorts
 **Açıklama:**
 Motosiklet zincirini yağlarken en sık yapılan 3 hata:
 1) Motor viteste çalışırken yağlamak: parmağın dişliye kaçabilir. Motoru kapat, tekerleği elle çevir.
