@@ -29,3 +29,6 @@ Karbüratörlü motorda jikleyi açık unutma. Yolda buzlanma varsa hiç çıkma
 #motosiklet #kışınmotor #motorbakım #motorcu #shorts
 **Etiketler:** motor ısıtma, kışın motor ısıtma, motosiklet ısıtma, soğuk havada motor, motor rölantide ısıtılır mı, jikle, soğuk lastik, kışın motosiklet, motorcu, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-11 06:30 TSİ: https://youtube.com/shorts/ehy43ZjTU6Q
