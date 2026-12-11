@@ -30,3 +30,6 @@ Simgeler her motorda farklı olabilir; anlamı kullanım kılavuzunda. Bunu kayd
 #motosiklet #göstergeışıkları #motorbakım #motorcu #shorts
 **Etiketler:** gösterge ışıkları, motosiklet gösterge ışıkları, motor arıza lambası, yağ lambası yanıyor, hararet lambası, akü lambası yanıyor, motor ikaz lambaları, motosiklet bakımı, motorcu, shorts
 **Kategori:** Otomobiller ve Taşıtlar (2)
+
+## Yayın
+- 2026-12-11 06:01 TSİ: https://youtube.com/shorts/a42OfzJdox4
