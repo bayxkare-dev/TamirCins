@@ -28,3 +28,6 @@ Yeni bir ses duyduysan sebebini bulmadan uzun yola çıkma. Bunu kaydet.
 #motosiklet #motorsesi #motorbakım #motorcu #shorts
 **Etiketler:** motor sesi, motosiklet sesi, motordan ses geliyor, fren sürtme sesi, balata sesi, zincir sesi, zincir şakırtısı, motor vuruntu sesi, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/P4fVMoyEpnY (2026-12-12 06:00 TSİ, Zapier)
