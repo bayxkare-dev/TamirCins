@@ -6,7 +6,7 @@ Yani her gün 2 yeni Shorts üretilir; YouTube'a ve Instagram'a onay sorulmadan 
 ## Takvim
 - YouTube: her gün 06:00 ve 06:30 TSİ (Zapier, tek seferlik görevler).
 - Instagram Reels: her gün 07:00 ve 20:30 TSİ, reels-kuyruk.json'daki ilk "bekliyor" öğe.
-- Üretim: her gün öğlen; hep bir gün önde kal. Planlanmış ilk boş günü (yarın ya da sonrası) doldur.
+- Üretim: her gece 21:43 TSİ (görev trig_0177juetzCoXtaWEU1k6kp1H); ertesi günün 06:00 ve 06:30 videolarını seç, hazırla, planla. Kanal sahibi 2026-12-12: "Youtube için hergün paylaşılacak videoyu bir önceki gece sen seçerek hazırla ve planla".
 
 ## Üretim adımları (her video için)
 1. Konu: kanalın iyi işleyen kalıpları (belirtiden teşhis, "3 hata", "3 işaret", "hemen dur").
