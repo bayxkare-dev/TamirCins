@@ -1,0 +1,235 @@
+{
+  "_aciklama": "Instagram @tamircins Reels kuyruğu. Her planlı paylaşım 'durum':'bekliyor' olan İLK öğeyi Windsor instagram create_video_post ile paylaşır (is_ai_generated true, share_to_feed true), sonra 'durum':'paylaşıldı', 'media_id' ve 'tarih' yazar. Kural: yalnızca motosiklet; araba/otomotiv kelimesi yok (youtube/voice.md). Yeni videolar sona eklenir. Kapak: öğede 'thumb_offset' (ms) varsa create_video_post'a thumb_offset olarak geçirilir (hook karesi).",
+  "hesap": "17841451714263362",
+  "taban_url": "https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/",
+  "kuyruk": [
+    {
+      "no": 1,
+      "dosya": "02-aku-5-belirti-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Akün bitmek üzere mi? 5 belirti 🔋\n1) Marş zor basıyor\n2) Farlar sönük\n3) Akü uyarı ışığı yanıyor\n4) Kutup başlarında tortu var\n5) Akü 4-5 yaşında\nMotor kapalıyken voltajı ölç: 12,6 V tam dolu · 12,4 V şarj gerekli · 12,2 V altı değişim riski (12 V kurşun-asit/AGM).\nBunu kaydet 📌\n\n#motosiklet #motorbakım #akü #scooter #motorcu #reels",
+      "media_id": "18103230266091795",
+      "tarih": "2026-12-04 (elle, kanal sahibinin isteğiyle)"
+    },
+    {
+      "no": 2,
+      "dosya": "03-kislama-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Motoru kışa bırakmadan önce 3 adım ❄️\n1) Aküyü sök, serin ve kuru yerde sakla, akıllı şarj cihazına bağla\n2) Depoyu tam doldur (boş depoda nem ve pas), yakıt katkısını şişedeki talimata göre ekle\n3) Lastik basıncını kılavuzdaki değere getir, motoru sehpaya al\nBunu kaydet, baharda ilk marşta çalışsın 📌\n\n#motosiklet #kışbakımı #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 7000,
+      "media_id": "18100953182444170",
+      "tarih": "2026-12-05 sabah (hesap Creator'a geri alındıktan sonra)"
+    },
+    {
+      "no": 3,
+      "dosya": "04-zincir-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Zincir boşluğunu yanlış yerden ölçme ⚙️\nZincir her yerde aynı gergin değil. Arka tekerleği döndür, her çeyrek turda alt koldan ölç, ayarı EN GERGİN noktada yap. Doğru boşluk kullanım kılavuzunda.\nVites ve sehpa: kılavuz hangi şartta ölç diyorsa ona uy.\nBunu kaydet 📌\n\n#motosiklet #zincirayarı #motorbakım #motorcu #reels",
+      "thumb_offset": 5800,
+      "media_id": "18142727938759984",
+      "tarih": "2026-12-05 sabah (4 Aralık 20:30 telafisi, kanal sahibinin isteğiyle)"
+    },
+    {
+      "no": 4,
+      "dosya": "05-mars-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Marş dönüyor ama motor çalışmıyor mu? Servise gitmeden 3 kontrol 🔧\n1) Kırmızı durdurma düğmesi \"çalış\" konumunda mı?\n2) Yan sehpa kalkık, vites boşta mı? (Bazı motorlar debriyaj çekilmeden çalışmaz)\n3) Soğuk sabah: karbüratörlüde jikle; enjeksiyonluda kontağı aç, pompa sesi bitsin, sonra marş\nKılavuzda aksi yoksa marşa basarken gaza dokunma.\nBunu kaydet 📌\n\n#motosiklet #motorçalışmıyor #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 7000,
+      "media_id": "18231762508338269",
+      "tarih": "2026-12-06 07:00 TSİ (planlı)"
+    },
+    {
+      "no": 5,
+      "dosya": "06-pcx-rolanti-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "PCX kırmızı ışıkta stop mu ediyor? Arıza değil 🛵\nBüyük ihtimalle rölanti durdurma sistemi: beklerken motoru kapatır, gazı çevirince çalışır. İstemiyorsan sağ el kumandasındaki düğmeyi kapat (yeri kılavuzda).\nMarşa basarken fren koluna basmazsan ya da yan sehpa açıksa motor çalışmaz.\nHer model/yılda yok, kılavuzuna bak.\nPCX'li bir arkadaşına gönder 📤\n\n#hondapcx #pcx125 #scooter #motosiklet #motorcu #reels",
+      "thumb_offset": 8300,
+      "media_id": "18120458297107545",
+      "tarih": "2026-12-06 akşam (20:30 telafisi, kanal sahibinin isteğiyle)"
+    },
+    {
+      "no": 6,
+      "dosya": "07-scooter-125-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "125'lik scooter'ında bir değil 2 yağ var! Unutulan 3 bakım 🛵\n1) Şanzıman (dişli) yağı: motor yağından ayrı, aralığı kılavuzda\n2) Varyatör kayışı: aşındıkça çekiş düşer, koparsa yolda kalırsın\n3) Varyatör makaraları: aşınınca kalkışta güç kaybı ve titreme\nBir sonraki bakımda ustana bu üçünü sor 📌\n\n#scooter #125cc #motorbakım #motosiklet #motorcu #reels",
+      "thumb_offset": 9000,
+      "media_id": "18123795550988057",
+      "tarih": "2026-12-07 07:00 TSİ (planlı)"
+    },
+    {
+      "no": 7,
+      "dosya": "08-uzun-yol-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Uzun yoldan önce 5 kontrol: 4.'yü kimse yapmıyor 🏍️\n1) Lastikler: basınç soğukken, değer kılavuzda; diş ve çatlak\n2) Frenler: kol sertliği, balata, hidrolik\n3) Yağ seviyesi (varsa soğutma suyu)\n4) Arka stop lambası: kendin göremezsin, frene bas birine baktır\n5) Zincir/kayış: gergin mi, yağlı mı\nBunu kaydet 📌\n\n#motosiklet #uzunyol #motorbakım #motorcu #reels",
+      "thumb_offset": 9300,
+      "media_id": "17895442269456813",
+      "tarih": "2026-12-07 akşam (20:30 telafisi, kanal sahibinin isteğiyle)"
+    },
+    {
+      "no": 8,
+      "dosya": "09-sahte-yag-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Motor yağın sahte olabilir! Almadan önce 3 kontrol 🛢️\n1) Kapak ve mühür sağlam mı?\n2) Etikette parti numarası ve üretim tarihi basılı mı? Çok ucuzsa şüphelen, yetkili satıcıdan al\n3) Debriyajı yağın içinde çalışan motorlarda kutuda JASO MA / MA2 yazısını ara. Yanlış yağ debriyajı kaydırabilir\nBunu kaydet 📌\n\n#motosiklet #motoryağı #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 9300,
+      "media_id": "18099175832669405",
+      "tarih": "2026-12-08 07:09 TSİ"
+    },
+    {
+      "no": 9,
+      "dosya": "10-lastik-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Motosiklet lastiğin dişli görünse de ölmüş olabilir! 3 işaret 🏍️\n1) Aşınma göstergesi: diş çıkıntılarla aynı seviyeye indiyse değiştir\n2) Üretim tarihi: DOT yazısının sonundaki 4 rakam (ilk ikisi hafta, son ikisi yıl). Yaşlı lastik sertleşir\n3) Yan yüzeyde çatlak, şişlik ya da ortası düzleşmiş sırt\nEmin değilsen ustaya baktır. Bunu kaydet 📌\n\n#motosiklet #motosikletlastiği #motorbakım #motorcu #reels",
+      "thumb_offset": 10300,
+      "media_id": "18104148122413176",
+      "tarih": "2026-12-08 20:45 TSİ"
+    },
+    {
+      "no": 10,
+      "dosya": "11-balata-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Fren hidroliği azaldı mı? Eklemeden önce bak! 🛑\n1) Balata kalınlığı: aşınma çentiği kaybolduysa değiştir\n2) Metal sürtme sesi: balata bitmiş, disk zarar görüyor olabilir\n3) Balata aşındıkça hazne seviyesi düşer: sızıntı yoksa önce balataya baktır\nFren hayati, emin değilsen ustaya bırak. Bunu kaydet 📌\n\n#motosiklet #frenbalatası #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 10000,
+      "not": "Paylaşım isteği zaman aşımına uğradı; kanal sahibi profilde göründüğünü doğruladı. media_id Windsor verisinde henüz yok.",
+      "tarih": "2026-12-09 07:09 TSİ",
+      "media_id": "bilinmiyor"
+    },
+    {
+      "no": 11,
+      "dosya": "12-buji-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Bujinin rengi motorun içini anlatır! 4 renk, 4 anlam 🔥\n1) Açık kahve / gri: her şey yolunda\n2) Siyah, kuru is: zengin karışım, önce hava filtresine bak\n3) Islak, yağlı: yağ yakıyor olabilir, ustaya göster\n4) Bembeyaz: fakir karışım ya da aşırı ısınma, usta işi\nBujiyi motor soğukken sök; tırnak aralığı kılavuzda.\nBunu kaydet 📌\n\n#motosiklet #buji #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 5000,
+      "media_id": "17920687839499403",
+      "tarih": "2026-12-09 20:30 TSİ"
+    },
+    {
+      "no": 12,
+      "dosya": "13-tekleme-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Motorun tekliyor mu? Servise gitmeden 3 kontrol 🔧\n1) Buji ve kapağı: gevşek kapak, çatlak kablo kıvılcımı kaçırır\n2) Hava filtresi: tıkalıysa motor boğulur, kılavuza göre temizle/değiştir\n3) Yakıt: uzun bekleyen benzin bayatlar, su karışabilir; taze benzinle dene\nHâlâ tekliyorsa yakıt ve elektrik işi ustaya.\nBunu kaydet 📌\n\n#motosiklet #tekleme #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 3500,
+      "media_id": "17915064654305344",
+      "tarih": "2026-12-10 07:00 TSİ"
+    },
+    {
+      "no": 13,
+      "dosya": "14-yag-seviye-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Yağ seviyesini yan sehpada ölçme! Doğrusu 3 adım 🛢️\n1) Motoru dik tut: orta sehpa ya da biri tutsun\n2) Kılavuzdaki gibi ölç: vidalı çubuk, oturtulan çubuk ya da gözetleme camı\n3) Seviye alt ve üst çizgi arasında olmalı; fazla yağ da zarar verir\nSıcak mı soğuk mu ölçülür? Kılavuzda yazar.\nBunu kaydet 📌\n\n#motosiklet #motoryağı #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 3000,
+      "media_id": "17929249938440750",
+      "tarih": "2026-12-10 20:57"
+    },
+    {
+      "no": 14,
+      "dosya": "15-hidrolik-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Fren hidroliği azalmasa da eskir! 3 işaret 🛑\nHavadaki nemi çeker; nemli hidrolik erken kaynar, uzun inişte kol süngerleşebilir.\n1) Rengi koyulaştı (hazne camına bak)\n2) Fren kolu yumuşadı\n3) Değişim zamanı geçti; süresi kılavuzda\nEklerken kapakta yazan tipten başkasını koyma. Değişim ve hava alma usta işi.\nBunu kaydet 📌\n\n#motosiklet #frenhidroliği #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 3000,
+      "media_id": "18170872948486296",
+      "tarih": "2026-12-11 07:10"
+    },
+    {
+      "no": 15,
+      "dosya": "16-debriyaj-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Debriyaj kaçırıyor mu? 3 işaret ⚙️\nGaz veriyorsun, devir yükseliyor ama motor gitmiyor mu?\n1) Devir çıkıyor, hız gelmiyor (yokuşta ve sert gazda belli olur)\n2) Sürüşten sonra yanık balata kokusu\n3) Kolda boşluk kalmadı; ölçüsü kılavuzda\nKılavuzda yazmayan yağ da debriyajı kaydırabilir. Balata değişimi usta işi.\nBunu kaydet 📌\n\n#motosiklet #debriyaj #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 4500,
+      "media_id": "17981429244177255",
+      "tarih": "2026-12-11 20:35"
+    },
+    {
+      "no": 16,
+      "dosya": "17-akusarj-yolcu.mp4",
+      "durum": "paylaşıldı",
+      "caption": "Aküyü şarj ederken bu 3 hatayı yapma! 🔋\n1) Yanlış cihaz: akü tipi üstünde yazar, cihaz o tipi desteklemeli (lityuma her cihaz uymaz)\n2) Yanlış sıra: kırmızı +, siyah −, en son priz; sökerken tam tersi\n3) Kapalı yerde şarj: gaz çıkabilir, havadar yerde ve ateşten uzak\nAkü şiştiyse ya da ısınıyorsa şarjı kes, ustaya göster. Akım ve süre etikette ve cihaz kılavuzunda.\nBunu kaydet 📌\n\n#motosiklet #akü #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 3000,
+      "media_id": "18034816541858992",
+      "tarih": "2026-12-12 09:20"
+    },
+    {
+      "no": 17,
+      "dosya": "18-duman-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Egzoz dumanının rengi sorunu söyler! 3 renk 💨\n1) Mavi: dört zamanlı motorda yağ yakıyor; yağ seviyesini sık kontrol et\n2) Siyah: fazla yakıt yanıyor; önce hava filtresine bak\n3) Beyaz: soğuk sabah ince buhar normal; ısınınca da kalın duman sürüyorsa sıvı soğutmalı motorda soğutma suyu yanıyor olabilir\nDuman sürüyorsa usta baksın.\nBunu kaydet 📌\n\n#motosiklet #egzoz #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 4300
+    },
+    {
+      "no": 18,
+      "dosya": "19-yikama-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Motoru yıkarken bu 3 hatayı yapma! 🚿\n1) Basınçlı suyu soketlere, rulmanlara, göstergeye yakından tutma\n2) Sıcak motoru yıkama: önce soğumasını bekle\n3) Fren diskine cila değmesin: fren tutmaz\nYıkadıktan sonra zinciri kurula ve yağla. İlk çıkışta frenleri yavaşça dene.\nBunu kaydet 📌\n\n#motosiklet #motoryıkama #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 4200
+    },
+    {
+      "no": 19,
+      "dosya": "20-filtre-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Motorun gaz yemiyor mu? Hava filtresine bak! 3 işaret 🌀\n1) Gaz verince boğuluyor, hızlanma geç geliyor\n2) Yakıt tüketimi arttı\n3) Egzozdan siyah duman, kararmış buji\nFiltreyi ışığa tut; ışık geçmiyorsa değiştir. Kâğıt filtre yıkanmaz. Aralık kılavuzda. Motor soğukken sök, yuvaya toz kaçmasın.\nBunu kaydet 📌\n\n#motosiklet #havafiltresi #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 4500
+    },
+    {
+      "no": 20,
+      "dosya": "21-basinc-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Lastik basıncını ölçerken bu 3 hatayı yapma! 🛞\n1) Sıcak lastikte ölçmek: soğukken ölç\n2) Ön ve arka aynı sanmak: değer kılavuzda ya da motordaki etikette\n3) Göz kararı bakmak: manometre kullan\nSibop kapağını geri tak. Eksik basınç virajda tutuşu düşürür.\nBunu kaydet 📌\n\n#motosiklet #lastikbasıncı #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 3500
+    },
+    {
+      "no": 21,
+      "dosya": "22-isik-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Bu ışık yanarsa hemen dur! Gösterge renk kuralı 🚨\n🔴 Yağ lambası: güvenli yere çek, motoru kapat\n🔴 Termometre: dur, soğumasını bekle; kapağı sıcakken açma\n🔴 Akü lambası: akü bitmeden ustaya git\n🟡 Motor lambası: ilk fırsatta baktır\nSimgelerin anlamı kullanım kılavuzunda.\nBunu kaydet 📌\n\n#motosiklet #göstergeışıkları #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 4500
+    },
+    {
+      "no": 22,
+      "dosya": "23-isitma-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Kışın motoru ısıtırken bu 3 hatayı yapma! ❄️\n1) Dakikalarca rölanti: kısa bekle, sakin sürerek ısıt\n2) Soğuk motora yüksek devir: gazı sonuna kadar açma\n3) Soğuk lastik az tutar: ilk virajlara yavaş gir\nKarbüratörlüde jikleyi açık unutma. Buzlanma varsa hiç çıkma.\nBunu kaydet 📌\n\n#motosiklet #kışınmotor #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 3300
+    },
+    {
+      "no": 23,
+      "dosya": "24-ses-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Motordan bu sesi duyarsan dur! 3 ses, 3 anlam 🔊\n1) Frende metal sürtme: balata bitmiş olabilir, freni hemen ustaya baktır\n2) Zincirden şakırtı: gevşek ya da kuru; boşluğunu ölç, yağla (değer kılavuzda)\n3) Motordan metalik vuruntu: yağ seviyesine bak, ses sürüyorsa motoru zorlama, ustaya göster\nSebebini bulmadan uzun yola çıkma.\nBunu kaydet 📌\n\n#motosiklet #motorsesi #motorbakım #scooter #motorcu #reels",
+      "thumb_offset": 4500
+    },
+    {
+      "no": 24,
+      "dosya": "25-yagmur-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Yağmurda motorla bu 3 yere basma! 🌧️\n1) Beyaz çizgiler: ıslakken buz gibi kayar; üstünde fren yapma, yatırma\n2) Rögar kapağı, metal plaka: tekerleği düz tut, gazı sabit geç\n3) Gökkuşağı gibi parlayan leke: mazot ya da yağ; etrafından dolaş\nYağmurun ilk dakikaları en kaygan an. Frene yumuşak bas, mesafeyi aç.\nBunu kaydet 📌\n\n#motosiklet #yağmurdamotor #güvenlisürüş #scooter #motorcu #reels",
+      "thumb_offset": 4500
+    },
+    {
+      "no": 25,
+      "dosya": "26-yaglama-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Zinciri yağlarken bu 3 hatayı yapma! ⛓️\n1) Motor viteste çalışırken yağlamak: parmağın dişliye kaçabilir. Motoru kapat, tekerleği elle çevir\n2) Yağı zincirin dışına sıkmak: yağ iç tarafa, baklaların arasına sıkılır\n3) Fazlasını silmemek: fazla yağ toz çeker, kir pastasına döner. Bezle sil\n⚠️ Yağ arka lastiğe ve fren diskine değmesin; değerse hemen temizle. Yağ türü ve aralığı kılavuzda.\nBunu kaydet 📌\n\n#motosiklet #zincir #zinciryağlama #motorbakım #motorcu #reels",
+      "thumb_offset": 4500
+    },
+    {
+      "no": 26,
+      "dosya": "27-kask-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Kaskın seni korumayabilir! Değiştirmen gereken 3 işaret 🪖\n1) Düştü ya da darbe aldı: dışı sağlam görünse de içindeki köpük ezilmiş olabilir\n2) Başında oynuyor: iç süngerler gevşedi, kask tam oturmuyor\n3) Toka ve kayış yıprandı: kazada kaskı başında tutan şey o kayış\n⚠️ Kaskın kullanım ömrü kendi kılavuzunda yazar. Sertifikalı kask al.\nBunu kaydet 📌\n\n#motosiklet #kask #motosikletkaskı #güvenlisürüş #motorcu #reels",
+      "thumb_offset": 4200
+    },
+    {
+      "no": 27,
+      "dosya": "28-kayis-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Scooter kayışı kopmadan önce bu 3 işareti verir! ⚠️\n1) Kalkışta titreme ve sarsıntı: kayış ya da kasnak aşınmış olabilir\n2) Hızlanırken cıyaklama sesi: kayış kayıyor\n3) Son hız düştü, yokuşta zorlanıyor: kayış incelmiş\nDeğişim aralığı kılavuzda yazar. Yolda koparsa seni yolda bırakır; değişimi ustaya yaptır.\nBunu kaydet 📌\n\n#scooter #motosiklet #kayış #motorbakım #motorcu #reels",
+      "thumb_offset": 4500
+    },
+    {
+      "no": 28,
+      "dosya": "29-gidon-yolcu.mp4",
+      "durum": "bekliyor",
+      "caption": "Gidon titriyorsa bu 3 sebebe bak! 🏍️\n1) Lastik balansı bozuk: belli bir hızda titrer. Balans yaptır\n2) Jant eğri ya da lastik şişkin: tekerleği yavaşça çevir, yalpalıyor mu bak\n3) Gidon rulmanı gevşek: ön freni sıkıp ileri geri ittiğinde tık tık hissedersin\n⚠️ Frende titreme artıyorsa disk eğri olabilir. Ustaya göster, böyle uzun yola çıkma.\nBunu kaydet 📌\n\n#motosiklet #gidon #motorbakım #güvenlisürüş #motorcu #reels",
+      "thumb_offset": 4000
+    }
+  ]
+}
