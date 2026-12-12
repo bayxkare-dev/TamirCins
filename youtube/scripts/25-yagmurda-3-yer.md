@@ -28,3 +28,6 @@ Yağmurun ilk dakikalarında yol en kaygandır. Frene yumuşak bas, takip mesafe
 #motosiklet #yağmurdamotor #güvenlisürüş #motorcu #shorts
 **Etiketler:** yağmurda motor, yağmurda motosiklet sürmek, ıslak yolda motor, kaygan yol, rögar kapağı, beyaz çizgi kayar, mazot lekesi, güvenli sürüş, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/MltHFjVbVjY (2026-12-12 06:30 TSİ, Zapier)
