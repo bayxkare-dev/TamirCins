@@ -29,3 +29,6 @@ Bunu kaydet.
 #motosiklet #kask #motosikletkaskı #motorcu #shorts
 **Etiketler:** kask, motosiklet kaskı, kask ne zaman değişir, kask ömrü, kask değiştirme, düşen kask, motorcu güvenliği, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/fZ-SKwTFQyY (2026-12-13 06:30 TSİ, Zapier)
