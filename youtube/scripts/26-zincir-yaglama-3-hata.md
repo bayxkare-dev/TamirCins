@@ -29,3 +29,6 @@ Bunu kaydet.
 #motosiklet #zincir #zinciryağlama #motorbakım #shorts
 **Etiketler:** zincir yağlama, motosiklet zincir yağlama, zincir nasıl yağlanır, zincir spreyi, zincir bakımı, motosiklet bakımı, zincir temizliği, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/3uy0thqLy_s (2026-12-13 06:00 TSİ, Zapier)
