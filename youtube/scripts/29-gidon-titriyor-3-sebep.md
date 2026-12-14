@@ -28,3 +28,6 @@ Bunu kaydet.
 #motosiklet #gidon #motorbakım #güvenlisürüş #shorts
 **Etiketler:** gidon titremesi, motor gidon titriyor, gidon neden titrer, lastik balansı, jant eğri, gidon rulmanı, fren yaparken titreme, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/EDNoT5ofAQ8 (2026-12-14 06:30 TSİ, Zapier)
