@@ -28,3 +28,6 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-08 · YT · diNpyEfNuLQ · UgwmPZ-q5iiTcSxU2Il4AaABAg (@Mavumoto) · 🎉; otomatik cevap: teşekkür (cevap id UgwmPZ-q5iiTcSxU2Il4AaABAg.Ae8qWYySsiSAe99GKZFZdZ)
 - 2026-12-08 · YT · LGZEGGyQHAY · UgwKOx4dkLnyfU8hwt94AaABAg (@Mavumoto) · 🎉; otomatik cevap: teşekkür (cevap id UgwKOx4dkLnyfU8hwt94AaABAg.Ae8qMbKSLkJAe99HByDC0Q)
 - 2026-12-10 · YT · y8Sw_1mTf48 · UgzxewfzJPmvVhECXKJ4AaABAg (@Mavumoto) · 🎉; otomatik cevap: teşekkür + zincir yağlama (cevap id UgzxewfzJPmvVhECXKJ4AaABAg.AeCk0MhIOqJAeE07MBAm1S)
+- 2026-12-13 · IG · motor yıkama Reels · 18122229122093903 (darktork07) · "Mt07 ateşleme bobini su alıyor bujiye tek silindir çalışıyor"; otomatik cevap (2026-12-14): başlığı sök kurut, bobin/başlıkta çatlak kontrolü, elektrikte emin değilsen ustaya göster (cevap id 17981378621938151). Not: cevapta "kıl gibi" yerine yazım hatasıyla "kılıç gibi" yazıldı; silme yapılmadı, kanal sahibine bildirildi
+- 2026-12-13 · IG · motor yıkama Reels · 17897449161621707 (mavumotor) · bobin bağlantısında çatlak deneyimi; otomatik cevap: teşekkür + ince çatlak su alır (cevap id 17924443737533135)
+- 2026-12-13 · IG · motor yıkama Reels · 18119365277030015 (mavumotor) · "@darktork07 Allah yardımcın olsun"; başka kullanıcıya yazılmış, cevap yok
