@@ -28,3 +28,6 @@ Bunu kaydet.
 #scooter #motosiklet #kayış #motorbakım #shorts
 **Etiketler:** scooter kayış, scooter kayışı ne zaman değişir, kayış koptu, cvt kayış, scooter titreme, scooter cıyaklama sesi, scooter çekmiyor, scooter bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/rezk_0E5muc (2026-12-14 06:00 TSİ, Zapier)
