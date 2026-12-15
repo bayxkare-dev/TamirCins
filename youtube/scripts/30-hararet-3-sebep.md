@@ -28,3 +28,6 @@ Bunu kaydet.
 #motosiklet #hararet #motorbakım #scooter #shorts
 **Etiketler:** motor hararet yapıyor, motosiklet hararet, hararet neden olur, soğutma suyu, radyatör temizliği, fan çalışmıyor, hararet ışığı, motosiklet bakımı, scooter, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/kw5Mu3lXglk (2026-12-15 06:00 TSİ, Zapier)
