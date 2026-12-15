@@ -28,3 +28,6 @@ Bunu kaydet.
 #motosiklet #vites #debriyaj #motorbakım #shorts
 **Etiketler:** vites zor geçiyor, motosiklet vites sert, vites geçmiyor, debriyaj ayarı, motor yağı değişimi, vites pedalı, vites boşa kaçıyor, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/YNbTIrNy-ZU (2026-12-15 06:30 TSİ, Zapier)
