@@ -91,6 +91,11 @@ def pill(d, cx, y, s, bg, fg=WHT, f=None):
     f = f or font(34); b = d.textbbox((0, 0), s, font=f); w = b[2] - b[0] + 60
     d.rounded_rectangle([cx - w / 2, y, cx + w / 2, y + 64], 32, fill=bg); ctext(d, y + 12, s, f, fg, x=cx)
 
+def bolum(d, n):
+    """Seri etiketi (büyüme kuralı, Shorts 34+): hook karesinin en üstünde küçük "BÖLÜM NN"."""
+    f = font(24, "Black"); s = f"BÖLÜM {n}"; b = d.textbbox((0, 0), s, font=f); w = b[2] - b[0] + 36
+    d.rounded_rectangle([W // 2 - w / 2, 28, W // 2 + w / 2, 70], 21, fill=YEL); ctext(d, 34, s, f, NAVY1)
+
 def check(d, cx, cy, r, ok):
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GRN if ok else RED)
     if ok: d.line([(cx - r * .45, cy), (cx - r * .1, cy + r * .4), (cx + r * .5, cy - r * .35)], fill=WHT, width=10)
