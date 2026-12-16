@@ -33,6 +33,6 @@ Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye d
    mutlaka o sırayla üretilir.
 3. Kapanış ekranı: pill "KAYDET" yerine "TAKİP ET" (aynı yer, y600); cta() maskot aynen kalır.
 4. Açıklama/caption sonu: "Takip et 👉 sıradaki bölüm: <konu>" + "Motorunun modelini yorumlara yaz, cevaplayalım 👇".
-5. Başlıklar çeşitlensin: art arda iki video aynı kalıpla ("3 hata"/"3 işaret") başlamasın; soru, "bunu duyuyorsan dur",
-   "kimse bilmiyor" gibi kancalar. Model adları (PCX, NMAX, Activa, CG vb.) yalnızca bilgi gerçekten geçerliyse
+5. Başlıklar çeşitlensin: art arda iki video aynı kalıpla ("3 hata"/"3 işaret") başlamasın; soru, "bunu duyuyorsan dur", "hemen dur"
+   gibi kancalar ("kimse bilmiyor" voice.md'de yasak). Model adları (PCX, NMAX, Activa, CG vb.) yalnızca bilgi gerçekten geçerliyse
    ve genel ifadeyle ("PCX, NMAX gibi scooterlarda"); modele özgü uydurma bilgi yok, kılavuza yönlendir.
