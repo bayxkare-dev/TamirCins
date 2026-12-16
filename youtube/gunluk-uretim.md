@@ -11,7 +11,7 @@ Yani her gün 2 yeni Shorts üretilir; YouTube'a ve Instagram'a onay sorulmadan 
 ## Üretim adımları (her video için)
 1. Konu: kanalın iyi işleyen kalıpları (belirtiden teşhis, "3 hata", "3 işaret", "hemen dur").
    Daha önce yapılan konuları tekrarlama (youtube/scripts listesine bak). YALNIZCA motosiklet/scooter; araba ve otomotiv asla.
-2. Metin: ~30 sn, "Bir. İki. Üç." yapısı, sonda "Bunu kaydet." Uydurma sayı yok, değerler kılavuzda.
+2. Metin: ~30 sn, "Bir. İki. Üç." yapısı, sonda takip çağrısı (aşağıdaki Büyüme kuralları). Uydurma sayı yok, değerler kılavuzda.
    Fren, lastik, yakıt ve elektrik konularında güvenlik notu.
 3. Ses: ElevenLabs flow akBkziwmXWrLQO8CSBaj, voice Yolcu BBDrztZkxBGUtbn7HTXa, eleven_v4,
    generations_count 1, asla tekrar üretme. mp3'ü hemen indir: youtube/audio/NN-ad-yolcu.mp3.
@@ -21,4 +21,18 @@ Yani her gün 2 yeni Shorts üretilir; YouTube'a ve Instagram'a onay sorulmadan 
 6. youtube/scripts/NN-....md: metin, sahneler, render komutu, "## Yükleme" (başlık, açıklama, etiketler, kategori 2).
 7. Commit + push; raw URL'nin 200 döndüğünü doğrula.
 8. Yükleme görevleri: 06:00 ve 06:30 TSİ tek seferlik görev (Shorts 26/27 görevlerinin formatı).
-9. Reels kuyruğuna ekle (caption "Bunu kaydet 📌" + hashtag'ler, #reels ile biter; thumb_offset = hook karesi).
+9. Reels kuyruğuna ekle (caption Büyüme kurallarındaki kapanışla + hashtag'ler, #reels ile biter; thumb_offset = hook karesi).
+
+## Büyüme kuralları (kanal sahibi onayı 2026-12-16, Shorts 34'ten itibaren)
+Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye dönüşüm çok düşük; "KAYDET" kapanışı kaydettiriyor, takip ettirmiyor.
+1. Seri: her video "Bölüm NN" (NN = scripts numarası). Hook karesinde küçük "BÖLÜM NN" etiketi
+   (başlık/çizimle çakışmasın, kontak sayfasında kontrol). Açıklama ve caption ilk satırı: "TamirCins Bölüm NN".
+2. Kapanış sözü: güvenlik cümlesinden sonra "Takip et, sıradaki bölüm: <konu>." ("Bunu kaydet" yok).
+   Sıradaki konu youtube/konu-sirasi.md'den: 06:00 videosu 06:30'un konusunu, 06:30 videosu
+   listede bir sonraki konuyu duyurur. Kullanılan konuyu listeden "yapıldı" diye işaretle; duyurulan konu
+   mutlaka o sırayla üretilir.
+3. Kapanış ekranı: pill "KAYDET" yerine "TAKİP ET" (aynı yer, y600); cta() maskot aynen kalır.
+4. Açıklama/caption sonu: "Takip et 👉 sıradaki bölüm: <konu>" + "Motorunun modelini yorumlara yaz, cevaplayalım 👇".
+5. Başlıklar çeşitlensin: art arda iki video aynı kalıpla ("3 hata"/"3 işaret") başlamasın; soru, "bunu duyuyorsan dur",
+   "kimse bilmiyor" gibi kancalar. Model adları (PCX, NMAX, Activa, CG vb.) yalnızca bilgi gerçekten geçerliyse
+   ve genel ifadeyle ("PCX, NMAX gibi scooterlarda"); modele özgü uydurma bilgi yok, kılavuza yönlendir.
