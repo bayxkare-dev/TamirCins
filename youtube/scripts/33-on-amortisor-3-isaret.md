@@ -28,3 +28,6 @@ Bunu kaydet.
 #motosiklet #amortisör #süspansiyon #motorbakım #shorts
 **Etiketler:** ön amortisör, amortisör bitti mi, amortisör keçesi, amortisör yağ kaçırıyor, ön çatal, motosiklet süspansiyon, fren diskine yağ, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/N15xA6sD36o (2026-12-16 06:30 TSİ, Zapier)
