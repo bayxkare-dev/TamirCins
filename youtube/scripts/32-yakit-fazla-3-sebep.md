@@ -28,3 +28,6 @@ Bunu kaydet.
 #motosiklet #yakıttüketimi #motorbakım #scooter #shorts
 **Etiketler:** motor fazla yakıyor, motosiklet yakıt tüketimi, yakıt tüketimi neden artar, hava filtresi, lastik basıncı, zincir yağlama, zincir gerginliği, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/S2OuCdeylT8 (2026-12-16 06:00 TSİ, Zapier)
