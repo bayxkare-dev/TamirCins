@@ -36,3 +36,9 @@ Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye d
 5. Başlıklar çeşitlensin: art arda iki video aynı kalıpla ("3 hata"/"3 işaret") başlamasın; soru, "bunu duyuyorsan dur", "hemen dur"
    gibi kancalar ("kimse bilmiyor" voice.md'de yasak). Model adları (PCX, NMAX, Activa, CG vb.) yalnızca bilgi gerçekten geçerliyse
    ve genel ifadeyle ("PCX, NMAX gibi scooterlarda"); modele özgü uydurma bilgi yok, kılavuza yönlendir.
+6. Açılış (kanal denetimi, onay 2026-12-16): ilk cümle SONUCU ya da TEHLİKEYİ söyler, listeye davet etmez.
+   Yanlış: "Vites zor geçiyorsa bu üç sebebe bak." Doğru: "Vites boşa kaçarsa yokuşta geri kayarsın."
+   Kanıt: en yüksek izlenme oranları "Bu ışık yanarsa hemen dur!" (%91), "kayış kopmadan önce" (%80),
+   "yanlış yerden ölçme" (%68). "Bir. İki. Üç." gövdesi aynen kalır; değişen yalnızca giriş.
+7. Başlık en fazla 55 karakter (#shorts dahil), sona "Sonuncusu…/Üçüncüsünü…" kuyruğu eklenmez.
+   Kontrol: python3 .claude/skills/yt-package/title.py --title "..." (uzunluk uyarısı varsa kısalt).
