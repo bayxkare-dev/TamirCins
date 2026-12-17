@@ -1,5 +1,5 @@
 # Konu sırası (yukarıdan aşağı üretilir)
-Duyurulan "sıradaki bölüm" buradan gelir; sırayı bozma. Yapılanı "[x]" yap. Yalnızca motosiklet/scooter.
+Sırayla üretilir (konu hiçbir yerde önceden duyurulmaz). Yapılanı "[x]" yap. Yalnızca motosiklet/scooter.
 Yapılmış konular (01–33): akü, kışlama, zincir, marş, pcx rölanti, scooter bakım, uzun yol, sahte yağ, lastik, balata, buji,
 tekleme, yağ seviyesi, hidrolik, debriyaj, akü şarj, duman, yıkama, hava filtresi, lastik basıncı, gösterge ışıkları,
 kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, hararet, vites, yakıt, ön amortisör.
@@ -8,7 +8,7 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] İkinci el motor alırken 3 kontrol (PCX, NMAX gibi scooterlarda da)
 - [x] Elektrik gidince 3 kontrol (sigorta; güvenlik notu)
 - [x] Fren diski bitti mi? 3 işaret (güvenlik notu)
-- [ ] Teker rulmanı bitti mi? 3 işaret — Bölüm 37'de duyuruldu, sıradaki bu
+- [ ] Teker rulmanı bitti mi? 3 işaret
 - [ ] Yeni motoru alıştırırken (rodaj) 3 hata — değerler kılavuzda
 - [ ] Motor yağ yakıyor mu? 3 işaret
 - [ ] Yolda kaldın: motor durdu, 3 kontrol

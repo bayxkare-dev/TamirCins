@@ -10,10 +10,11 @@ Bir. Ses. Fren yaparken sürtme ya da gıcırtı sesi geliyorsa bak.
 İki. Titreme. Frene basınca kolda titreme hissediyorsan disk eğilmiş olabilir.
 Üç. Diskin kenarı. Kenarda basamak varsa disk incelmiştir. Derin çizik varsa da ölçtür. Sınır değer diskin üstünde ya da kılavuzda yazar.
 Frenden şüphen varsa binme, ustaya göster.
-Takip et, sıradaki bölüm: teker rulmanı bitti mi, üç işaret.
+Takip et.
 ```
-Sahneler (sn): 0, 4.8, 10.72, 17.12, 27.92 · son 36.32
-Render: `python3 youtube/tools/anim_disk.py youtube/audio/37-disk-yolcu.mp3 youtube/audio/37-disk-yolcu.mp4 0,4.8,10.72,17.12,27.92,36.32`
+Not (2026-12-17): kanal sahibi "Bir sonraki videonun ne olduğu hiçbir yerde söyleme" dedi; ses "Takip et," sonrasında kesildi (yeniden üretim yok), video 33,9 sn.
+Sahneler (sn): 0, 4.8, 10.72, 17.12, 27.92 · son 32.4
+Render: `python3 youtube/tools/anim_disk.py youtube/audio/37-disk-yolcu.mp3 youtube/audio/37-disk-yolcu.mp4 0,4.8,10.72,17.12,27.92,32.4`
 
 ## Yükleme (planlı: 2026-12-18 06:30 TSİ, Zapier)
 **Başlık:** Fren diskin incelirse motor geç durur 🛑 #shorts
@@ -25,7 +26,7 @@ Motosiklette fren diski bitti mi? 3 işaret:
 3) Diskin kenarı: kenarda basamak varsa disk incelmiştir. Derin çizik varsa da ölçtür. Sınır değer diskin üstünde ya da kılavuzda yazar.
 Frenden şüphen varsa binme, ustaya göster.
 
-Takip et 👉 sıradaki bölüm: teker rulmanı bitti mi, 3 işaret
+Takip et 👉 her gün yeni bakım ipucu
 Motorunun modelini yorumlara yaz, cevaplayalım 👇
 
 #motosiklet #frendiski #motorfren #motorbakım #shorts
