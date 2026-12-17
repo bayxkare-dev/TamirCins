@@ -147,23 +147,46 @@ def _maskot():
         MASKOT = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "marka", "maskot-yuz-240.png")).convert("RGBA")
     return MASKOT
 
-def cta(fr, a):
-    """Kapanış: solda maskot (kayarak gelir), sağda BEĞEN ve ABONE OL alt alta; parmak sırayla basar."""
+def bell_icon(d, cx, cy, s, ang, on):
+    """Bildirim zili; ang radyan cinsinden sallanma, on=True ise sarı + titreşim çizgileri."""
+    col = YEL if on else WHT
+    ca, sa = math.cos(ang), math.sin(ang)
+    def R(x, y): return (cx + x * ca - y * sa, cy + x * sa + y * ca)
+    body = [(-.55, .35), (-.45, -.15), (-.32, -.45), (0, -.58), (.32, -.45), (.45, -.15), (.55, .35)]
+    d.polygon([R(x * s, y * s) for x, y in body], fill=col)
+    d.rounded_rectangle([cx - s * .68, cy + s * .3, cx + s * .68, cy + s * .45], 6, fill=col)
+    x, y = R(0, s * .58); d.ellipse([x - s * .14, y - s * .14, x + s * .14, y + s * .14], fill=col)
+    x, y = R(0, -s * .62); d.ellipse([x - s * .09, y - s * .09, x + s * .09, y + s * .09], fill=col)
+    if on:
+        for side in (-1, 1):
+            for k in (1, 2):
+                r = s * (.75 + .25 * k)
+                box = [cx - r, cy - r - s * .1, cx + r, cy + r - s * .1]
+                d.arc(box, *((200, 235) if side < 0 else (-55, -20)), fill=YEL, width=5)
+
+def cta(fr, a, bell=False):
+    """Kapanış: solda maskot (kayarak gelir), sağda BEĞEN ve ABONE OL alt alta; parmak sırayla basar.
+    bell=True (Shorts 38+): ABONE OL'un sağında bildirim zili, abonelikten sonra parmak ona da basar, zil çalar."""
     if a <= 0: return
     lay = fr.layer(); d = ImageDraw.Draw(lay)
     lay.paste(BG.crop((0, 860, W, 1150)).convert("RGBA"), (0, 860))         # alt şeridi temizle
-    subbed = a > 2.1; liked = a > 1.2
-    bx0, bx1 = 300, 660
+    subbed = a > 2.1; liked = a > 1.2; rung = bell and a > 3.0
+    bx0, bx1 = (290, 590) if bell else (300, 660)
     ly, sy = 885, 995                                                         # BEĞEN / ABONE OL satırları
     d.rounded_rectangle([bx0, ly, bx1, ly + 90], 45, fill=WHT if not liked else (220, 235, 255))
     thumb(d, bx0 + 60, ly + 43, 42, (40, 110, 230) if liked else NAVY1)
     ctext(d, ly + 25, "BEĞEN", font(36), NAVY1, x=(bx0 + bx1) // 2 + 30)
     d.rounded_rectangle([bx0, sy, bx1, sy + 90], 45, fill=(204, 0, 0) if not subbed else (90, 90, 100))
-    ctext(d, sy + 25, "ABONE OLUNDU ✓" if subbed else "ABONE OL", font(36 if not subbed else 32), WHT, x=(bx0 + bx1) // 2)
-    if 0.6 < a < 2.8:                                                         # parmak / dokunma halkası
+    ctext(d, sy + 25, "ABONE OLUNDU ✓" if subbed else "ABONE OL", font(36 if not subbed else (28 if bell else 32)), WHT, x=(bx0 + bx1) // 2)
+    if bell:
+        bcx, bcy = 650, sy + 45
+        d.ellipse([bcx - 44, bcy - 44, bcx + 44, bcy + 44], fill=(204, 0, 0) if rung else (60, 66, 90))
+        bell_icon(d, bcx, bcy + 4, 34, (0.45 * math.sin(a * 22) * max(0, 1 - (a - 3.0) / 1.2)) if rung else 0, rung)
+    if 0.6 < a < (3.7 if bell else 2.8):                                      # parmak / dokunma halkası
         ty0 = ly if a < 1.6 else sy
         tx, ty = (bx0 + bx1) // 2 + 110, ty0 + 62
         press = (a - (1.2 if a < 1.6 else 2.1))
+        if bell and a >= 2.6: tx, ty, press = 650, sy + 62, a - 3.0
         r = 26 + max(0, press) * 90
         if press > 0: d.ellipse([tx - r, ty - r, tx + r, ty + r], outline=(255, 255, 255, int(255 * max(0, 1 - press * 2))), width=6)
         d.ellipse([tx - 22, ty - 22 + 40, tx + 22, ty + 22 + 40], fill=(255, 220, 190))
