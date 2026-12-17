@@ -27,7 +27,7 @@ Yani her gün 2 yeni Shorts üretilir; YouTube'a ve Instagram'a onay sorulmadan 
 Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye dönüşüm çok düşük; "KAYDET" kapanışı kaydettiriyor, takip ettirmiyor.
 1. Seri: her video "Bölüm NN" (NN = scripts numarası). Hook karesinde küçük "BÖLÜM NN" etiketi
    (başlık/çizimle çakışmasın, kontak sayfasında kontrol). Açıklama ve caption ilk satırı: "TamirCins Bölüm NN".
-2. Kapanış sözü: güvenlik cümlesinden sonra yalnızca "Takip et." (kanal sahibi kararı 2026-12-17, Shorts 38'den itibaren: "sıradaki bölüm" seslendirmede YOK; "Bunu kaydet" yok). Sıradaki konu yalnızca ekranda (TAKİP ET pill'inin altında küçük "SIRADAKİ: <konu>") ve açıklama/caption'da yazar.
+2. Kapanış sözü: güvenlik cümlesinden sonra "Takip etmeyi ve beğenmeyi unutma." (kanal sahibi kararı 2026-12-17, Shorts 38'den itibaren; ekrandaki BEĞEN/ABONE OL maskotuyla aynı anda; "sıradaki bölüm" seslendirmede YOK; "Bunu kaydet" yok). Sıradaki konu yalnızca ekranda (TAKİP ET pill'inin altında küçük "SIRADAKİ: <konu>") ve açıklama/caption'da yazar.
    Sıradaki konu youtube/konu-sirasi.md'den: 06:00 videosu 06:30'un konusunu, 06:30 videosu
    listede bir sonraki konuyu duyurur. Kullanılan konuyu listeden "yapıldı" diye işaretle; duyurulan konu
    mutlaka o sırayla üretilir.
