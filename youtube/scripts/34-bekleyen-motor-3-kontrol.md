@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #motorbakım #scooter #kışbakımı #shorts
 **Etiketler:** bekleyen motor, motor uzun süre çalışmadı, motor akü bitti, bayat benzin, kış sonrası motor, motosiklet bakımı, scooter bakımı, lastik basıncı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/K4jTuFEqAq4 (2026-12-17 06:00 TSİ, Zapier)
