@@ -31,7 +31,7 @@ Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye d
    Sıradaki konu youtube/konu-sirasi.md'den: 06:00 videosu 06:30'un konusunu, 06:30 videosu
    listede bir sonraki konuyu duyurur. Kullanılan konuyu listeden "yapıldı" diye işaretle; duyurulan konu
    mutlaka o sırayla üretilir.
-3. Kapanış ekranı: pill "KAYDET" yerine "TAKİP ET" (aynı yer, y600); cta() maskot aynen kalır.
+3. Kapanış ekranı: pill "KAYDET" yerine "TAKİP ET" (aynı yer, y600); maskot `cta(fr, a - 1.4, bell=True)`: BEĞEN, ABONE OL, ardından bildirim zili çalar (kanal sahibi "Zili ekle", 2026-12-17, Shorts 38+).
 4. Açıklama/caption sonu: "Takip et 👉 her gün yeni bakım ipucu" + "Motorunun modelini yorumlara yaz, cevaplayalım 👇". Bir sonraki videonun konusu HİÇBİR YERDE söylenmez (ses, ekran, açıklama, caption, yorum cevabı; kanal sahibi 2026-12-17).
 5. Başlıklar çeşitlensin: art arda iki video aynı kalıpla ("3 hata"/"3 işaret") başlamasın; soru, "bunu duyuyorsan dur", "hemen dur"
    gibi kancalar ("kimse bilmiyor" voice.md'de yasak). Model adları (PCX, NMAX, Activa, CG vb.) yalnızca bilgi gerçekten geçerliyse
