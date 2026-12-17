@@ -32,7 +32,7 @@ Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye d
    listede bir sonraki konuyu duyurur. Kullanılan konuyu listeden "yapıldı" diye işaretle; duyurulan konu
    mutlaka o sırayla üretilir.
 3. Kapanış ekranı: pill "KAYDET" yerine "TAKİP ET" (aynı yer, y600); cta() maskot aynen kalır.
-4. Açıklama/caption sonu: "Takip et 👉 sıradaki bölüm: <konu>" + "Motorunun modelini yorumlara yaz, cevaplayalım 👇".
+4. Açıklama/caption sonu: "Takip et 👉 sıradaki bölüm: <konu, merak uyandıran soru olarak; ör. "Teker rulmanın bittiğini nasıl anlarsın? 🤔">" + "Motorunun modelini yorumlara yaz, cevaplayalım 👇". Kanal sahibi (2026-12-17): sıradaki bölüm açıklamada kalır, merak uyandırsın. Uydurma iddia yok ("çoğu kişi bilmiyor" gibi).
 5. Başlıklar çeşitlensin: art arda iki video aynı kalıpla ("3 hata"/"3 işaret") başlamasın; soru, "bunu duyuyorsan dur", "hemen dur"
    gibi kancalar ("kimse bilmiyor" voice.md'de yasak). Model adları (PCX, NMAX, Activa, CG vb.) yalnızca bilgi gerçekten geçerliyse
    ve genel ifadeyle ("PCX, NMAX gibi scooterlarda"); modele özgü uydurma bilgi yok, kılavuza yönlendir.
