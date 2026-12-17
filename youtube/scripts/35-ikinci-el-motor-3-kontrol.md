@@ -31,3 +31,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #ikincielmotor #scooter #motorbakım #shorts
 **Etiketler:** ikinci el motor, ikinci el motosiklet alırken, ikinci el scooter, şase numarası, motor alırken dikkat, soğuk çalıştırma, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/5eKMovh2lGE (2026-12-17 06:30 TSİ, Zapier)
