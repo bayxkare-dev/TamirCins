@@ -46,7 +46,7 @@ yapamaz, görsel şaka animasyona bırakılır.
 
 ## Words I do use
 
-"Bak.", "Şimdi şuna dikkat et.", "İşte sorun bu.", "Yapmazsan ne olur?", "Sonuç:", "Takip et, sıradaki bölüm: …" (2026-12-16 itibarıyla kapanış; "Bunu kaydet" kullanılmıyor) —
+"Bak.", "Şimdi şuna dikkat et.", "İşte sorun bu.", "Yapmazsan ne olur?", "Sonuç:", "Takip et." (2026-12-17 itibarıyla kapanış sözü; "sıradaki bölüm" seslendirilmez, "Bunu kaydet" kullanılmıyor) —
 kısa, tek nefeslik geçişler. Parça adları Türkçe ve sokakta söylendiği gibi: "zincir", "dişli",
 "balata", "buji", "hava filtresi", "gaz teli", "debriyaj teli".
 
