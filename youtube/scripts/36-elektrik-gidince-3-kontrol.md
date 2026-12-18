@@ -36,4 +36,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 
 ## Yayın
 https://youtube.com/shorts/D_DnJpnqMV4 (2026-12-18 06:00 TSİ, Zapier)
-Not: açıklamadaki "kontağı" kelimesinde yanlış bir karakter var ("kontաğı"); düzeltme Windsor youtube_update_video_details ile bekliyor.
+Not: açıklamadaki "kontağı" kelimesindeki yanlış karakter 2026-12-18 13:2x TSİ düzeltildi (Windsor youtube_update_video_details, kanal sahibi "Düzelt").
