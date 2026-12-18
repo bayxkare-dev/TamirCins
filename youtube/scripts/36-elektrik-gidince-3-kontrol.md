@@ -33,3 +33,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #motorelektrik #sigorta #scooter #shorts
 **Etiketler:** motor elektrik gitti, motosiklet sigorta, motor ışıklar yanmıyor, akü kutup başı, scooter elektrik arızası, motor kontak açılmıyor, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/D_DnJpnqMV4 (2026-12-18 06:00 TSİ, Zapier)
+Not: açıklamadaki "kontağı" kelimesinde yanlış bir karakter var ("kontաğı"); düzeltme Windsor youtube_update_video_details ile bekliyor.

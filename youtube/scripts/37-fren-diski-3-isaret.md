@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #frendiski #motorfren #motorbakım #shorts
 **Etiketler:** fren diski bitti mi, motosiklet fren diski, fren diski aşınması, fren gıcırtısı, fren kolu titreme, motor fren bakımı, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/Qwt2V0cXJeU (2026-12-18 06:30 TSİ, Zapier)
