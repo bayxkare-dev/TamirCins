@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #rodaj #yenimotor #motorbakım #shorts
 **Etiketler:** rodaj nasıl yapılır, motosiklet rodaj, yeni motor alıştırma, rodaj hataları, ilk yağ değişimi, yeni motosiklet, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/5CBsphZkCxg (2026-12-19 06:30 TSİ, açıklama dosyayla birebir doğrulandı)
