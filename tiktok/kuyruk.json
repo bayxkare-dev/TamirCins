@@ -1,14 +1,16 @@
 {
- "_aciklama": "TikTok kuyruğu (Windsor tiktok_organic create_video_post). Instagram'da paylaşılmış eski videolar 19 Aralık'ta topluca paylaşılır (kanal sahibi: 'Hepsini hemen'). Sonraki videolar Instagram Reels ile aynı saatte (07:00 ve 20:30 TSİ) aynı videoyla paylaşılır. Kural: yalnızca motosiklet; araba/otomotiv yok. NOT: TikTok, GitHub raw linklerini kabul etmiyor (URL doğrulama). Otomatik paylaşım yok; videolar TikTok uygulaması ya da TikTok Studio'dan elle yüklenir, liste tiktok/paylasim-listesi.md. 2026-12-19: kanal sahibi TikTok'ta paylaşım onayı verdi; Windsor'a onaylı yükleme yolu soruldu (destek referansı 76810803). Yol açılırsa eski videolar hemen, sonrakiler Instagram'la aynı saatte paylaşılır.",
+ "_aciklama": "TikTok kuyruğu (Windsor tiktok_organic create_video_post). Instagram'da paylaşılmış eski videolar 19 Aralık'ta topluca paylaşılır (kanal sahibi: 'Hepsini hemen'). Sonraki videolar Instagram Reels ile aynı saatte (07:00 ve 20:30 TSİ) aynı videoyla paylaşılır. Kural: yalnızca motosiklet; araba/otomotiv yok. NOT: TikTok, GitHub raw linklerini kabul etmiyor (URL doğrulama). Otomatik paylaşım yok; videolar TikTok uygulaması ya da TikTok Studio'dan elle yüklenir, liste tiktok/paylasim-listesi.md. 2026-12-19: kanal sahibi TikTok'ta paylaşım onayı verdi; Windsor'a onaylı yükleme yolu soruldu (destek referansı 76810803). Yol açılırsa eski videolar hemen, sonrakiler Instagram'la aynı saatte paylaşılır. 2026-12-19: Taisly bağlandı (TikTok platform id 6b267ed53e9c54e7541573c6, settings TikTok status PUBLIC_TO_EVERYONE, is_aigc true). Taisly FREE planı: 5 paylaşım hakkı.",
  "hesap": "_000b8JFoXWJz3qbnigsYrEjAsJ_WQHC_i1T",
  "taban_url": "https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/",
  "kuyruk": [
   {
    "no": 1,
    "dosya": "02-aku-5-belirti-yolcu.mp4",
-   "durum": "bekliyor",
+   "durum": "paylaşıldı",
    "ig_durum": "paylaşıldı",
-   "caption": "Akün bitmek üzere mi? 5 belirti 🔋\n1) Marş zor basıyor\n2) Farlar sönük\n3) Akü uyarı ışığı yanıyor\n4) Kutup başlarında tortu var\n5) Akü 4-5 yaşında\nMotor kapalıyken voltajı ölç: 12,6 V tam dolu · 12,4 V şarj gerekli · 12,2 V altı değişim riski (12 V kurşun-asit/AGM).\nBunu kaydet 📌\n\n#motosiklet #motorbakım #akü #scooter #motorcu #fyp #keşfet"
+   "caption": "Akün bitmek üzere mi? 5 belirti 🔋\n1) Marş zor basıyor\n2) Farlar sönük\n3) Akü uyarı ışığı yanıyor\n4) Kutup başlarında tortu var\n5) Akü 4-5 yaşında\nMotor kapalıyken voltajı ölç: 12,6 V tam dolu · 12,4 V şarj gerekli · 12,2 V altı değişim riski (12 V kurşun-asit/AGM).\nBunu kaydet 📌\n\n#motosiklet #motorbakım #akü #scooter #motorcu #fyp #keşfet",
+   "taisly_history": "6b2680ae3e9c54e754158f3c",
+   "tarih": "2026-12-19 16:03"
   },
   {
    "no": 2,
