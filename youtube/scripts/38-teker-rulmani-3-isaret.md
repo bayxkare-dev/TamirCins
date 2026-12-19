@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #tekerrulmanı #motorbakım #motorcu #shorts
 **Etiketler:** teker rulmanı bitti mi, motosiklet teker rulmanı, teker uğultu sesi, tekerde boşluk, rulman arızası belirtileri, motor teker bakımı, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/FUPJ90dJL8U (2026-12-19 06:00 TSİ, açıklama dosyayla birebir doğrulandı)
