@@ -10,7 +10,7 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Fren diski bitti mi? 3 işaret (güvenlik notu)
 - [x] Teker rulmanı bitti mi? 3 işaret
 - [x] Yeni motoru alıştırırken (rodaj) 3 hata — değerler kılavuzda
-- [ ] Motor yağ yakıyor mu? 3 işaret
-- [ ] Yolda kaldın: motor durdu, 3 kontrol
+- [x] Motor yağ yakıyor mu? 3 işaret
+- [x] Yolda kaldın: motor durdu, 3 kontrol
 - [ ] Far sönük / ışıklar titriyor: 3 sebep (güvenlik notu)
 - [ ] Gaz kolu boşluğu ve gaz teli: 3 işaret
