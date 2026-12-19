@@ -1,4 +1,4 @@
-# Yorum kaydı — TamirCins (YouTube + Instagram @tamircins)
+# Yorum kaydı — TamirCins (YouTube + Instagram @tamircins + TikTok)
 
 Otomatik yorum takibi bu dosyaya yazar. Her satır: tarih · video · yorum id · yazar · ne yapıldı.
 Bu satırdan önceki yorumlar kanal sahibi tarafından cevaplandı (2026-12-02):
@@ -13,6 +13,8 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - Cevaplanmaz, kanal sahibine bildirilir: hakaret/küfür, spam/link, şikâyet, para/iş teklifi,
   modele özel ve kaynak gerektiren teknik soru, kanalın yanlış bilgi verdiğini söyleyen itiraz.
 - Yorum silme / gizleme / yazar engelleme yapılmaz; yalnızca kanal sahibine önerilir.
+
+- 2026-12-19: TikTok (Windsor tiktok_organic, hesap cem.yeldan7) yorum kontrollerine eklendi; satır öneki TT. Okuma son 30 günde yayınlanan videoların yorumlarını kapsar (deneme planı sınırı).
 
 ## Kayıt
 - 2026-12-02 · iCyVtzqmpak · UgwjJDofP85QcJjffWd4AaABAg (@TamirCins) · kanal sahibinin onayıyla cevap eklendi: Shorts 04 bağlantısı (cevap id UgwjJDofP85QcJjffWd4AaABAg.AdpUA4BxgcPAdvYDK6E_3t)
