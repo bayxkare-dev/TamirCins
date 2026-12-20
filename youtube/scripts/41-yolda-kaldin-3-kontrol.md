@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #yoldakaldım #motorbakım #motorcu #shorts
 **Etiketler:** motor yolda durdu, motosiklet çalışmıyor, motor neden durur, stop düğmesi, yan sehpa sensörü, akü sigorta kontrolü, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/nffYXp0q63U (2026-12-20 06:30 TSİ, açıklama dosyayla birebir doğrulandı)
