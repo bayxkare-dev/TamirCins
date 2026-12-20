@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #yagyakma #motorbakım #motorcu #shorts
 **Etiketler:** motor yağ yakıyor mu, motosiklet yağ yakma, egzozdan mavi duman, yağ eksiltme, buji yağlanması, motor yağı azalıyor, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/jSh2GWIyVUc (2026-12-20 06:00 TSİ, açıklama dosyayla birebir doğrulandı)
