@@ -12,5 +12,5 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Yeni motoru alıştırırken (rodaj) 3 hata — değerler kılavuzda
 - [x] Motor yağ yakıyor mu? 3 işaret
 - [x] Yolda kaldın: motor durdu, 3 kontrol
-- [ ] Far sönük / ışıklar titriyor: 3 sebep (güvenlik notu)
-- [ ] Gaz kolu boşluğu ve gaz teli: 3 işaret
+- [x] Far sönük / ışıklar titriyor: 3 sebep (güvenlik notu)
+- [x] Gaz kolu boşluğu ve gaz teli: 3 işaret
