@@ -1,27 +1,16 @@
-# TikTok paylaşım listesi
+# TikTok yükleme listesi (elle)
 
-TikTok, Windsor üzerinden GitHub linkinden video çekmeyi reddetti. Bu yüzden videolar elle yüklenir: linke dokun, videoyu indir, TikTok'ta yükle, caption'ı kopyala.
+Taisly'nin ücretsiz hakları bitti; Windsor'dan cevap bekleniyor. Bu yüzden TikTok'a sen yüklüyorsun.
 
-Öneri: TikTok Studio'da (tiktokstudio.com, bilgisayardan) her videoya yayın saati verip ileriye planlayabilirsin.
+Nasıl: linke dokun → video açılınca indir → TikTok'ta + → yükle → aşağıdaki yazıyı kopyala yapıştır.
+Yüklerken **"Yapay zekâ ile oluşturulan içerik" (AI-generated content)** ayarını aç. Görünürlük: Herkes.
 
-## 1. 02-aku-5-belirti-yolcu.mp4 (Instagram’da paylaşıldı)
+Öneri: günde 2-3 tane yükle, hepsini aynı anda atma. TikTok Studio'da (bilgisayardan) ileri tarihli planlayabilirsin.
+Bitirdiklerini bana "N numaraya kadar yükledim" diye yaz; kuyrukta işaretlerim.
 
-https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/02-aku-5-belirti-yolcu.mp4
+## A) Instagram'da olup TikTok'ta olmayanlar (27 video)
 
-```
-Akün bitmek üzere mi? 5 belirti 🔋
-1) Marş zor basıyor
-2) Farlar sönük
-3) Akü uyarı ışığı yanıyor
-4) Kutup başlarında tortu var
-5) Akü 4-5 yaşında
-Motor kapalıyken voltajı ölç: 12,6 V tam dolu · 12,4 V şarj gerekli · 12,2 V altı değişim riski (12 V kurşun-asit/AGM).
-Bunu kaydet 📌
-
-#motosiklet #motorbakım #akü #scooter #motorcu #fyp #keşfet
-```
-
-## 2. 03-kislama-yolcu.mp4 (Instagram’da paylaşıldı)
+### 2. 03-kislama-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/03-kislama-yolcu.mp4
 
@@ -35,7 +24,7 @@ Bunu kaydet, baharda ilk marşta çalışsın 📌
 #motosiklet #kışbakımı #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 3. 04-zincir-yolcu.mp4 (Instagram’da paylaşıldı)
+### 3. 04-zincir-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/04-zincir-yolcu.mp4
 
@@ -48,7 +37,7 @@ Bunu kaydet 📌
 #motosiklet #zincirayarı #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 4. 05-mars-yolcu.mp4 (Instagram’da paylaşıldı)
+### 4. 05-mars-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/05-mars-yolcu.mp4
 
@@ -63,7 +52,7 @@ Bunu kaydet 📌
 #motosiklet #motorçalışmıyor #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 5. 06-pcx-rolanti-yolcu.mp4 (Instagram’da paylaşıldı)
+### 5. 06-pcx-rolanti-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/06-pcx-rolanti-yolcu.mp4
 
@@ -77,7 +66,7 @@ PCX'li bir arkadaşına gönder 📤
 #hondapcx #pcx125 #scooter #motosiklet #motorcu #fyp #keşfet
 ```
 
-## 6. 07-scooter-125-yolcu.mp4 (Instagram’da paylaşıldı)
+### 6. 07-scooter-125-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/07-scooter-125-yolcu.mp4
 
@@ -91,7 +80,7 @@ Bir sonraki bakımda ustana bu üçünü sor 📌
 #scooter #125cc #motorbakım #motosiklet #motorcu #fyp #keşfet
 ```
 
-## 7. 08-uzun-yol-yolcu.mp4 (Instagram’da paylaşıldı)
+### 7. 08-uzun-yol-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/08-uzun-yol-yolcu.mp4
 
@@ -107,7 +96,7 @@ Bunu kaydet 📌
 #motosiklet #uzunyol #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 8. 09-sahte-yag-yolcu.mp4 (Instagram’da paylaşıldı)
+### 8. 09-sahte-yag-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/09-sahte-yag-yolcu.mp4
 
@@ -121,7 +110,7 @@ Bunu kaydet 📌
 #motosiklet #motoryağı #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 9. 10-lastik-yolcu.mp4 (Instagram’da paylaşıldı)
+### 9. 10-lastik-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/10-lastik-yolcu.mp4
 
@@ -135,7 +124,7 @@ Emin değilsen ustaya baktır. Bunu kaydet 📌
 #motosiklet #motosikletlastiği #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 10. 11-balata-yolcu.mp4 (Instagram’da paylaşıldı)
+### 10. 11-balata-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/11-balata-yolcu.mp4
 
@@ -149,7 +138,7 @@ Fren hayati, emin değilsen ustaya bırak. Bunu kaydet 📌
 #motosiklet #frenbalatası #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 11. 12-buji-yolcu.mp4 (Instagram’da paylaşıldı)
+### 11. 12-buji-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/12-buji-yolcu.mp4
 
@@ -165,7 +154,7 @@ Bunu kaydet 📌
 #motosiklet #buji #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 12. 13-tekleme-yolcu.mp4 (Instagram’da paylaşıldı)
+### 12. 13-tekleme-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/13-tekleme-yolcu.mp4
 
@@ -180,7 +169,7 @@ Bunu kaydet 📌
 #motosiklet #tekleme #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 13. 14-yag-seviye-yolcu.mp4 (Instagram’da paylaşıldı)
+### 13. 14-yag-seviye-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/14-yag-seviye-yolcu.mp4
 
@@ -195,7 +184,7 @@ Bunu kaydet 📌
 #motosiklet #motoryağı #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 14. 15-hidrolik-yolcu.mp4 (Instagram’da paylaşıldı)
+### 14. 15-hidrolik-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/15-hidrolik-yolcu.mp4
 
@@ -211,7 +200,7 @@ Bunu kaydet 📌
 #motosiklet #frenhidroliği #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 15. 16-debriyaj-yolcu.mp4 (Instagram’da paylaşıldı)
+### 15. 16-debriyaj-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/16-debriyaj-yolcu.mp4
 
@@ -227,7 +216,7 @@ Bunu kaydet 📌
 #motosiklet #debriyaj #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 16. 17-akusarj-yolcu.mp4 (Instagram’da paylaşıldı)
+### 16. 17-akusarj-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/17-akusarj-yolcu.mp4
 
@@ -242,7 +231,7 @@ Bunu kaydet 📌
 #motosiklet #akü #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 17. 18-duman-yolcu.mp4 (Instagram’da paylaşıldı)
+### 17. 18-duman-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/18-duman-yolcu.mp4
 
@@ -257,7 +246,7 @@ Bunu kaydet 📌
 #motosiklet #egzoz #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 18. 19-yikama-yolcu.mp4 (Instagram’da paylaşıldı)
+### 18. 19-yikama-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/19-yikama-yolcu.mp4
 
@@ -272,7 +261,7 @@ Bunu kaydet 📌
 #motosiklet #motoryıkama #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 19. 20-filtre-yolcu.mp4 (Instagram’da paylaşıldı)
+### 19. 20-filtre-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/20-filtre-yolcu.mp4
 
@@ -287,7 +276,7 @@ Bunu kaydet 📌
 #motosiklet #havafiltresi #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 20. 21-basinc-yolcu.mp4 (Instagram’da paylaşıldı)
+### 20. 21-basinc-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/21-basinc-yolcu.mp4
 
@@ -302,7 +291,7 @@ Bunu kaydet 📌
 #motosiklet #lastikbasıncı #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 21. 22-isik-yolcu.mp4 (Instagram’da paylaşıldı)
+### 21. 22-isik-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/22-isik-yolcu.mp4
 
@@ -318,7 +307,7 @@ Bunu kaydet 📌
 #motosiklet #göstergeışıkları #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 22. 23-isitma-yolcu.mp4 (Instagram’da paylaşıldı)
+### 22. 23-isitma-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/23-isitma-yolcu.mp4
 
@@ -333,7 +322,7 @@ Bunu kaydet 📌
 #motosiklet #kışınmotor #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 23. 24-ses-yolcu.mp4 (Instagram’da paylaşıldı)
+### 23. 24-ses-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/24-ses-yolcu.mp4
 
@@ -349,7 +338,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #motorsesi #motorbakım #scooter #motorcu #fyp #keşfet
 ```
 
-## 24. 25-yagmur-yolcu.mp4 (Instagram’da paylaşıldı)
+### 24. 25-yagmur-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/25-yagmur-yolcu.mp4
 
@@ -365,7 +354,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #yağmurdamotor #güvenlisürüş #scooter #motorcu #fyp #keşfet
 ```
 
-## 25. 26-yaglama-yolcu.mp4 (Instagram’da paylaşıldı)
+### 25. 26-yaglama-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/26-yaglama-yolcu.mp4
 
@@ -381,7 +370,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #zincir #zinciryağlama #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 26. 27-kask-yolcu.mp4 (Instagram’da paylaşıldı)
+### 26. 27-kask-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/27-kask-yolcu.mp4
 
@@ -397,7 +386,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #kask #motosikletkaskı #güvenlisürüş #motorcu #fyp #keşfet
 ```
 
-## 27. 28-kayis-yolcu.mp4 (Instagram’da paylaşıldı)
+### 27. 28-kayis-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/28-kayis-yolcu.mp4
 
@@ -413,7 +402,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #scooter #motosiklet #kayış #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 28. 29-gidon-yolcu.mp4 (Instagram’da paylaşıldı)
+### 28. 29-gidon-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/29-gidon-yolcu.mp4
 
@@ -429,71 +418,9 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #gidon #motorbakım #güvenlisürüş #motorcu #fyp #keşfet
 ```
 
-## 29. 30-hararet-yolcu.mp4 (Instagram’da sırada)
+## B) Sıradakiler (10 video) — Instagram'da paylaşıldıkça bunları da yükle (07:00 ve 20:30)
 
-https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/30-hararet-yolcu.mp4
-
-```
-Motor hararet yapıyorsa bu 3 sebebe bak! 🌡️🏍️
-1) Soğutma suyu eksik: motor soğukken depoya bak, çizginin altındaysa tamamla
-2) Radyatör çamur ve böcekle tıkalı: yumuşak suyla temizle
-3) Fan çalışmıyor: gösterge yükselirken fan dönmüyorsa sigortaya ve fana baktır
-⚠️ Sıcakken kapağı asla açma. Hararet ışığı yanarsa güvenli yerde dur, motoru kapat, soğumasını bekle.
-Kaydet 📌 Takip et, her gün yeni bakım ipucu 👉
-Motorunun modelini yorumlara yaz, cevaplayalım 👇
-
-#motosiklet #hararet #motorbakım #scooter #motorcu #fyp #keşfet
-```
-
-## 30. 31-vites-yolcu.mp4 (Instagram’da sırada)
-
-https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/31-vites-yolcu.mp4
-
-```
-Vites zor geçiyorsa bu 3 sebebe bak! İkincisini herkes atlıyor 🏍️
-1) Debriyaj tam ayırmıyor: kol boşluğu fazlaysa ayarı kılavuzdaki gibi yaptır
-2) Motor yağı eskimiş: çoğu motosiklette vites kutusu da motor yağıyla yağlanır. Değişim aralığı kılavuzda
-3) Vites pedalı ya da mafsalı gevşek: pedal boşta oynuyorsa vites tam oturmaz
-⚠️ Vites boşa kaçıyorsa trafikte tehlikeli. Ustaya göster.
-Kaydet 📌 Takip et, her gün yeni bakım ipucu 👉
-Motorunun modelini yorumlara yaz, cevaplayalım 👇
-
-#motosiklet #vites #debriyaj #motorbakım #motorcu #fyp #keşfet
-```
-
-## 31. 32-yakit-yolcu.mp4 (Instagram’da sırada)
-
-https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/32-yakit-yolcu.mp4
-
-```
-Motor fazla yakıyorsa bu 3 sebebe bak! Üçüncüsünü kimse düşünmüyor ⛽🏍️
-1) Hava filtresi tıkalı: kirliyse değiştir
-2) Lastik basıncı düşük: soğukken ölç, doğru değer kılavuzda
-3) Zincir kuru ve gergin: temizle, yağla, gerginliği kılavuza göre ayarla
-⚠️ Yakıt kokusu ya da damlama görürsen motoru çalıştırma, ustaya göster.
-Kaydet 📌 Takip et, her gün yeni bakım ipucu 👉
-Motorunun modelini yorumlara yaz, cevaplayalım 👇
-
-#motosiklet #yakıttüketimi #motorbakım #scooter #motorcu #fyp #keşfet
-```
-
-## 32. 33-amortisor-yolcu.mp4 (Instagram’da sırada)
-
-https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/33-amortisor-yolcu.mp4
-
-```
-Ön amortisör bittiyse bu 3 işareti verir! Sonuncusu frende hayati 🏍️
-1) Boruda yağ izi: keçe sızdırıyor, keçeyi değiştir
-2) Çukurdan sonra ön taraf zıplıyor: ön teker yerle temasını kaybeder
-3) Sert frende dibe vuruyor: yağ ya da yay yorulmuş
-⚠️ Fren diskine yağ bulaştıysa motoru sürme. Ustaya göster.
-Kaydet 📌 Takip et, her gün yeni bakım ipucu 👉
-Motorunun modelini yorumlara yaz, cevaplayalım 👇
-
-#motosiklet #amortisör #süspansiyon #motorbakım #motorcu #fyp #keşfet
-```
-
-## 33. 34-bekleyen-yolcu.mp4 (Instagram’da sırada)
+### 33. 34-bekleyen-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/34-bekleyen-yolcu.mp4
 
@@ -510,7 +437,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #motorbakım #scooter #kışbakımı #motorcu #fyp #keşfet
 ```
 
-## 34. 35-ikinciel-yolcu.mp4 (Instagram’da sırada)
+### 34. 35-ikinciel-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/35-ikinciel-yolcu.mp4
 
@@ -527,7 +454,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #ikincielmotor #scooter #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 35. 36-elektrik-yolcu.mp4 (Instagram’da sırada)
+### 35. 36-elektrik-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/36-elektrik-yolcu.mp4
 
@@ -544,7 +471,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #motorelektrik #scooter #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 36. 37-disk-yolcu.mp4 (Instagram’da sırada)
+### 36. 37-disk-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/37-disk-yolcu.mp4
 
@@ -561,7 +488,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #frendiski #motorfren #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 37. 38-rulman-yolcu.mp4 (Instagram’da sırada)
+### 37. 38-rulman-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/38-rulman-yolcu.mp4
 
@@ -578,7 +505,7 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #tekerrulmanı #motorbakım #motorcu #fyp #keşfet
 ```
 
-## 38. 39-rodaj-yolcu.mp4 (Instagram’da sırada)
+### 38. 39-rodaj-yolcu.mp4
 
 https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/39-rodaj-yolcu.mp4
 
@@ -593,4 +520,73 @@ Takip et 👉 her gün yeni bakım ipucu
 Motorunun modelini yorumlara yaz, cevaplayalım 👇
 
 #motosiklet #rodaj #yenimotor #motorbakım #motorcu #fyp #keşfet
+```
+
+### 39. 40-yagyakma-yolcu.mp4
+
+https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/40-yagyakma-yolcu.mp4
+
+```
+TamirCins Bölüm 40
+Motor yağ yakıyor mu? 3 işaret 🏍️
+1) Mavi duman: özellikle gaz açınca egzozdan mavimsi duman
+2) Yağ hızlı azalıyor: altta damla yok ama seviye sık sık düşüyor
+3) Buji yağlı: söktüğünde ucu yağlı ve kararmış
+⚠️ Yağ seviyesi alt çizginin altındaysa motoru çalıştırma. Yağı tamamla, ustaya göster.
+Takip et 👉 her gün yeni bakım ipucu
+Motorunun modelini yorumlara yaz, cevaplayalım 👇
+
+#motosiklet #yagyakma #motorbakım #motorcu #scooter #fyp #keşfet
+```
+
+### 40. 41-yoldakaldi-yolcu.mp4
+
+https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/41-yoldakaldi-yolcu.mp4
+
+```
+TamirCins Bölüm 41
+Motor yolda durdu! Önce bu 3 şeye bak 🛵
+Önce güvenli bir yere çekil.
+1) Yakıt: depoda benzin var mı bak, gösterge yanılabilir
+2) Stop düğmesi ve yan sehpa: düğme kapalıysa ya da sehpa açıksa motor çalışmaz
+3) Akü ve sigorta: marş hiç basmıyorsa kutup başlarına ve sigortaya bak
+⚠️ Depoya motor kapalıyken bak, yakında sigara içme. Gece görünür ol, yolun dışında bekle.
+Takip et 👉 her gün yeni bakım ipucu
+Motorunun modelini yorumlara yaz, cevaplayalım 👇
+
+#motosiklet #yoldakaldım #motorbakım #motorcu #scooter #fyp #keşfet
+```
+
+### 41. 42-far-yolcu.mp4
+
+https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/42-far-yolcu.mp4
+
+```
+TamirCins Bölüm 42
+Far sönükse gece seni görmezler 💡
+1) Şarj zayıf: ışık gazla parlayıp sönüyorsa şarj sistemine baktır
+2) Gevşek soket: far soketine ve şase bağlantısına bak, oksit varsa temizle
+3) Ampul ya da far camı: yorgun ampul, mat cam ışığı zayıflatır. Ampul tipi kılavuzda
+⚠️ Elektriğe motor ve kontak kapalıyken dokun. Far zayıfken gece yola çıkma.
+Takip et 👉 her gün yeni bakım ipucu
+Motorunun modelini yorumlara yaz, cevaplayalım 👇
+
+#motosiklet #far #motorbakım #motorcu #scooter #fyp #keşfet
+```
+
+### 42. 43-gazkolu-yolcu.mp4
+
+https://raw.githubusercontent.com/bayxkare-dev/TamirCins/claude/festive-feynman-xdyuf6/youtube/audio/43-gazkolu-yolcu.mp4
+
+```
+TamirCins Bölüm 43
+Gaz kolu takılıyor mu? Hemen kontrol et
+1) Fazla boşluk: gaz boşta çok dönüyorsa ayarı kılavuzdaki gibi yaptır
+2) Geri dönmüyor: gazı bırakınca kol hemen kapanmalı
+3) Gidonu çevirince devir artıyor: rölantide gidonu çevir, devir yükseliyorsa gaz telini kontrol ettir
+⚠️ Gaz takılıyorsa bu motorla yola çıkma, ustaya göster.
+Takip et 👉 her gün yeni bakım ipucu
+Motorunun modelini yorumlara yaz, cevaplayalım 👇
+
+#motosiklet #gazteli #motorbakım #motorcu #scooter #fyp #keşfet
 ```
