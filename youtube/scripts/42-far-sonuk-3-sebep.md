@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #far #motorbakım #motorcu #shorts
 **Etiketler:** motosiklet far sönük, far titriyor, motor ışık zayıf, şarj sistemi, far soketi, far ampulü, motosiklet elektrik, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/pH51lRxSbvI (2026-12-21 06:00 TSİ, açıklama dosyayla birebir doğrulandı)
