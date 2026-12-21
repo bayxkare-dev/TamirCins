@@ -41,3 +41,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-18 · YT · 5eKMovh2lGE · UgzOFXVcGZxEK2GCBLd4AaABAg (@Mavumoto) · "Dumana fısıkdayan adam 😂" espri; otomatik cevap: espri + duman gözle, vuruntu kulakla (cevap id UgzOFXVcGZxEK2GCBLd4AaABAg.AeY_jgXgt7sAeYazCiweyn)
 - 2026-12-21 · IG · yakıt Reels (18092410988309864) · 18148726015717235 (ekoo_1507) · "4 karbüratörlü motor ise iğne ayarı" ek sebep önerisi; otomatik cevap: teşekkür + iğne/senkron bozuksa yakıt artar, değerler servis kılavuzunda, senkron aleti olan ustaya yaptır, benzin kokusu/damlamada çalıştırma (cevap id 18138873337749985)
 - 2026-12-21 09:17 · YT · Windsor YouTube günlük API kotası dolu; YouTube yorumları okunamadı, öğlen kontrolünde tekrar bakılacak
+- 2026-12-21 13:17 · YT · kota sıfırlandı, YouTube okundu: yeni yorum yok
