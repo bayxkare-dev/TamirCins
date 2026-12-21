@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #gazteli #motorbakım #motorcu #shorts
 **Etiketler:** gaz kolu takılıyor, gaz teli ayarı, gaz kolu boşluğu, motosiklet gaz teli, rölanti yükseliyor, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+https://youtube.com/shorts/oT882tyaALQ (2026-12-21 06:30 TSİ, açıklama dosyayla birebir doğrulandı)
