@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #zincirdişli #motorbakım #motorcu #shorts
 **Etiketler:** motosiklet dişli seti, zincir dişli değişimi, arka dişli bitti mi, ön dişli, zincir sesi, zincir gevşiyor, motosiklet zincir, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+2026-12-22 06:00 TSİ yükleme denemesi başarısız: Zapier 429 (Too Many Requests). Video yüklenmedi (find_video ile doğrulandı). Kanal sahibine bildirildi.
