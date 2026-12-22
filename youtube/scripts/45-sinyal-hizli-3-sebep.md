@@ -16,7 +16,7 @@ Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi u
 Sahneler (sn): 0, 5.44, 13.6, 20.88, 29.36 · son 41.84 (S_CTA 6.84, S_TAKIP 8.96)
 Render: `python3 youtube/tools/anim_sinyal.py youtube/audio/45-sinyal-yolcu.mp3 youtube/audio/45-sinyal-yolcu.mp4 0,5.44,13.6,20.88,29.36,41.84`
 
-## Yükleme (planlı: 2026-12-22 06:30 TSİ, Zapier)
+## Yükleme (planlı: 2026-12-23 06:30 TSİ, Zapier; 22 Aralık denemesi 429 ile düştü)
 **Başlık:** Sinyal neden hızlı yanıp söner? 3 sebep #shorts
 **Açıklama:**
 TamirCins Bölüm 45

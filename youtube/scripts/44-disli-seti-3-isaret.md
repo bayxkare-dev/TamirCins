@@ -16,7 +16,7 @@ Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi u
 Sahneler (sn): 0, 6.24, 13.52, 21.84, 28.24 · son 42.32 (S_CTA 8.48, S_TAKIP 10.48)
 Render: `python3 youtube/tools/anim_disli.py youtube/audio/44-disli-yolcu.mp3 youtube/audio/44-disli-yolcu.mp4 0,6.24,13.52,21.84,28.24,42.32`
 
-## Yükleme (planlı: 2026-12-22 06:00 TSİ, Zapier)
+## Yükleme (planlı: 2026-12-23 06:00 TSİ, Zapier; 22 Aralık denemesi 429 ile düştü)
 **Başlık:** Dişliler sivrildiyse zincir de gider ⚙️ #shorts
 **Açıklama:**
 TamirCins Bölüm 44
