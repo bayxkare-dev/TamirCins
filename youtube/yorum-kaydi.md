@@ -45,3 +45,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-22 · IG · bekleyen motor Reels (18152419996598845) · 18137892820783157 (alperenacr_25) · "Neden şarjı bitiyor, soğuk havada baya şarjım gidiyor"; otomatik cevap: soğukta akü az güç verir, kısa yolda dolmaz, bekletirken akıllı şarj, bitmeye devam ederse akü + şarj sistemi testi, kutup başlarına kontak kapalıyken dokun (cevap id 17999013348068387)
 - 2026-12-22 · TT · video 7721752649678261511 · 7721971307769201428 (tamerkaradagli80) · "Vurdur çalışır" espri; otomatik cevap: vitesli motorda itip çalıştırmak yolda kurtarır ama bitik akü yine bırakır, şarj et/test ettir (cevap id 7721999584360399624)
 - 2026-12-22 09:17 · YT · yeni yorum yok
+- 2026-12-22 13:17 · YT/IG/TT · yeni yorum yok. Not: TikTok hesabının kullanıcı adı artık tamircins (eski cem.yeldan7); kendi yorumlarımız bu adla atlanır
