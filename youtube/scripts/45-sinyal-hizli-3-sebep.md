@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #sinyal #motorbakım #motorcu #shorts
 **Etiketler:** motosiklet sinyal hızlı yanıyor, sinyal flaşör, sinyal ampulü, led sinyal, sinyal soketi, motosiklet elektrik, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+2026-12-22 06:30 TSİ yükleme denemesi başarısız: Zapier 429 (Too Many Requests). Video yüklenmedi (find_video ile doğrulandı). Kanal sahibine bildirildi.
