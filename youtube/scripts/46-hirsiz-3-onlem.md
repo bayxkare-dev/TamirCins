@@ -1,0 +1,36 @@
+# Shorts 46 — Motoru hırsızdan korumak: 3 önlem (Bölüm 46)
+
+Neden bu konu (2026-12-23, konu-sirasi.md sıradaki madde). Açılış sonucu söyler ("sabah yerinde bulamayabilirsin").
+Sayı yok. Güvenlik: disk kilidi takılıyken motoru oynatma (teker kilitlenir, düşebilirsin); anahtarı kontakta bırakma.
+Sıradaki konu hiçbir yerde söylenmez.
+Ses: ElevenLabs Yolcu · eleven_v4 · TEK okuma · 40,5 sn · ~279 kredi
+
+```
+Motorunu kilitsiz bırakırsan sabah yerinde bulamayabilirsin. Şu üç önlemi al.
+Bir. Disk kilidi. Ön diske kilit tak ve hatırlatma ipini gidona bağla, unutup yola çıkma.
+İki. Zincirle sabitle. Motoru direğe ya da sabit bir yere zincirle bağla, zincir yere değmesin.
+Üç. Görünür yere park et. Geceleri ışıklı ve kameralı yerleri seç, mümkünse alarm ya da takip cihazı taktır.
+Anahtarı asla kontakta bırakma. Disk kilidi takılıyken motoru oynatma, teker kilitlenir ve düşebilirsin.
+Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi unutma.
+```
+Sahneler (sn): 0, 5.68, 12.64, 20.0, 27.84 · son 40.56 (S_CTA 7.24, S_TAKIP 9.28)
+Render: `python3 youtube/tools/anim_hirsiz.py youtube/audio/46-hirsiz-yolcu.mp3 youtube/audio/46-hirsiz-yolcu.mp4 0,5.68,12.64,20.0,27.84,40.56`
+
+## Yükleme (planlı: 2026-12-24 06:00 TSİ, Zapier)
+**Başlık:** Motorun çalınmasın! Bu 3 önlemi hemen al 🔒 #shorts
+**Açıklama:**
+TamirCins Bölüm 46
+Motorunu kilitsiz bırakırsan sabah yerinde bulamayabilirsin. Şu 3 önlemi al:
+1) Disk kilidi: ön diske kilit tak, hatırlatma ipini gidona bağla; unutup yola çıkma.
+2) Zincirle sabitle: motoru direğe ya da sabit bir yere zincirle bağla, zincir yere değmesin.
+3) Görünür yere park et: geceleri ışıklı ve kameralı yerleri seç; mümkünse alarm ya da takip cihazı taktır.
+Anahtarı asla kontakta bırakma. Disk kilidi takılıyken motoru oynatma, teker kilitlenir ve düşebilirsin.
+
+Takip et 👉 her gün yeni bakım ipucu
+Motorunun modelini yorumlara yaz, cevaplayalım 👇
+
+#motosiklet #motorhırsızlığı #diskkilidi #motorcu #shorts
+**Etiketler:** motosiklet hırsızlığı, motor çalınmasın, disk kilidi, motosiklet zincir kilit, motosiklet alarm, takip cihazı, motosiklet güvenlik, motorcu, shorts
+**Kategori:** 2
+
+## Yayın

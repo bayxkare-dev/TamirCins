@@ -16,8 +16,8 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Gaz kolu boşluğu ve gaz teli: 3 işaret
 - [x] Dişli seti bitti mi? 3 işaret (zincir koparsa teker kilitlenir; güvenlik notu)
 - [x] Sinyal hızlı yanıp sönüyor: 3 sebep (elektrik güvenlik notu)
-- [ ] Motoru hırsızdan korumak: 3 önlem
-- [ ] Korna çalmıyor: 3 kontrol (elektrik güvenlik notu)
+- [x] Motoru hırsızdan korumak: 3 önlem
+- [x] Korna çalmıyor: 3 kontrol (elektrik güvenlik notu)
 - [ ] Ayna ayarı ve kör nokta: 3 hata
 - [ ] Motorun altında yağ lekesi: nereden geliyor? 3 yer
 - [ ] Yolcu ya da yük taşırken 3 ayar (arka amortisör, lastik basıncı, far; değerler kılavuzda)
