@@ -16,6 +16,8 @@ Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi u
 Sahneler (sn): 0, 5.68, 12.64, 20.0, 27.84 · son 40.56 (S_CTA 7.24, S_TAKIP 9.28)
 Render: `python3 youtube/tools/anim_hirsiz.py youtube/audio/46-hirsiz-yolcu.mp3 youtube/audio/46-hirsiz-yolcu.mp4 0,5.68,12.64,20.0,27.84,40.56`
 
+**Video (2026-12-23 revize):** 3D gerçekçi sürüm, Motion Reel + three.js, Poly Haven CC0 dokular (reel/hirsiz3dv2). Render: `node <motion-reel>/scripts/render.mjs --film hirsiz3dv2 --format 9x16 --video-only --fps 30 --noblur`, ardından sfx.mjs + mix.mjs; youtube/audio mp4 bu çıktının CRF 22 sıkıştırılmışı. Eski 2D sürüm git geçmişinde.
+
 ## Yükleme (planlı: 2026-12-24 06:00 TSİ, Zapier)
 **Başlık:** Motorun çalınmasın! Bu 3 önlemi hemen al 🔒 #shorts
 **Açıklama:**

@@ -16,6 +16,8 @@ Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi u
 Sahneler (sn): 0, 4.88, 14.16, 21.84, 30.08 · son 41.36 (S_CTA 5.72, S_TAKIP 7.76)
 Render: `python3 youtube/tools/anim_korna.py youtube/audio/47-korna-yolcu.mp3 youtube/audio/47-korna-yolcu.mp4 0,4.88,14.16,21.84,30.08,41.36`
 
+**Video (2026-12-23 revize):** 3D gerçekçi sürüm, Motion Reel + three.js, Poly Haven CC0 dokular (reel/korna3d). Render: `node <motion-reel>/scripts/render.mjs --film korna3d --format 9x16 --video-only --fps 30 --noblur`, ardından sfx.mjs + mix.mjs; youtube/audio mp4 bu çıktının CRF 22 sıkıştırılmışı. Eski 2D sürüm git geçmişinde.
+
 ## Yükleme (planlı: 2026-12-24 06:30 TSİ, Zapier)
 **Başlık:** Korna çalmıyorsa önce sigortaya bak 📯 #shorts
 **Açıklama:**
