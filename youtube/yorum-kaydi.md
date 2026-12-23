@@ -49,3 +49,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-23 · IG · fren diski Reels (17921867553498647) · 18158369803545707 (kazimcetin099) · "motor niye geç duruyor"; otomatik cevap: balata/disk/yağlanma/eski hidrolik veya hava, yumuşak kol = hidrolik şüphesi, frenden şüphen varsa sürme, ustaya baktır (cevap id 18051574574828478)
 - 2026-12-23 09:17 · YT · Windsor YouTube günlük API kotası dolu; YouTube yorumları okunamadı, öğlen tekrar bakılacak
 - 2026-12-23 13:17 · YT/IG/TT · yeni yorum yok (YouTube kotası sıfırlandı, okundu)
+- 2026-12-23 21:17 · YT/IG/TT · yeni yorum yok
