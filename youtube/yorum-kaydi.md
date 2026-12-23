@@ -46,3 +46,5 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-22 · TT · video 7721752649678261511 · 7721971307769201428 (tamerkaradagli80) · "Vurdur çalışır" espri; otomatik cevap: vitesli motorda itip çalıştırmak yolda kurtarır ama bitik akü yine bırakır, şarj et/test ettir (cevap id 7721999584360399624)
 - 2026-12-22 09:17 · YT · yeni yorum yok
 - 2026-12-22 13:17 · YT/IG/TT · yeni yorum yok. Not: TikTok hesabının kullanıcı adı artık tamircins (eski cem.yeldan7); kendi yorumlarımız bu adla atlanır
+- 2026-12-23 · IG · fren diski Reels (17921867553498647) · 18158369803545707 (kazimcetin099) · "motor niye geç duruyor"; otomatik cevap: balata/disk/yağlanma/eski hidrolik veya hava, yumuşak kol = hidrolik şüphesi, frenden şüphen varsa sürme, ustaya baktır (cevap id 18051574574828478)
+- 2026-12-23 09:17 · YT · Windsor YouTube günlük API kotası dolu; YouTube yorumları okunamadı, öğlen tekrar bakılacak
