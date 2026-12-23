@@ -36,3 +36,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 ## Yayın
 2026-12-22 06:00 TSİ yükleme denemesi başarısız: Zapier 429 (Too Many Requests). Video yüklenmedi (find_video ile doğrulandı). Kanal sahibine bildirildi.
 - 2026-12-23 06:00 TSİ ikinci deneme de başarısız: Zapier 429. Yüklenmedi (find_video ile doğrulandı). Kanal sahibine bildirildi.
+- Yayında: https://youtube.com/shorts/8-E0TPhi9x4 (2026-12-23 akşam, kanal sahibinin sorusu üzerine elle tekrar denendi; açıklama dosyayla birebir aynı)
