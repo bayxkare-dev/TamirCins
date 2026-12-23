@@ -1,0 +1,34 @@
+# TamirCins
+
+Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, Instagram Reels @tamircins, TikTok tamircins.
+
+## Working preferences
+
+### İçerik
+- Videolar her zaman motosiklet/scooter hakkındadır; asla "araba" ya da "otomotiv" yazma, söyleme.
+- Uydurma sayı/değer verme (tork, basınç, litre vb.); izleyiciyi motorun kullanım kılavuzuna yönlendir.
+- Fren, lastik, yakıt ve elektrik konularında mutlaka güvenlik notu ekle.
+- Bir sonraki videonun konusunu hiçbir yerde (video, açıklama, yorum) söyleme.
+- Her video maskotlu CTA ile biter: beğen + abone ol + zil. Kapanış cümlesi: "Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi unutma."
+- Önceki videonun seslendirmesini yeni videoda tekrar kullanma.
+
+### Üretim ve yayın
+- Her gün 2 video üret ve yayınla (YouTube Shorts + Instagram Reels); bunun için kullanıcıya sorma.
+- Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve zamanla (06:00 ve 06:30 TSİ).
+- Instagram Reels 07:00 ve 20:30 TSİ'de paylaşılır.
+- Yüklemeleri kullanıcı onayı beklemeden yap.
+- TikTok'a otomatik paylaşım yapma; yalnızca kullanıcı isteyince paylaş.
+- ElevenLabs'ta generations_count 1 kullan; asla yeniden üretme (kredi).
+- Başlıklar en fazla 55 karakter; yt-package title lint'inden geçir.
+- Yüklemeden sonra platformdaki açıklamanın dosyayla birebir aynı olduğunu kontrol et.
+
+### Yorumlar
+- Yorumları günde 3 kez (sabah, öğle, akşam) kontrol et: YouTube, Instagram, TikTok.
+- Uygun yorumlara onay beklemeden cevap ver; "kanal sahibine bildirilir" grubundakileri cevaplama, kullanıcıya bildir.
+- Hiçbir şeyi silme, gizleme veya engelleme.
+
+### Sınırlar
+- Kullanıcının e-postasını veya kişisel bilgilerini dış servislere gönderme.
+- Ödeme/fatura ayarlarına dokunma; bunlar kullanıcının işi.
+- Windsor YouTube işlemlerinde yalnızca TamirCins hesabını kullan (accounts ["148257"]); diğer kanala dokunma.
+- Kullanıcıyla Türkçe konuş.
