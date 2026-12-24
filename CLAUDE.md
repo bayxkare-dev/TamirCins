@@ -17,6 +17,7 @@ Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, 
 - Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve zamanla (06:00 ve 06:30 TSİ).
 - Instagram Reels 07:00 ve 20:30 TSİ'de paylaşılır.
 - Yüklemeleri kullanıcı onayı beklemeden yap.
+- YouTube yükleme yolu: 06:00 videosu Windsor youtube_upload_video (account 148257, ücretsiz plan günde 1), 06:30 videosu Zapier youtube_upload_video; biri hata verirse diğeriyle bir kez dene, ikisi de olmazsa kullanıcıya bildir (kotalar 11:00 TSİ'de sıfırlanır).
 - TikTok'a otomatik paylaşım yapma; yalnızca kullanıcı isteyince paylaş.
 - ElevenLabs'ta generations_count 1 kullan; asla yeniden üretme (kredi).
 - Başlıklar en fazla 55 karakter; yt-package title lint'inden geçir.
