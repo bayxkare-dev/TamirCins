@@ -36,3 +36,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 **Kategori:** 2
 
 ## Yayın
+- 2026-12-24 06:30 TSİ: Zapier upload_video 429 (Too Many Requests) döndü; talimat gereği tekrar denenmedi, kullanıcıya bildirildi.
