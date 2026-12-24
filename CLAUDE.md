@@ -14,10 +14,10 @@ Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, 
 
 ### Üretim ve yayın
 - Her gün 2 video üret ve yayınla (YouTube Shorts + Instagram Reels); bunun için kullanıcıya sorma.
-- Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve zamanla (06:00 ve 06:30 TSİ).
-- Instagram Reels 07:00 ve 20:30 TSİ'de paylaşılır.
+- Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve zamanla (12:00 ve 19:30 TSİ; izleyici yoğunluğuna göre, 24 Aralık 2026).
+- Instagram Reels 12:30 ve 20:30 TSİ'de paylaşılır (akşam paylaşımları belirgin şekilde daha fazla etkileşim alıyor).
 - Yüklemeleri kullanıcı onayı beklemeden yap.
-- YouTube yükleme yolu: 06:00 videosu Windsor youtube_upload_video (account 148257, ücretsiz plan günde 1), 06:30 videosu Zapier youtube_upload_video; biri hata verirse diğeriyle bir kez dene, ikisi de olmazsa kullanıcıya bildir (kotalar 11:00 TSİ'de sıfırlanır).
+- YouTube yükleme yolu: 12:00 videosu Windsor youtube_upload_video (account 148257, ücretsiz plan günde 1), 19:30 videosu Zapier youtube_upload_video; biri hata verirse diğeriyle bir kez dene, ikisi de olmazsa kullanıcıya bildir (kotalar 11:00 TSİ'de sıfırlanır).
 - TikTok'a otomatik paylaşım yapma; yalnızca kullanıcı isteyince paylaş.
 - ElevenLabs'ta generations_count 1 kullan; asla yeniden üretme (kredi).
 - Başlıklar en fazla 55 karakter; yt-package title lint'inden geçir.
