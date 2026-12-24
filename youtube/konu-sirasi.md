@@ -18,7 +18,7 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Sinyal hızlı yanıp sönüyor: 3 sebep (elektrik güvenlik notu)
 - [x] Motoru hırsızdan korumak: 3 önlem
 - [x] Korna çalmıyor: 3 kontrol (elektrik güvenlik notu)
-- [ ] Ayna ayarı ve kör nokta: 3 hata
-- [ ] Motorun altında yağ lekesi: nereden geliyor? 3 yer
+- [x] Ayna ayarı ve kör nokta: 3 hata
+- [x] Motorun altında yağ lekesi: nereden geliyor? 3 yer
 - [ ] Yolcu ya da yük taşırken 3 ayar (arka amortisör, lastik basıncı, far; değerler kılavuzda)
 - [ ] Stop lambası yanmıyor: 3 kontrol (güvenlik notu)
