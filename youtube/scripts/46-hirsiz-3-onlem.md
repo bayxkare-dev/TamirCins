@@ -37,3 +37,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 
 ## Yayın
 - 2026-12-24 06:00 TSİ: Zapier upload_video 429 (Too Many Requests) döndü; talimat gereği tekrar denenmedi, kullanıcıya bildirildi.
+- 2026-12-24 07:15 TSİ: kullanıcı isteğiyle yeniden denendi, yine 429. YouTube kotası 11:00 TSİ'de sıfırlanınca 11:20'de yeniden denenecek (planlı görev).
