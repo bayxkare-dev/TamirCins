@@ -38,3 +38,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 ## Yayın
 - 2026-12-24 06:30 TSİ: Zapier upload_video 429 (Too Many Requests) döndü; talimat gereği tekrar denenmedi, kullanıcıya bildirildi.
 - 2026-12-24 07:21 TSİ: Windsor denemesi günlük limit (1/gün) nedeniyle olmadı; 11:20 TSİ'de Zapier, olmazsa Windsor ile yeniden denenecek.
+- 2026-12-24 11:20 TSİ: Zapier 'throttled' hatası verdi; Windsor youtube_upload_video ile yüklendi: https://youtube.com/shorts/jHxnBA635c8 (video id jHxnBA635c8).
