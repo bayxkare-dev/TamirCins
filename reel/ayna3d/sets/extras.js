@@ -13,7 +13,17 @@ export function aynaExtras({ scene, MB, tube, M, motorcycle, THREE }) {
   helmet.position.set(-0.02, 1.72, 0); rider.add(helmet);
   const visor = new THREE.Mesh(new THREE.SphereGeometry(0.142, 20, 14, -0.9, 1.8, 1.1, 0.7), new THREE.MeshStandardMaterial({ color: 0x0a0c12, metalness: 0.6, roughness: 0.15 }));
   visor.position.copy(helmet.position); rider.add(visor);
-  [0.17, -0.17].forEach((z) => { rider.add(tube([-0.1, 1.5, z * 0.6], [0.42, 1.22, z * 1.4], 0.04, jacket)); rider.add(tube([-0.2, 1.12, z * 0.7], [0.0, 0.7, z * 1.1], 0.06, jacket)); });
+  const glove = new THREE.MeshStandardMaterial({ color: 0x0c0c0e, roughness: 0.7 }), pants = new THREE.MeshStandardMaterial({ color: 0x2a3550, roughness: 0.85 });
+  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 0.1, 12), jacket); neck.position.set(-0.04, 1.6, 0); rider.add(neck);
+  [0.17, -0.17].forEach((z) => {
+    const sh = new THREE.Mesh(new THREE.SphereGeometry(0.075, 14, 10), jacket); sh.position.set(-0.08, 1.52, z * 0.85); rider.add(sh);
+    rider.add(tube([-0.08, 1.52, z * 0.85], [0.18, 1.34, z * 1.2], 0.045, jacket));
+    rider.add(tube([0.18, 1.34, z * 1.2], [0.44, 1.22, z * 1.55], 0.04, jacket));
+    const gl2 = new THREE.Mesh(new THREE.SphereGeometry(0.04, 10, 8), glove); gl2.position.set(0.46, 1.21, z * 1.6); rider.add(gl2);
+    rider.add(tube([-0.25, 1.12, z * 0.7], [0.05, 1.0, z * 1.0], 0.07, pants));
+    rider.add(tube([0.05, 1.0, z * 1.0], [-0.1, 0.5, z * 1.05], 0.055, pants));
+    const boot = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.08, 0.08), glove); boot.position.set(-0.06, 0.47, z * 1.05); rider.add(boot);
+  });
   rider.traverse((m) => { if (m.isMesh) m.castShadow = true; });
   // its headlight throws light ahead
   const gl = new THREE.SpotLight(0xfff0d0, 0, 8, 0.45, 0.6, 1.2); gl.position.set(0.75, 1.0, 0); ghost.add(gl); gl.target.position.set(4, 0, 0); ghost.add(gl.target);

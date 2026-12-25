@@ -53,8 +53,8 @@ function state(t) {
   if (t < SC[2]) {                                     // 1: adjusting while riding = shaking mirror; then sit and set it
     const k = smooth((t - SC[1]) / 2.0), k2 = smooth((t - w(10.4)) / 1.6);
     let cam = mixv([1.6, 1.7, 1.6], [1.05, 1.58, 1.0], k), tg = MIR;
-    cam = mixv(cam, POV, k2); tg = mixv(tg, [0.46, 1.42, 0.42], k2);
-    return { cam, target: tg, fov: lerp(30, 40, k2), wobble: prog(t, w(6.9), w(7.3)) * (1 - prog(t, w(9.6), w(10.2))),
+    cam = mixv(cam, [-0.35, 1.95, 1.45], k2); tg = mixv(tg, [0.42, 1.4, 0.36], k2);
+    return { cam, target: tg, fov: lerp(30, 34, k2), wobble: prog(t, w(6.9), w(7.3)) * (1 - prog(t, w(9.6), w(10.2))),
       aim: lerp(0.2, 1, E.inOutCubic(prog(t, w(11.9), w(12.6)))) };
   }
   if (t < SC[3]) {                                     // 2: aimed at your own shoulder -> turn it out to the road
@@ -65,8 +65,8 @@ function state(t) {
   if (t < SC[4]) {                                     // 3: the blind spot: a bike sits where the mirror can't see; turn your head
     const k = smooth((t - SC[3]) / 1.6), k2 = smooth((t - w(28.6)) / 1.5);
     let cam = mixv([-2.6, 3.9, 2.6], [-0.9, 5.6, 2.6], k), tg = mixv([-0.9, 0.1, 0.7], [-0.8, 0, 0.9], k);
-    cam = mixv(cam, POV, k2); tg = mixv(tg, [-1.0, 0.9, 1.8], k2);
-    return { cam, target: tg, fov: lerp(40, 52, k2), aim: 1, zones: 1 - k2 * 0.6, blind: prog(t, w(24.4), w(25.0)) * (1 - k2 * 0.5),
+    cam = mixv(cam, [0.9, 2.2, -0.6], k2); tg = mixv(tg, [-0.9, 0.85, 1.5], k2);
+    return { cam, target: tg, fov: lerp(40, 46, k2), aim: 1, zones: 1 - k2 * 0.6, blind: prog(t, w(24.4), w(25.0)) * (1 - k2 * 0.5),
       ghostX: lerp(-5, -0.8, E.outCubic(prog(t, w(22.0), w(24.6)))) };
   }
   const a = t - SC[4];                                  // close: loose mirror droops, bolt, then slow orbit
@@ -205,8 +205,9 @@ function mirrorView(ctx, cx, cy, sh, p, ghost = 0) {
     ctx.fillStyle = '#fff3c0'; ctx.shadowColor = '#fff3c0'; ctx.shadowBlur = 20; ctx.beginPath(); ctx.arc(gx, gy + 6 * s, 7 * s, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
   }
   const sw = rx * 2 * sh;                                                    // your shoulder, from the left edge
-  ctx.fillStyle = '#2c3346';
-  ctx.beginPath(); ctx.moveTo(-rx, -ry * 0.35); ctx.quadraticCurveTo(-rx + sw * 1.05, -ry * 0.25, -rx + sw, ry); ctx.lineTo(-rx, ry); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = '#d2601e';
+  ctx.beginPath(); ctx.moveTo(-rx, -ry * 0.35); ctx.quadraticCurveTo(-rx + sw * 1.05, -ry * 0.25, -rx + sw, ry); ctx.lineTo(-rx, ry); ctx.closePath(); ctx.fill(); ctx.strokeStyle = '#ffd9b0'; ctx.lineWidth = 6; ctx.stroke();
+  if (sh > 0.3) { ctx.font = font(40, 900, D); ctx.fillStyle = C.wht; ctx.textAlign = 'center'; ctx.fillText('OMZUN', -rx + sw * 0.5, ry * 0.45); }
   ctx.fillStyle = 'rgba(255,255,255,0.10)'; ctx.beginPath(); ctx.moveTo(-rx, -ry * 0.3); ctx.quadraticCurveTo(-rx + sw * 0.8, -ry * 0.22, -rx + sw * 0.85, -ry * 0.05); ctx.lineTo(-rx, 0); ctx.fill();
   g = ctx.createLinearGradient(-rx, -ry, rx, ry); g.addColorStop(0, 'rgba(255,255,255,0.18)'); g.addColorStop(0.5, 'rgba(255,255,255,0)');
   ctx.fillStyle = g; ctx.fillRect(-rx, -ry, rx * 2, ry * 2);

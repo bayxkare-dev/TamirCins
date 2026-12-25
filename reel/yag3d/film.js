@@ -66,16 +66,16 @@ function state(t) {
   if (t < SC[4]) {                                     // 3: gasket line, wet patch; then the chain side: lube is not a leak
     if (t < CHAIN) {
       const k = smooth((t - SC[3]) / 1.8);
-      return { cam: mixv([1.0, 0.9, 1.7], [0.72, 0.74, 1.22], k), target: mixv([0.12, 0.58, 0.05], [0.1, 0.56, 0.06], k), fov: 32, puddle: 1,
+      return { cam: mixv([1.3, 1.0, 2.1], [1.05, 0.85, 1.75], k), target: mixv([0.12, 0.58, 0.05], [0.1, 0.56, 0.06], k), fov: 32, puddle: 1,
         gasket: prog(t, w(21.5), w(21.9)), wet: prog(t, w(22.8), w(23.4)), drip: prog(t, w(22.9), w(23.2)), src: 'gasket' };
     }
     const k = smooth((t - CHAIN) / 2.5);
-    return { cam: mixv([-1.5, 0.7, -1.15], [-1.25, 0.6, -0.95], k), target: [-0.45, 0.36, -0.1], fov: 34, puddle: 1, lube: prog(t, w(26.9), w(27.3)) };
+    return { cam: mixv([-0.75, 1.25, -1.35], [-0.6, 1.05, -1.1], k), target: [-0.42, 0.36, -0.1], fov: 34, puddle: 1, lube: prog(t, w(26.9), w(27.3)) };
   }
   const a = t - SC[4];                                  // close: oil on the tyre / disc = do not ride; then slow orbit
   const k = smooth((a - 6.2) / 1.8), ang = 0.95 + Math.max(0, a - 6.2) * 0.035;
-  const cam = mixv([1.6, 1.0, 3.2], [Math.sin(ang) * 4.4, 1.7, Math.cos(ang) * 4.4], k);
-  return { cam, target: mixv([0, 0.45, 0], [0, 0.75, 0], k), fov: 34, puddle: 1, tyre: prog(t, w(29.4), w(29.9)), disc: prog(t, w(30.4), w(30.8)) };
+  const cam = mixv([3.0, 1.5, 5.8], [Math.sin(ang) * 4.4, 1.7, Math.cos(ang) * 4.4], k);
+  return { cam, target: mixv([0, 0.5, 0], [0, 0.75, 0], k), fov: 34, puddle: 1, tyre: prog(t, w(29.4), w(29.9)), disc: prog(t, w(30.4), w(30.8)) };
 }
 
 // ------------------------------------------------------------------ 2-D layer helpers
