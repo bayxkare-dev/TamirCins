@@ -36,3 +36,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 **Kategori:** 2
 
 ## Yayın
+- 2026-12-25 19:30 TSİ · Zapier ile yüklendi (düzeltilmiş render), açıklama dosyayla birebir aynı: https://youtube.com/shorts/XDWWjmK2QjI
