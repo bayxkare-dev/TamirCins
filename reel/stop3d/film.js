@@ -52,18 +52,18 @@ const mixv = (a, b2, k) => a.map((v, i) => lerp(v, b2[i], k));
 function state(t) {
   if (t < SC[1]) {                                     // HOOK: a rider closes in from behind; our brake light stays dark
     const k = smooth(t / w(7.0));
-    return { cam: mixv([-3.6, 2.3, 4.2], [-3.0, 2.0, 3.7], k), target: mixv([-1.6, 0.8, 0], [-1.3, 0.8, 0], k), fov: 34,
+    return { cam: mixv([-4.9, 2.3, 2.9], [-4.4, 2.1, 2.6], k), target: mixv([-1.0, 0.8, 0], [-0.9, 0.8, 0], k), fov: 34,
       folX: lerp(-10, -2.75, E.outCubic(prog(t, 0.2, w(6.0)))), brake: 0, lever: prog(t, w(1.6), w(2.0)) };
   }
   if (t < SC[2]) {                                     // 1: the bulb slides out: broken filament
     const k = smooth((t - SC[1]) / 2.0);
-    return { cam: mixv([-1.9, 1.35, 1.25], [-1.45, 1.2, 0.85], k), target: mixv([-0.75, 0.97, 0.05], [-0.82, 1.0, 0.1], k), fov: 32,
+    return { cam: mixv([-2.3, 1.5, 1.7], [-1.9, 1.35, 1.35], k), target: mixv([-0.75, 0.97, 0.05], [-0.82, 1.0, 0.1], k), fov: 32,
       bulbOut: E.outCubic(prog(t, w(9.2), w(9.9))), broken: prog(t, w(10.0), w(10.4)) };
   }
   if (t < SC[3]) {
     if (t < TEST) {                                    // 2a: the front brake switch at the lever
       const k = smooth((t - SC[2]) / 2.0);
-      return { cam: mixv([1.25, 1.75, 1.6], [1.0, 1.6, 1.25], k), target: mixv([0.5, 1.15, 0.2], [0.52, 1.18, 0.24], k), fov: 32,
+      return { cam: mixv([1.7, 1.95, 2.2], [1.4, 1.8, 1.85], k), target: mixv([0.5, 1.12, 0.2], [0.52, 1.15, 0.24], k), fov: 34,
         fSw: prog(t, w(15.9), w(16.3)), lever: Math.max(prog(t, w(16.2), w(16.6)) * (1 - prog(t, w(17.2), w(17.6))), prog(t, w(17.9), w(18.2))) };
     }
     const k = smooth((t - TEST) / 3.0);                // 2b: test front, then rear: rear switch is the fault
@@ -79,7 +79,7 @@ function state(t) {
         seatUp: smooth(prog(t, w(25.5), w(26.2))), fuseOut: E.outCubic(prog(t, w(26.6), w(27.2))), fuseNew: E.outCubic(prog(t, w(27.6), w(28.3))) };
     }
     const k = smooth((t - SOCK) / 2.5);                // 3b: oxidised lamp socket gets cleaned
-    return { cam: mixv([-0.35, 1.45, 0.95], [-0.42, 1.3, 0.7], k), target: [-0.66, 0.95, 0], fov: 32,
+    return { cam: mixv([-0.42, 1.02, 0.85], [-0.48, 0.98, 0.62], k), target: [-0.66, 0.94, 0], fov: 32,
       oxide: 1 - smooth(prog(t, w(30.6), w(31.3))), sock: prog(t, w(29.3), w(29.7)), plugOut: prog(t, w(29.4), w(29.9)) * (1 - prog(t, w(30.9), w(31.3))) };
   }
   const a = t - SC[4];                                  // close: brake light works now; slow orbit from the rear

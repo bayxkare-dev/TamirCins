@@ -55,7 +55,7 @@ export function stopExtras({ scene, MB, tube, M, motorcycle, THREE }) {
     // bulb out + filament
     const bo = o.bulbOut ?? 0;
     bulb.visible = bo > 0.01;
-    bulb.position.copy(BULB_IN).add(new THREE.Vector3(-bo * 0.28, bo * 0.08, bo * 0.16)); bulb.scale.setScalar(1 + bo * 1.6);
+    bulb.position.copy(BULB_IN).add(new THREE.Vector3(-bo * 0.28, bo * 0.08, bo * 0.16)); bulb.scale.setScalar(1 + bo * 0.8);
     bulb.rotation.set(0, bo * 0.6, 0);
     const broken = o.broken ?? 0;
     filB.position.y = -0.008 - broken * 0.008; filB.rotation.x = 0.9 + broken * 0.9;
