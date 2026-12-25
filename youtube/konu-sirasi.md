@@ -20,5 +20,11 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Korna çalmıyor: 3 kontrol (elektrik güvenlik notu)
 - [x] Ayna ayarı ve kör nokta: 3 hata
 - [x] Motorun altında yağ lekesi: nereden geliyor? 3 yer
-- [ ] Yolcu ya da yük taşırken 3 ayar (arka amortisör, lastik basıncı, far; değerler kılavuzda)
-- [ ] Stop lambası yanmıyor: 3 kontrol (güvenlik notu)
+- [x] Yolcu ya da yük taşırken 3 ayar (arka amortisör, lastik basıncı, far; değerler kılavuzda)
+- [x] Stop lambası yanmıyor: 3 kontrol (güvenlik notu)
+- [ ] Motor rölantide stop ediyor: 3 sebep (rölanti ayarı kılavuzda)
+- [ ] Gidon kilidi ve kontak zorlanıyor: 3 kontrol
+- [ ] Debriyaj teli ayarı: 3 işaret (boşluk değeri kılavuzda)
+- [ ] Soğutma suyu (radyatör) kontrolü: 3 hata (sıcak motorda kapak açma; güvenlik notu)
+- [ ] Egzozdan patlama sesi: 3 sebep
+- [ ] Kışın lastik ve yol tutuşu: 3 hata (güvenlik notu)
