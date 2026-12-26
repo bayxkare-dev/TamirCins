@@ -11,7 +11,7 @@ export function aynaExtras({ scene, MB, tube, M, motorcycle, THREE }) {
   const torso = new THREE.Mesh(new THREE.CapsuleGeometry(0.15, 0.32, 6, 12), jacket); torso.position.set(-0.15, 1.38, 0); torso.rotation.z = -0.35; rider.add(torso);
   const helmet = new THREE.Mesh(new THREE.SphereGeometry(0.14, 20, 14), new THREE.MeshPhysicalMaterial({ color: 0xf2f2f2, roughness: 0.2, clearcoat: 1 }));
   helmet.position.set(-0.02, 1.72, 0); rider.add(helmet);
-  const visor = new THREE.Mesh(new THREE.SphereGeometry(0.142, 20, 14, -0.9, 1.8, 1.1, 0.7), new THREE.MeshStandardMaterial({ color: 0x0a0c12, metalness: 0.6, roughness: 0.15 }));
+  const visor = new THREE.Mesh(new THREE.SphereGeometry(0.142, 20, 14, Math.PI - 0.9, 1.8, 1.1, 0.7), new THREE.MeshStandardMaterial({ color: 0x0a0c12, metalness: 0.6, roughness: 0.15 }));
   visor.position.copy(helmet.position); rider.add(visor);
   const glove = new THREE.MeshStandardMaterial({ color: 0x0c0c0e, roughness: 0.7 }), pants = new THREE.MeshStandardMaterial({ color: 0x2a3550, roughness: 0.85 });
   const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 0.1, 12), jacket); neck.position.set(-0.04, 1.6, 0); rider.add(neck);
