@@ -41,7 +41,7 @@ export function kontakExtras({ scene, MB, tube, M, motorcycle, THREE }) {
   const key = keyModel(false, 0x000000); key.position.set(0, 0.03, 0); ign.add(key);
   // loose keys for the close-up: worn (red) and spare (green)
   const worn = keyModel(true, 0xff2a20), spare = keyModel(false, 0x30ff70);
-  [worn, spare].forEach((k) => { k.scale.setScalar(4); k.rotation.z = -Math.PI / 2; scene.add(k); });
+  [worn, spare].forEach((k) => { k.scale.setScalar(1.7); k.rotation.z = -Math.PI / 2; scene.add(k); });
   // lock spray: can + nozzle + mist
   const can = new THREE.Group(); scene.add(can);
   const cyl = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.16, 20), new THREE.MeshStandardMaterial({ color: 0x1f6fe0, roughness: 0.35, metalness: 0.3 })); can.add(cyl);
@@ -64,8 +64,8 @@ export function kontakExtras({ scene, MB, tube, M, motorcycle, THREE }) {
     // loose keys
     const wv = o.worn ?? 0, sp = o.spare ?? 0;
     worn.visible = wv > 0.01; spare.visible = sp > 0.01;
-    worn.position.set(0.5, 1.5 + (1 - wv) * 0.3 - sp * 0.12, 0.35); worn.rotation.set(0, Math.sin(t * 1.3) * 0.25, -Math.PI / 2);
-    spare.position.set(0.5 + (1 - sp) * 0.6, 1.38 + sp * 0.06, 0.35); spare.rotation.set(0, Math.sin(t * 1.3 + 1) * 0.25, -Math.PI / 2);
+    worn.position.set(0.42, 1.53 + (1 - wv) * 0.3, 0.62); worn.rotation.set(0, Math.sin(t * 1.3) * 0.25, -Math.PI / 2);
+    spare.position.set(0.42 + (1 - sp) * 0.6, 1.42, 0.62); spare.rotation.set(0, Math.sin(t * 1.3 + 1) * 0.25, -Math.PI / 2);
     worn.userData.bladeMat.emissiveIntensity = (o.wornGlow ?? 0) * 0.8; spare.userData.bladeMat.emissiveIntensity = (o.spareGlow ?? 0) * 0.8;
     // spray can and mist
     const cn = o.can ?? 0;

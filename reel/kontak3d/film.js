@@ -62,7 +62,7 @@ function state(t) {
   }
   if (t < SC[3]) {                                      // 2: worn key vs spare key
     const k = smooth((t - SC[2]) / 4.0);
-    return { cam: mixv([0.95, 1.62, 1.35], [0.9, 1.56, 1.2], k), target: [0.55, 1.46, 0.35], fov: 30, steer: 0.45,
+    return { cam: mixv([0.66, 1.6, 1.5], [0.62, 1.56, 1.4], k), target: [0.5, 1.47, 0.62], fov: 30, steer: 0.45,
       worn: E.outCubic(prog(t, w(14.5), w(15.1))), wornGlow: prog(t, w(16.0), w(16.4)), spare: E.outCubic(prog(t, w(17.2), w(17.8))), spareGlow: prog(t, w(17.8), w(18.2)) };
   }
   if (t < SC[4]) {                                      // 3: dirty lock: spray, never oil or grease
