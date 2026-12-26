@@ -22,9 +22,9 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Motorun altında yağ lekesi: nereden geliyor? 3 yer
 - [x] Yolcu ya da yük taşırken 3 ayar (arka amortisör, lastik basıncı, far; değerler kılavuzda)
 - [x] Stop lambası yanmıyor: 3 kontrol (güvenlik notu)
-- [ ] PCX, NMAX gibi scooterlarda rölantide stop etme: 3 sebep (rölanti ayarı kılavuzda)
-- [ ] Gidon kilidi ve kontak zorlanıyor: 3 kontrol
-- [ ] CG 125, YBR gibi vitesli motorlarda debriyaj teli ayarı: 3 işaret (boşluk değeri kılavuzda)
+- [x] CG 125, YBR gibi vitesli motorlarda debriyaj teli ayarı: 3 işaret (boşluk değeri kılavuzda)
+- [x] Gidon kilidi ve kontak zorlanıyor: 3 kontrol
+- [ ] PCX, NMAX gibi scooterlarda rölantide stop etme: 3 sebep (rölanti ayarı kılavuzda; scooter 3D modeli gerekir)
 - [ ] Sulu soğutmalı motorlarda (NMAX, PCX vb.) soğutma suyu: 3 hata (sıcak motorda kapak açma; güvenlik notu)
 - [ ] Egzozdan patlama sesi: 3 sebep
 - [ ] Scooter kayış kapağından ses (PCX, Activa, NMAX): 3 sebep
