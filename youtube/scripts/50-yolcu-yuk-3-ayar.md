@@ -35,3 +35,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 **Kategori:** 2
 
 ## Yayın
+- 2026-12-26 12:00 TSİ · Windsor ile yüklendi: https://youtube.com/shorts/fI5Mp6hr4J4
