@@ -41,3 +41,9 @@ Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye d
    "yanlış yerden ölçme" (%68). "Bir. İki. Üç." gövdesi aynen kalır; değişen yalnızca giriş.
 7. Başlık en fazla 55 karakter (#shorts dahil), sona "Sonuncusu…/Üçüncüsünü…" kuyruğu eklenmez.
    Kontrol: python3 .claude/skills/yt-package/title.py --title "..." (uzunluk uyarısı varsa kısalt).
+8. Abone hızlandırma (kanal sahibi onayı 2026-12-26, "Üçünü de uygula", Shorts 52'den itibaren):
+   a) Seslendirme "Bölüm NN" diye BAŞLAMAZ; ilk kelimeden sorun/tehlike söylenir. "BÖLÜM NN" yalnızca ekranda (hook etiketi) ve açıklamada.
+   b) Süre: seslendirme 25-35 sn (video ~27-37 sn). Her madde tek kısa cümle; güvenlik notu tek cümle; kapanış cümlesi aynen kalır.
+   c) Model adı: konuların bir kısmı yaygın modellere bağlanır (Honda PCX/Activa/CBF, Yamaha NMAX/YBR, Mondial, Bajaj, CG 125 tipi).
+      Model adı başlıkta, açıklamanın ilk cümlesinde ve etiketlerde geçer; yalnızca bilgi o model için gerçekten geçerliyse
+      ve genel ifadeyle ("PCX, NMAX gibi scooterlarda"). Modele özgü uydurma değer yok, kılavuza yönlendir.
