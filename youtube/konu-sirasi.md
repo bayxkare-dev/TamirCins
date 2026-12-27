@@ -25,7 +25,12 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] CG 125, YBR gibi vitesli motorlarda debriyaj teli ayarı: 3 işaret (boşluk değeri kılavuzda)
 - [x] Gidon kilidi ve kontak zorlanıyor: 3 kontrol
 - [ ] PCX, NMAX gibi scooterlarda rölantide stop etme: 3 sebep (rölanti ayarı kılavuzda; scooter 3D modeli gerekir)
-- [ ] Sulu soğutmalı motorlarda (NMAX, PCX vb.) soğutma suyu: 3 hata (sıcak motorda kapak açma; güvenlik notu)
-- [ ] Egzozdan patlama sesi: 3 sebep
+- [x] Sulu soğutmalı motorlarda (NMAX, PCX vb.) soğutma suyu: 3 hata (sıcak motorda kapak açma; güvenlik notu)
+- [x] Egzozdan patlama sesi: 3 sebep
 - [ ] Scooter kayış kapağından ses (PCX, Activa, NMAX): 3 sebep
 - [ ] Kışın lastik ve yol tutuşu: 3 hata (güvenlik notu)
+- [ ] Motor ısınınca stop ediyor: 3 sebep
+- [ ] CG 125, YBR gibi motorlarda zincir gerginliği: 3 işaret (boşluk değeri kılavuzda; güvenlik notu)
+- [ ] Marş basıyor ama motor çalışmıyor: 3 kontrol (yakıt/elektrik güvenlik notu)
+- [ ] Fren hidroliği koyulaştı mı? 3 işaret (değişim aralığı kılavuzda; güvenlik notu)
+- [ ] Scooter variatör ve kayış aşınması (PCX, NMAX, Activa): 3 işaret
