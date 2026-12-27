@@ -47,7 +47,7 @@ const smk = (t) => BANGS.reduce((m, x) => (t >= x ? Math.max(m, Math.exp(-(t - x
 function state(t) {
   if (t < WIDE) {                                       // HOOK a: muffler tip, backfires
     const k = smooth(t / WIDE);
-    return { cam: mixv([-1.55, 0.78, 0.95], [-1.42, 0.74, 0.84], k), target: [-0.74, 0.56, 0.14], fov: 32, bang: bang(t), smoke: smk(t) };
+    return { cam: mixv([-1.95, 0.88, 1.35], [-1.78, 0.82, 1.18], k), target: [-0.7, 0.58, 0.12], fov: 34, bang: bang(t), smoke: smk(t) };
   }
   if (t < SC[1]) {                                      // HOOK b: wide rear quarter, two more pops
     const k = smooth((t - WIDE) / (SC[1] - WIDE));
@@ -55,17 +55,17 @@ function state(t) {
   }
   if (t < SC[2]) {                                      // 1: exhaust leak at the manifold gasket
     const k = smooth((t - SC[1]) / 4.0);
-    return { cam: mixv([0.78, 0.64, 0.9], [0.7, 0.61, 0.8], k), target: [0.18, 0.46, 0.13], fov: 32,
+    return { cam: mixv([0.98, 0.72, 1.2], [0.88, 0.68, 1.06], k), target: [0.16, 0.48, 0.13], fov: 32,
       leak: prog(t, w(7.6), w(8.0)) * (1 - prog(t, w(10.24), w(10.7))), gasketOk: prog(t, w(10.24), w(10.6)) };
   }
   if (t < SC[3]) {                                      // 2: mixture: air filter + carburetor
     const k = smooth((t - SC[2]) / 4.5);
-    return { cam: mixv([-0.02, 0.98, 0.95], [-0.05, 0.95, 0.85], k), target: [-0.1, 0.72, 0.15], fov: 32,
+    return { cam: mixv([0.18, 1.08, 1.34], [0.12, 1.03, 1.2], k), target: [-0.1, 0.74, 0.15], fov: 34,
       filterOut: E.outCubic(prog(t, w(13.52), w(14.1))), filterGlow: prog(t, w(13.6), w(14.0)), carb: prog(t, w(14.72), w(15.1)) };
   }
   if (t < SC[4]) {                                      // 3: weak spark plug
     const k = smooth((t - SC[3]) / 4.0);
-    return { cam: mixv([0.32, 1.1, 1.3], [0.32, 1.08, 1.15], k), target: [0.3, 1.02, 0.55], fov: 30,
+    return { cam: mixv([0.32, 1.1, 1.6], [0.32, 1.08, 1.42], k), target: [0.3, 1.0, 0.55], fov: 30,
       plug: E.outCubic(prog(t, w(17.1), w(17.6))), weak: prog(t, w(18.08), w(18.3)) };
   }
   const a = t - SC[4];                                   // close: hot exhaust, slow orbit
@@ -248,8 +248,8 @@ M.film({
     } else if (t < SC[4]) {                                              // 3
       tag(ctx, 'SEBEP 3', 150, t, SC[3]);
       title(ctx, ['Buji zayıf'], 270, 96, t, SC[3] + 0.05);
-      card(ctx, 'Zayıf kıvılcım', 1290, t, w(18.08), false);
-      pill(ctx, 'YANMAYAN YAKIT PATLAR', 1460, C.red, C.wht, 44, prog(t, w(18.8), w(19.2)));
+      card(ctx, 'Zayıf kıvılcım', 1480, t, w(18.08), false);
+      pill(ctx, 'YANMAYAN YAKIT PATLAR', 1630, C.red, C.wht, 44, prog(t, w(18.8), w(19.2)));
       dots(ctx, 3);
     } else {                                                             // KAPANIŞ
       grad(ctx, 0, 1000, 0.55, 0.0);
