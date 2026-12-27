@@ -60,3 +60,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-26 13:20 · YT/IG/TT · yeni yorum yok
 - 2026-12-26 21:20 · YT/IG/TT · yeni yorum yok (Reels 44 20:35 paylaşımı zaman aşımına uğradı, hesapta görünmüyor; kuyrukta bekliyor)
 - 2026-12-27 09:20 · YT/IG/TT · yeni yorum yok
+- 2026-12-27 13:20 · YT/IG/TT · yeni yorum yok
