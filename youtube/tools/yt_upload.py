@@ -1,0 +1,215 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["google-api-python-client>=2.100", "google-auth>=2.23", "google-auth-oauthlib>=1.1"]
+# ///
+"""TamirCins: upload a Shorts straight to YouTube with the YouTube Data API v3.
+
+Adapted from Google's official sample (youtube/api-samples, python/upload_video.py):
+Python 3, resumable upload with exponential backoff, plus TamirCins conveniences:
+the title / description / tags / category are read from a youtube/scripts/NN-*.md "## Yükleme" section,
+and after the upload the description on YouTube is compared with the file.
+
+  # once, on your own computer (opens a browser; sign in with the TamirCins channel):
+  uv run youtube/tools/yt_upload.py auth --client-secret client_secret.json
+
+  # check what would be sent, uploads nothing:
+  uv run youtube/tools/yt_upload.py upload --script youtube/scripts/52-debriyaj-teli-3-isaret.md \
+      --file youtube/audio/52-debriyaj-yolcu.mp4 --dry-run
+
+  # upload (privacy public by default; --privacy private for a test):
+  uv run youtube/tools/yt_upload.py upload --script youtube/scripts/52-debriyaj-teli-3-isaret.md \
+      --file youtube/audio/52-debriyaj-yolcu.mp4
+
+Credentials (never commit them): either the token file written by `auth`
+(~/.config/tamircins/youtube_token.json, override with --token), or the environment variables
+YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN.
+"""
+import argparse
+import http.client
+import json
+import os
+import random
+import re
+import sys
+import tempfile
+import time
+import urllib.request
+from pathlib import Path
+
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
+TOKEN_DEFAULT = Path.home() / ".config" / "tamircins" / "youtube_token.json"
+CHANNEL_ID = "UCuKVn1aDPosVUA11EufWMHw"          # @TamirCins: uploads to any other channel are refused
+MAX_RETRIES = 10
+RETRIABLE_STATUS = {500, 502, 503, 504}
+RETRIABLE_EXC = (http.client.NotConnected, http.client.IncompleteRead, http.client.ImproperConnectionState,
+                 http.client.CannotSendRequest, http.client.CannotSendHeader, http.client.ResponseNotReady,
+                 http.client.BadStatusLine, ConnectionError, TimeoutError, OSError)
+TITLE_MAX = 55                                    # channel rule (CLAUDE.md)
+
+
+# ---------------------------------------------------------------- metadata from the scripts file
+def read_script(path):
+    text = Path(path).read_text(encoding="utf-8")
+    m = re.search(r"^## Yükleme.*?$(.*?)(?=^## |\Z)", text, re.S | re.M)
+    if not m:
+        sys.exit(f"{path}: '## Yükleme' bölümü yok")
+    sec = m.group(1)
+    title = re.search(r"^\*\*Başlık:\*\*\s*(.+)$", sec, re.M)
+    desc = re.search(r"^\*\*Açıklama:\*\*\s*\n(.*?)\n\*\*Etiketler:\*\*", sec, re.S | re.M)
+    tags = re.search(r"^\*\*Etiketler:\*\*\s*(.+)$", sec, re.M)
+    cat = re.search(r"^\*\*Kategori:\*\*\s*(\d+)", sec, re.M)
+    if not (title and desc and tags):
+        sys.exit(f"{path}: Başlık / Açıklama / Etiketler okunamadı")
+    return {
+        "title": title.group(1).strip(),
+        "description": desc.group(1).strip("\n"),
+        "tags": [t.strip() for t in tags.group(1).split(",") if t.strip()],
+        "categoryId": cat.group(1) if cat else "2",
+    }
+
+
+def check_metadata(meta):
+    errs = []
+    if len(meta["title"]) > TITLE_MAX:
+        errs.append(f"başlık {len(meta['title'])} karakter (en fazla {TITLE_MAX})")
+    low = (meta["title"] + " " + meta["description"] + " " + " ".join(meta["tags"])).lower()
+    for bad in ("araba", "otomotiv"):
+        if bad in low:
+            errs.append(f"yasak kelime: {bad}")
+    if "<" in meta["description"] or ">" in meta["description"]:
+        errs.append("açıklamada < veya > var (YouTube kabul etmez)")
+    if errs:
+        sys.exit("metadata hatası: " + "; ".join(errs))
+
+
+# ---------------------------------------------------------------- credentials
+def load_credentials(token_path):
+    from google.oauth2.credentials import Credentials
+    from google.auth.transport.requests import Request
+    cid, secret, refresh = (os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    if cid and secret and refresh:
+        creds = Credentials(None, refresh_token=refresh, client_id=cid, client_secret=secret,
+                            token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
+    elif Path(token_path).exists():
+        creds = Credentials.from_authorized_user_file(str(token_path), SCOPES)
+    else:
+        sys.exit("kimlik bilgisi yok: önce `auth` çalıştır ya da YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN tanımla")
+    if not creds.valid:
+        creds.refresh(Request())
+    return creds
+
+
+def cmd_auth(a):
+    from google_auth_oauthlib.flow import InstalledAppFlow
+    flow = InstalledAppFlow.from_client_secrets_file(a.client_secret, SCOPES)
+    creds = flow.run_local_server(port=0, prompt="consent", access_type="offline")
+    tp = Path(a.token); tp.parent.mkdir(parents=True, exist_ok=True)
+    tp.write_text(creds.to_json(), encoding="utf-8"); os.chmod(tp, 0o600)
+    yt = build_service(creds)
+    ch = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
+    names = ", ".join(f"{c['snippet']['title']} ({c['id']})" for c in ch) or "kanal bulunamadı"
+    print(f"token kaydedildi: {tp}\nbağlı kanal: {names}")
+    if not any(c["id"] == CHANNEL_ID for c in ch):
+        print("UYARI: bu hesap @TamirCins kanalı değil. Doğru hesapla tekrar giriş yap.")
+
+
+def build_service(creds):
+    from googleapiclient.discovery import build
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+# ---------------------------------------------------------------- upload (resumable, exponential backoff)
+def local_file(src):
+    if re.match(r"^https?://", src):
+        fd, tmp = tempfile.mkstemp(suffix=".mp4"); os.close(fd)
+        urllib.request.urlretrieve(src, tmp)
+        return tmp
+    if not Path(src).exists():
+        sys.exit(f"dosya yok: {src}")
+    return src
+
+
+def resumable_upload(request):
+    from googleapiclient.errors import HttpError
+    response, retry = None, 0
+    while response is None:
+        error = None
+        try:
+            status, response = request.next_chunk()
+            if status:
+                print(f"  yükleniyor %{int(status.progress() * 100)}", flush=True)
+        except HttpError as e:
+            if e.resp.status in RETRIABLE_STATUS:
+                error = f"HTTP {e.resp.status}"
+            else:
+                raise
+        except RETRIABLE_EXC as e:
+            error = repr(e)
+        if error:
+            retry += 1
+            if retry > MAX_RETRIES:
+                sys.exit(f"yükleme başarısız, {MAX_RETRIES} deneme: {error}")
+            wait = random.random() * (2 ** retry)
+            print(f"  hata ({error}), {wait:.1f} sn sonra tekrar", flush=True)
+            time.sleep(wait)
+    if "id" not in response:
+        sys.exit(f"beklenmeyen yanıt: {response}")
+    return response
+
+
+def cmd_upload(a):
+    meta = read_script(a.script) if a.script else {"title": a.title, "description": a.description or "",
+                                                   "tags": a.tags.split(",") if a.tags else [], "categoryId": a.category}
+    if a.title: meta["title"] = a.title
+    check_metadata(meta)
+    body = {
+        "snippet": {**meta, "defaultLanguage": "tr", "defaultAudioLanguage": "tr"},
+        "status": {"privacyStatus": a.privacy, "selfDeclaredMadeForKids": False, "embeddable": True},
+    }
+    if a.dry_run:
+        print(json.dumps(body, ensure_ascii=False, indent=2)); print(f"dosya: {a.file}"); return
+    from googleapiclient.http import MediaFileUpload
+    creds = load_credentials(a.token)
+    yt = build_service(creds)
+    mine = [c["id"] for c in yt.channels().list(part="id", mine=True).execute().get("items", [])]
+    if CHANNEL_ID not in mine:
+        sys.exit(f"giriş yapılan hesap @TamirCins değil ({mine}); yükleme yapılmadı")
+    path = local_file(a.file)
+    req = yt.videos().insert(part="snippet,status", body=body, notifySubscribers=not a.no_notify,
+                             media_body=MediaFileUpload(path, chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4"))
+    res = resumable_upload(req)
+    vid = res["id"]
+    print(f"yüklendi: https://youtube.com/shorts/{vid}  (durum: {res['status'].get('privacyStatus')}, {res['status'].get('uploadStatus')})")
+    # verify: the description on YouTube must equal the file exactly (channel rule)
+    got = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
+    same = got["snippet"]["description"] == meta["description"] and got["snippet"]["title"] == meta["title"]
+    print("açıklama ve başlık dosyayla birebir aynı" if same else "UYARI: YouTube'daki başlık/açıklama dosyadan farklı")
+    if got["status"].get("privacyStatus") != a.privacy:
+        print(f"UYARI: istenen {a.privacy}, YouTube'daki durum {got['status'].get('privacyStatus')} "
+              "(doğrulanmamış API projelerinde videolar gizli kalabilir)")
+    print(json.dumps({"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "same": same}, ensure_ascii=False))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sp = p.add_subparsers(dest="cmd", required=True)
+    pa = sp.add_parser("auth", help="tek seferlik giriş (kendi bilgisayarında)")
+    pa.add_argument("--client-secret", required=True, help="Google Cloud'dan indirilen OAuth istemci dosyası")
+    pa.add_argument("--token", default=str(TOKEN_DEFAULT))
+    pu = sp.add_parser("upload", help="video yükle")
+    pu.add_argument("--file", required=True, help="mp4 yolu ya da https adresi")
+    pu.add_argument("--script", help="youtube/scripts/NN-*.md (## Yükleme bölümü)")
+    pu.add_argument("--title"); pu.add_argument("--description"); pu.add_argument("--tags", help="virgülle ayrılmış")
+    pu.add_argument("--category", default="2")
+    pu.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
+    pu.add_argument("--no-notify", action="store_true", help="abonelere bildirim gönderme")
+    pu.add_argument("--token", default=str(TOKEN_DEFAULT))
+    pu.add_argument("--dry-run", action="store_true")
+    a = p.parse_args()
+    if a.cmd == "upload" and not a.script and not a.title:
+        p.error("--script ya da --title gerekli")
+    {"auth": cmd_auth, "upload": cmd_upload}[a.cmd](a)
+
+
+if __name__ == "__main__":
+    main()
