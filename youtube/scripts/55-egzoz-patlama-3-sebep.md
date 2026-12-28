@@ -36,3 +36,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 **Kategori:** 2
 
 ## Yayın
+- 2026-12-28 19:30 TSİ · Zapier 429 (Too Many Requests) · Windsor denenmedi (günlük 1 limit 12:00 Bölüm 54'te kullanıldı) · YÜKLENMEDİ, kotalar 11:00 TSİ'de sıfırlanır
