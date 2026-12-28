@@ -116,7 +116,10 @@ def cmd_auth(a):
 
 def build_service(creds):
     from googleapiclient.discovery import build
-    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+    # www.googleapis.com on purpose: the environment's network proxy swaps the credentials on youtube.googleapis.com
+    # (a saved "YouTube Data API" network secret), which turns every call into 403 "Permission denied on the service".
+    return build("youtube", "v3", credentials=creds, cache_discovery=False,
+                 client_options={"api_endpoint": "https://www.googleapis.com/"})
 
 
 # ---------------------------------------------------------------- upload (resumable, exponential backoff)

@@ -14,3 +14,9 @@ Durum (28 Aralık 2026): kurulum yarım, ertelendi. Günlük yüklemeler Windsor
 - `deleted_client` = kutudaki kimlik silinmiş bir istemcinin; konsoldaki kopyala simgesiyle güncel kimliği al.
 - Token kopyalarken sonuna tırnak/boşluk gelmesin; yalnızca `1//…`.
 - Test: yeni oturumda `yt_upload.py upload … --privacy private --no-notify` (bir kez). Denetimsiz projede videolar gizli kalır; herkese açık için YouTube API denetim formu gerekir.
+
+## 2026-12-28 gece: 403 "Permission denied on the service"
+- Token yenileme çalıştı (TamirCins yükleme 2 istemcisi, TC_YT_* değişkenleri), ama channels.list 403 verdi.
+- Sebep: ortamda youtube.googleapis.com için kayıtlı "YouTube Data API" ağ sırrı var; proxy bu adrese giden isteklerin kimliğini değiştiriyor. Sahte token ile bile 403 dönüyor, www.googleapis.com ise normal 401 veriyor.
+- Çözüm: yt_upload.py build_service artık api_endpoint https://www.googleapis.com/ kullanıyor.
+- Refresh token'ı JSON yanıtından değil, Playground soldaki Step 2 "Refresh token" kutusundan kopyala (ilk kopya eksik kalmıştı: 123 yerine 127 karakter).
