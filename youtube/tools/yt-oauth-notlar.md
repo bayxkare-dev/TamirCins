@@ -20,3 +20,5 @@ Durum (28 Aralık 2026): kurulum yarım, ertelendi. Günlük yüklemeler Windsor
 - Sebep: ortamda youtube.googleapis.com için kayıtlı "YouTube Data API" ağ sırrı var; proxy bu adrese giden isteklerin kimliğini değiştiriyor. Sahte token ile bile 403 dönüyor, www.googleapis.com ise normal 401 veriyor.
 - Çözüm: yt_upload.py build_service artık api_endpoint https://www.googleapis.com/ kullanıyor.
 - Refresh token'ı JSON yanıtından değil, Playground soldaki Step 2 "Refresh token" kutusundan kopyala (ilk kopya eksik kalmıştı: 123 yerine 127 karakter).
+- 2026-12-28 21:16 TSİ: TEST BAŞARILI. Kanal TamirCins (UCuKVn1aDPosVUA11EufWMHw), gizli test yüklemesi https://youtube.com/shorts/tWHyCjjsCJU (private, başlık/açıklama birebir aynı). Test videosu silinmedi; kanal sahibi isterse Studio'dan siler.
+- Açık konu: doğrulanmamış (denetimden geçmemiş) API projelerinin yüklediği videolar herkese açık yapılamayabilir. Herkese açık yükleme denenmedi; ana yol şimdilik Windsor/Zapier.
