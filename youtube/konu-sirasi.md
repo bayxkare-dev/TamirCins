@@ -28,7 +28,7 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Sulu soğutmalı motorlarda (NMAX, PCX vb.) soğutma suyu: 3 hata (sıcak motorda kapak açma; güvenlik notu)
 - [x] Egzozdan patlama sesi: 3 sebep
 - [ ] Scooter kayış kapağından ses (PCX, Activa, NMAX): 3 sebep
-- [ ] Kışın lastik ve yol tutuşu: 3 hata (güvenlik notu)
+- [x] Kışın lastik ve yol tutuşu: 3 hata (güvenlik notu) → Bölüm 56
 - [ ] Motor ısınınca stop ediyor: 3 sebep
 - [ ] CG 125, YBR gibi motorlarda zincir gerginliği: 3 işaret (boşluk değeri kılavuzda; güvenlik notu)
 - [ ] Marş basıyor ama motor çalışmıyor: 3 kontrol (yakıt/elektrik güvenlik notu)
