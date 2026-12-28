@@ -34,4 +34,5 @@ Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, 
 - Ödeme/fatura ayarlarına dokunma; bunlar kullanıcının işi.
 - Windsor YouTube işlemlerinde yalnızca TamirCins hesabını kullan (accounts ["148257"]); diğer kanala dokunma.
 - Otomatik paylaşım yalnızca TamirCins hesaplarına yapılır (YouTube @TamirCins, Instagram @tamircins); başka hiçbir kanala/hesaba (ör. MYSTERY PULSE, Windsor 196432) paylaşım veya otomasyon kurma.
+- İstisna (kullanıcı onayı 2026-12-28): @mysterypulsetr için yalnızca YouTube bağlantısı (OAuth, MP_YT_* değişkenleri) kurulabilir ve test edilebilir; o kanala paylaşım, yükleme veya zamanlama yapılmaz.
 - Kullanıcıyla Türkçe konuş.
