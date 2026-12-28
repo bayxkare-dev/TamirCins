@@ -22,7 +22,8 @@ and after the upload the description on YouTube is compared with the file.
 
 Credentials (never commit them): either the token file written by `auth`
 (~/.config/tamircins/youtube_token.json, override with --token), or the environment variables
-YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN.
+TC_YT_CLIENT_ID, TC_YT_CLIENT_SECRET and TC_YT_REFRESH_TOKEN (TC_ prefix: the plain YT_* names belong to
+another channel's automation in the same environment; never reuse them).
 """
 import argparse
 import http.client
@@ -86,14 +87,14 @@ def check_metadata(meta):
 def load_credentials(token_path):
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
-    cid, secret, refresh = (os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    cid, secret, refresh = (os.environ.get(k) for k in ("TC_YT_CLIENT_ID", "TC_YT_CLIENT_SECRET", "TC_YT_REFRESH_TOKEN"))
     if cid and secret and refresh:
         creds = Credentials(None, refresh_token=refresh, client_id=cid, client_secret=secret,
                             token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
     elif Path(token_path).exists():
         creds = Credentials.from_authorized_user_file(str(token_path), SCOPES)
     else:
-        sys.exit("kimlik bilgisi yok: önce `auth` çalıştır ya da YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN tanımla")
+        sys.exit("kimlik bilgisi yok: önce `auth` çalıştır ya da TC_YT_CLIENT_ID / TC_YT_CLIENT_SECRET / TC_YT_REFRESH_TOKEN tanımla")
     if not creds.valid:
         creds.refresh(Request())
     return creds

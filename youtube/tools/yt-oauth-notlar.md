@@ -6,7 +6,7 @@ Durum (28 Aralık 2026): kurulum yarım, ertelendi. Günlük yüklemeler Windsor
 - Güncel istemci: "TamirCins yükleme" (Web), kimlik `1045473124592-uii…`. Kipir Yükleyici ve Masaüstü istemcisi 1 başka kanalın, dokunma.
 - Yönlendirme URI'si: `https://developers.google.com/oauthplayground`
 - Kapsamlar: `youtube.upload` + `youtube.readonly` (betik kanal kontrolü için readonly ister).
-- Ortam değişkenleri: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (yalnızca kullanıcı girer).
+- Ortam değişkenleri: TC_YT_CLIENT_ID, TC_YT_CLIENT_SECRET, TC_YT_REFRESH_TOKEN (yalnızca kullanıcı girer). Düz YT_* adları aynı ortamdaki Trafik Hoca görevine ait, ASLA değiştirme.
 
 Öğrenilenler (5 test `unauthorized_client` ile düştü):
 - Playground'da sağ panelde `client_id=407408718192…` görünüyorsa token Playground'un kendi istemcisine gidiyor: ⚙️ "Kendi OAuth kimlik bilgilerinizi kullanın" devrede değil.
