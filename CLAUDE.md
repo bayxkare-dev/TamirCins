@@ -32,7 +32,6 @@ Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, 
 ### Sınırlar
 - Kullanıcının e-postasını veya kişisel bilgilerini dış servislere gönderme.
 - Ödeme/fatura ayarlarına dokunma; bunlar kullanıcının işi.
-- Windsor YouTube işlemlerinde yalnızca TamirCins hesabını kullan (accounts ["148257"]); diğer kanala dokunma.
-- Otomatik paylaşım yalnızca TamirCins hesaplarına yapılır (YouTube @TamirCins, Instagram @tamircins); başka hiçbir kanala/hesaba (ör. MYSTERY PULSE, Windsor 196432) paylaşım veya otomasyon kurma.
-- İstisna (kullanıcı onayı 2026-12-28): @mysterypulsetr için yalnızca YouTube bağlantısı (OAuth, MP_YT_* değişkenleri) kurulabilir ve test edilebilir; o kanala paylaşım, yükleme veya zamanlama yapılmaz.
+- Kanallar ve öncelik (kullanıcı komutu 2026-12-28, yeni komuta kadar geçerli): 1) TamirCins (@TamirCins, Windsor 148257, TC_YT_*), 2) MYSTERY PULSE (@mysterypulsetr, UC52si1pqzUS_vXuLtUz6lfQ, Windsor 196432, MP_YT_*), 3) Trafik Hoca (@trafikhoca, UC5-4vfn4-_3fIsBDRUgs4LA, YT_*). Üçü de otomatik yükleme ve kontrolde. Yeni kanal olursa kullanıcı bildirir; listede olmayan kanala dokunma.
+- Yükleme sınırı/kota varsa (Windsor, Zapier, Google API günlük kotası): önce TamirCins'in o günkü hakkı ayrılır, kalan hak sırasıyla Mystery Pulse, sonra Trafik Hoca'ya verilir. Her kanalın işlemi yalnızca o kanalın hesabıyla/değişkenleriyle yapılır; kanallar asla karıştırılmaz.
 - Kullanıcıyla Türkçe konuş.
