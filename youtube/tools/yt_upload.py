@@ -2,7 +2,8 @@
 # requires-python = ">=3.10"
 # dependencies = ["google-api-python-client>=2.100", "google-auth>=2.23", "google-auth-oauthlib>=1.1"]
 # ///
-"""TamirCins: upload a Shorts straight to YouTube with the YouTube Data API v3.
+"""TamirCins hub: upload straight to YouTube with the YouTube Data API v3 for every channel in CHANNELS
+(--channel tamircins | mysterypulse | trafikhoca; each uses only its own env prefix TC_YT_ / MP_YT_ / YT_).
 
 Adapted from Google's official sample (youtube/api-samples, python/upload_video.py):
 Python 3, resumable upload with exponential backoff, plus TamirCins conveniences:
@@ -40,6 +41,13 @@ from pathlib import Path
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
 TOKEN_DEFAULT = Path.home() / ".config" / "tamircins" / "youtube_token.json"
 CHANNEL_ID = "UCuKVn1aDPosVUA11EufWMHw"          # @TamirCins: uploads to any other channel are refused
+# Every channel this hub uploads for (CLAUDE.md "Kanallar ve öncelik"; priority 1 > 2 > 3).
+# Each one reads ONLY its own env prefix, and an upload is refused unless the signed-in channel matches.
+CHANNELS = {
+    "tamircins":    {"prefix": "TC_YT_", "id": "UCuKVn1aDPosVUA11EufWMHw", "name": "TamirCins",     "title_max": 55,  "tamircins_rules": True},
+    "mysterypulse": {"prefix": "MP_YT_", "id": "UC52si1pqzUS_vXuLtUz6lfQ", "name": "MYSTERY PULSE", "title_max": 100, "tamircins_rules": False},
+    "trafikhoca":   {"prefix": "YT_",    "id": "UC5-4vfn4-_3fIsBDRUgs4LA", "name": "Trafik Hoca",   "title_max": 100, "tamircins_rules": False},
+}
 MAX_RETRIES = 10
 RETRIABLE_STATUS = {500, 502, 503, 504}
 RETRIABLE_EXC = (http.client.NotConnected, http.client.IncompleteRead, http.client.ImproperConnectionState,
@@ -69,12 +77,15 @@ def read_script(path):
     }
 
 
-def check_metadata(meta):
+def check_metadata(meta, ch=None):
+    ch = ch or CHANNELS["tamircins"]
     errs = []
-    if len(meta["title"]) > TITLE_MAX:
-        errs.append(f"başlık {len(meta['title'])} karakter (en fazla {TITLE_MAX})")
+    if len(meta["title"]) > ch["title_max"]:
+        errs.append(f"başlık {len(meta['title'])} karakter (en fazla {ch['title_max']})")
+    if len(meta["description"]) > 5000:
+        errs.append("açıklama 5000 karakteri aşıyor")
     low = (meta["title"] + " " + meta["description"] + " " + " ".join(meta["tags"])).lower()
-    for bad in ("araba", "otomotiv"):
+    for bad in (("araba", "otomotiv") if ch["tamircins_rules"] else ()):
         if bad in low:
             errs.append(f"yasak kelime: {bad}")
     if "<" in meta["description"] or ">" in meta["description"]:
@@ -84,17 +95,17 @@ def check_metadata(meta):
 
 
 # ---------------------------------------------------------------- credentials
-def load_credentials(token_path):
+def load_credentials(token_path, prefix="TC_YT_"):
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
-    cid, secret, refresh = (os.environ.get(k) for k in ("TC_YT_CLIENT_ID", "TC_YT_CLIENT_SECRET", "TC_YT_REFRESH_TOKEN"))
+    cid, secret, refresh = (os.environ.get(prefix + k) for k in ("CLIENT_ID", "CLIENT_SECRET", "REFRESH_TOKEN"))
     if cid and secret and refresh:
         creds = Credentials(None, refresh_token=refresh, client_id=cid, client_secret=secret,
                             token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
-    elif Path(token_path).exists():
+    elif prefix == "TC_YT_" and Path(token_path).exists():
         creds = Credentials.from_authorized_user_file(str(token_path), SCOPES)
     else:
-        sys.exit("kimlik bilgisi yok: önce `auth` çalıştır ya da TC_YT_CLIENT_ID / TC_YT_CLIENT_SECRET / TC_YT_REFRESH_TOKEN tanımla")
+        sys.exit(f"kimlik bilgisi yok: {prefix}CLIENT_ID / {prefix}CLIENT_SECRET / {prefix}REFRESH_TOKEN tanımla")
     if not creds.valid:
         creds.refresh(Request())
     return creds
@@ -162,22 +173,30 @@ def resumable_upload(request):
 
 
 def cmd_upload(a):
-    meta = read_script(a.script) if a.script else {"title": a.title, "description": a.description or "",
+    ch = CHANNELS[a.channel]
+    if a.meta:
+        m = json.loads(Path(a.meta).read_text(encoding="utf-8"))
+        meta = {"title": m["title"], "description": m.get("description", ""), "tags": m.get("tags", []),
+                "categoryId": str(m.get("categoryId", a.category))}
+    else:
+        meta = read_script(a.script) if a.script else {"title": a.title, "description": a.description or "",
                                                    "tags": a.tags.split(",") if a.tags else [], "categoryId": a.category}
     if a.title: meta["title"] = a.title
-    check_metadata(meta)
+    check_metadata(meta, ch)
     body = {
         "snippet": {**meta, "defaultLanguage": "tr", "defaultAudioLanguage": "tr"},
-        "status": {"privacyStatus": a.privacy, "selfDeclaredMadeForKids": False, "embeddable": True},
+        "status": {"privacyStatus": a.privacy, "selfDeclaredMadeForKids": False, "embeddable": True,
+                   **({"containsSyntheticMedia": True} if a.synthetic else {})},
     }
     if a.dry_run:
+        print(f"kanal: {ch['name']} ({ch['id']}), değişkenler {ch['prefix']}*")
         print(json.dumps(body, ensure_ascii=False, indent=2)); print(f"dosya: {a.file}"); return
     from googleapiclient.http import MediaFileUpload
-    creds = load_credentials(a.token)
+    creds = load_credentials(a.token, ch["prefix"])
     yt = build_service(creds)
     mine = [c["id"] for c in yt.channels().list(part="id", mine=True).execute().get("items", [])]
-    if CHANNEL_ID not in mine:
-        sys.exit(f"giriş yapılan hesap @TamirCins değil ({mine}); yükleme yapılmadı")
+    if ch["id"] not in mine:
+        sys.exit(f"giriş yapılan kanal {ch['name']} değil ({mine}); yükleme yapılmadı")
     path = local_file(a.file)
     req = yt.videos().insert(part="snippet,status", body=body, notifySubscribers=not a.no_notify,
                              media_body=MediaFileUpload(path, chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4"))
@@ -201,6 +220,9 @@ def main():
     pa.add_argument("--client-secret", required=True, help="Google Cloud'dan indirilen OAuth istemci dosyası")
     pa.add_argument("--token", default=str(TOKEN_DEFAULT))
     pu = sp.add_parser("upload", help="video yükle")
+    pu.add_argument("--channel", default="tamircins", choices=list(CHANNELS), help="hangi kanala (varsayılan tamircins)")
+    pu.add_argument("--meta", help="JSON: title, description, tags[], categoryId (diğer kanallar için)")
+    pu.add_argument("--synthetic", action="store_true", help="containsSyntheticMedia=true (yapay zeka sesi/görüntüsü)")
     pu.add_argument("--file", required=True, help="mp4 yolu ya da https adresi")
     pu.add_argument("--script", help="youtube/scripts/NN-*.md (## Yükleme bölümü)")
     pu.add_argument("--title"); pu.add_argument("--description"); pu.add_argument("--tags", help="virgülle ayrılmış")
@@ -210,8 +232,8 @@ def main():
     pu.add_argument("--token", default=str(TOKEN_DEFAULT))
     pu.add_argument("--dry-run", action="store_true")
     a = p.parse_args()
-    if a.cmd == "upload" and not a.script and not a.title:
-        p.error("--script ya da --title gerekli")
+    if a.cmd == "upload" and not (a.script or a.title or a.meta):
+        p.error("--script, --meta ya da --title gerekli")
     {"auth": cmd_auth, "upload": cmd_upload}[a.cmd](a)
 
 

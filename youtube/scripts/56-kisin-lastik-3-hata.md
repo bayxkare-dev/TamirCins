@@ -19,7 +19,7 @@ Sahneler (sn, VO +0.3): 0 (geniş plan 2.86), 6.22, 11.5, 16.94, 22.5 · Sonraki
 Render: `render.mjs --film lastik3d --format 9x16 --video-only --fps 30 --noblur --workers 4`, `--hits`, `sfx.mjs lastik3d`, `mix.mjs lastik3d --music-db -8`; youtube/audio mp4 = CRF 22.
 
 ## Yükleme (planlı: 2026-12-29 19:30 TSİ, Zapier; hata olursa Windsor)
-**Başlık:** Kışın motor lastiği kaydırır mı? 3 kritik hata ❄️ #shorts
+**Başlık:** Kışın motor lastiği kayar mı? 3 kritik hata ❄️ #shorts
 **Açıklama:**
 TamirCins Bölüm 56
 Kışın soğuk lastik yolu iyi tutmaz, motosiklet bir anda kayabilir. Bu 3 hatayı yapma:
