@@ -36,3 +36,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 **Kategori:** 2
 
 ## Yayın
+- 2026-12-29 19:30 TSİ: doğrudan YouTube API (yt_upload.py) ile yüklendi, herkese açık: https://youtube.com/shorts/NKvNiG6mdXg (başlık ve açıklama dosyayla birebir aynı)
