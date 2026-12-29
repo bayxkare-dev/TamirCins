@@ -260,7 +260,7 @@ export function frame(f, E) {
       if (sput) { R.bikeW.position.y = 0.02 * Math.abs(Math.sin(f * 1.3)) * (f % 9 < 5 ? 1 : 0); R.bikeW.rotation.z = 0.01 * Math.sin(f * 2.1); }
       else if (!off) idleShake(R.bikeW, 0.004, 0);
       const capW = [WX - 0.4 + 0.24 * 1.18, 1.08 * 1.18 + 0.05, -1.2];
-      if (f >= 668) FX.push({ kind: "cross", pos: [capW[0], capW[1] + 0.3, capW[2] + 0.1], size: 0.32 * X.back(sp(668, 676)) });
+      if (f >= 668) FX.push({ kind: "cross", pos: f < 716 ? [capW[0] + 0.02, capW[1] + 0.17, capW[2] + 0.04] : [capW[0], capW[1] + 0.3, capW[2] + 0.1], size: (f < 716 ? 0.07 : 0.32) * X.back(sp(668, 676)) });
       if (f >= 690 && f < 728) FX.push({ kind: "question", pos: [capW[0] - 0.3, capW[1] + 0.45, capW[2] + 0.1], size: 0.3 * X.back(sp(690, 698)) });
       if (sput && f % 10 < 6) FX.push({ kind: "puff", pos: [WX - 1.0, 0.5, -0.9], size: 0.7, t: (f % 10) / 6 });
       if (off) FX.push({ kind: "puff", pos: [WX - 1.0, 0.6, -0.9], size: 1.3, t: Math.min(1, (f - 770) / 18) });
