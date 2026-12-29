@@ -224,6 +224,27 @@ def cmd_recent(a):
         print(f'{sn["publishedAt"]}  {sn["resourceId"]["videoId"]}  {it.get("status", {}).get("privacyStatus", "?"):8}  {sn["title"]}')
 
 
+def cmd_comments(a):
+    """Recent comment threads on the channel (commentThreads.list, 1 quota unit). Read-only."""
+    yt = build_service(load_credentials(str(TOKEN_DEFAULT), "TC_YT_"))
+    r = yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=CHANNEL_ID, maxResults=a.n,
+                                 order="time", textFormat="plainText").execute()
+    rows = []
+    for it in r.get("items", []):
+        sn = it["snippet"]; top = sn["topLevelComment"]["snippet"]
+        rows.append({"comment_id": sn["topLevelComment"]["id"], "video_id": sn.get("videoId"),
+                     "author": top.get("authorDisplayName"), "text": top.get("textDisplay"),
+                     "published_at": top.get("publishedAt"), "reply_count": sn.get("totalReplyCount", 0)})
+    print(json.dumps(rows, ensure_ascii=False, indent=1))
+
+
+def cmd_reply(a):
+    """Reply to a top-level comment (needs the youtube.force-ssl scope on the TC_YT_ token)."""
+    yt = build_service(load_credentials(str(TOKEN_DEFAULT), "TC_YT_"))
+    res = yt.comments().insert(part="snippet", body={"snippet": {"parentId": a.parent, "textOriginal": a.text}}).execute()
+    print(json.dumps({"reply_id": res["id"]}, ensure_ascii=False))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
@@ -244,10 +265,14 @@ def main():
     pu.add_argument("--dry-run", action="store_true")
     pr = sp.add_parser("recent", help="kanaldaki son yüklemeler (zaten yüklendi mi kontrolü)")
     pr.add_argument("-n", type=int, default=10)
+    pc = sp.add_parser("comments", help="kanaldaki son yorumlar (yalnızca okuma)")
+    pc.add_argument("-n", type=int, default=50)
+    pp = sp.add_parser("reply", help="yoruma cevap (youtube.force-ssl izni gerekir)")
+    pp.add_argument("--parent", required=True); pp.add_argument("--text", required=True)
     a = p.parse_args()
     if a.cmd == "upload" and not (a.script or a.title or a.meta):
         p.error("--script, --meta ya da --title gerekli")
-    {"auth": cmd_auth, "upload": cmd_upload, "recent": cmd_recent}[a.cmd](a)
+    {"auth": cmd_auth, "upload": cmd_upload, "recent": cmd_recent, "comments": cmd_comments, "reply": cmd_reply}[a.cmd](a)
 
 
 if __name__ == "__main__":
