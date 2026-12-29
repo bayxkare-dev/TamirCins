@@ -2,8 +2,8 @@
 # requires-python = ">=3.10"
 # dependencies = ["google-api-python-client>=2.100", "google-auth>=2.23", "google-auth-oauthlib>=1.1"]
 # ///
-"""TamirCins hub: upload straight to YouTube with the YouTube Data API v3 for every channel in CHANNELS
-(--channel tamircins | mysterypulse | trafikhoca; each uses only its own env prefix TC_YT_ / MP_YT_ / YT_).
+"""TamirCins: upload a Shorts straight to YouTube with the YouTube Data API v3 (last resort only:
+CLAUDE.md says Windsor and Zapier first). Uses only TC_YT_* variables.
 
 Adapted from Google's official sample (youtube/api-samples, python/upload_video.py):
 Python 3, resumable upload with exponential backoff, plus TamirCins conveniences:
@@ -41,12 +41,10 @@ from pathlib import Path
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
 TOKEN_DEFAULT = Path.home() / ".config" / "tamircins" / "youtube_token.json"
 CHANNEL_ID = "UCuKVn1aDPosVUA11EufWMHw"          # @TamirCins: uploads to any other channel are refused
-# Every channel this hub uploads for (CLAUDE.md "Kanallar ve öncelik"; priority 1 > 2 > 3).
-# Each one reads ONLY its own env prefix, and an upload is refused unless the signed-in channel matches.
+# This session uploads ONLY to TamirCins (CLAUDE.md: other channels upload from their own windows).
+# An upload is refused unless the signed-in channel matches.
 CHANNELS = {
     "tamircins":    {"prefix": "TC_YT_", "id": "UCuKVn1aDPosVUA11EufWMHw", "name": "TamirCins",     "title_max": 55,  "tamircins_rules": True},
-    "mysterypulse": {"prefix": "MP_YT_", "id": "UC52si1pqzUS_vXuLtUz6lfQ", "name": "MYSTERY PULSE", "title_max": 100, "tamircins_rules": False},
-    "trafikhoca":   {"prefix": "YT_",    "id": "UC5-4vfn4-_3fIsBDRUgs4LA", "name": "Trafik Hoca",   "title_max": 100, "tamircins_rules": False},
 }
 MAX_RETRIES = 10
 RETRIABLE_STATUS = {500, 502, 503, 504}
