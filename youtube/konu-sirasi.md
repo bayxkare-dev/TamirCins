@@ -29,7 +29,7 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Egzozdan patlama sesi: 3 sebep
 - [ ] Scooter kayış kapağından ses (PCX, Activa, NMAX): 3 sebep
 - [x] Kışın lastik ve yol tutuşu: 3 hata (güvenlik notu) → Bölüm 56
-- [ ] Motor ısınınca stop ediyor: 3 sebep
+- [x] Motor ısınınca stop ediyor: 3 sebep → Bölüm 57 (çizgi film)
 - [ ] CG 125, YBR gibi motorlarda zincir gerginliği: 3 işaret (boşluk değeri kılavuzda; güvenlik notu)
 - [ ] Marş basıyor ama motor çalışmıyor: 3 kontrol (yakıt/elektrik güvenlik notu)
 - [ ] Fren hidroliği koyulaştı mı? 3 işaret (değişim aralığı kılavuzda; güvenlik notu)
