@@ -19,8 +19,7 @@ Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, 
 - Instagram Reels 12:30 ve 20:30 TSİ'de paylaşılır (akşam paylaşımları belirgin şekilde daha fazla etkileşim alıyor).
 - Yüklemeleri kullanıcı onayı beklemeden yap.
 - Instagram Reels ve yorum kontrol saatlerini Claude belirler; her pazar verilere bakıp gerekirse günceller (YouTube saatleri hariç, onlar sabit). Videoyu gece kullanıcıya sormadan tasarla (3D tarz, sorun olursa 2D) ve ertesi gün yayınla.
-- YouTube yükleme yolu: 12:00 videosu Windsor youtube_upload_video (account 148257, ücretsiz plan günde 1), 19:30 videosu Zapier youtube_upload_video; biri hata verirse diğeriyle bir kez dene, ikisi de olmazsa kullanıcıya bildir (kotalar 11:00 TSİ'de sıfırlanır).
-- Windsor ve Zapier dışında yükleme aracı kullanma (kullanıcı komutu 2026-12-29). Yalnızca zorda kalınca, yani ikisi de hata verdiyse, son çare olarak doğrudan YouTube API (youtube/tools/yt_upload.py, TC_YT_*) BİR kez denenir; TC_YT_* değişkenleri yalnızca yeni açılan oturumda okunduğu için bu deneme create_session ile yeni bir oturumda yapılır. Sonra kullanıcıya bildirilir.
+- YouTube yükleme yolu (kullanıcı komutu 2026-12-29: "Sen yükle", "Windsor kullanma yada başka bir uygulama"): TamirCins videolarını Claude doğrudan YouTube API ile yükler: youtube/tools/yt_upload.py (yalnızca TC_YT_*, --channel tamircins). Windsor, Zapier, Taisly veya başka bir uygulama YÜKLEME için kullanılmaz. Önce `yt_upload.py recent` ile zaten yüklenmiş mi bakılır. Hata olursa bir kez tekrar denenir; yine olmazsa kullanıcıya bildirilir. YouTube videoyu herkese açık yerine gizli (private) bırakırsa kullanıcıya hemen bildirilir.
 - TikTok'a otomatik paylaşım yapma; yalnızca kullanıcı isteyince paylaş.
 - ElevenLabs'ta generations_count 1 kullan; asla yeniden üretme (kredi).
 - Başlıklar en fazla 55 karakter; yt-package title lint'inden geçir.

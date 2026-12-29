@@ -211,6 +211,19 @@ def cmd_upload(a):
     print(json.dumps({"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "same": same}, ensure_ascii=False))
 
 
+def cmd_recent(a):
+    """Last uploads of the channel (cheap: channels + playlistItems, ~2 quota units)."""
+    yt = build_service(load_credentials(str(TOKEN_DEFAULT), "TC_YT_"))
+    ch = yt.channels().list(part="id,contentDetails", mine=True).execute().get("items", [])
+    if not ch or ch[0]["id"] != CHANNEL_ID:
+        sys.exit("giriş yapılan kanal TamirCins değil")
+    up = ch[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    items = yt.playlistItems().list(part="snippet,status", playlistId=up, maxResults=a.n).execute().get("items", [])
+    for it in items:
+        sn = it["snippet"]
+        print(f'{sn["publishedAt"]}  {sn["resourceId"]["videoId"]}  {it.get("status", {}).get("privacyStatus", "?"):8}  {sn["title"]}')
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
@@ -229,10 +242,12 @@ def main():
     pu.add_argument("--no-notify", action="store_true", help="abonelere bildirim gönderme")
     pu.add_argument("--token", default=str(TOKEN_DEFAULT))
     pu.add_argument("--dry-run", action="store_true")
+    pr = sp.add_parser("recent", help="kanaldaki son yüklemeler (zaten yüklendi mi kontrolü)")
+    pr.add_argument("-n", type=int, default=10)
     a = p.parse_args()
     if a.cmd == "upload" and not (a.script or a.title or a.meta):
         p.error("--script, --meta ya da --title gerekli")
-    {"auth": cmd_auth, "upload": cmd_upload}[a.cmd](a)
+    {"auth": cmd_auth, "upload": cmd_upload, "recent": cmd_recent}[a.cmd](a)
 
 
 if __name__ == "__main__":
