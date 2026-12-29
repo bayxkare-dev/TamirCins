@@ -37,3 +37,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 
 ## Yayın
 - 2026-12-28 19:30 TSİ · Zapier 429 (Too Many Requests) · Windsor denenmedi (günlük 1 limit 12:00 Bölüm 54'te kullanıldı) · YÜKLENMEDİ, kotalar 11:00 TSİ'de sıfırlanır
+- 2026-12-29 12:00 TSİ: doğrudan YouTube API (yt_upload.py) ile yüklendi, herkese açık: https://youtube.com/shorts/qQb4L56zBSE (başlık ve açıklama dosyayla birebir aynı)
