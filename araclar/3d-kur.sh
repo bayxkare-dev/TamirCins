@@ -10,7 +10,7 @@ npm i -q --legacy-peer-deps postprocessing n8ao \
   @takram/three-clouds @takram/three-atmosphere @takram/three-geospatial three-subdivide
 # CC0 PBR doku setleri (Poly Haven, 2k): renk, normal, pürüz, AO, displacement
 mkdir -p assets/pbr assets/takram
-for id in ${PBR_SETS:-asphalt_02 garage_floor metal_plate rock_face}; do
+for id in ${PBR_SETS:-asphalt_02 garage_floor metal_plate rock_face aerial_grass_rock}; do
   [ -d assets/pbr/$id ] && continue; mkdir -p assets/pbr/$id
   curl -s https://api.polyhaven.com/files/$id | python3 -c "
 import json,sys; d=json.load(sys.stdin)

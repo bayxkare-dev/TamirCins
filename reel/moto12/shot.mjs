@@ -1,0 +1,17 @@
+import { createRequire } from 'module'; const { chromium } = createRequire(import.meta.url)('playwright');
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const root = '/home/user/TamirCins/reel';
+const types = { '.js': 'text/javascript', '.html': 'text/html', '.png': 'image/png', '.jpg': 'image/jpeg', '.bin': 'application/octet-stream' };
+const srv = http.createServer((q, r) => { const f = path.join(root, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(8123);
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const out = process.argv[2], q = process.argv[3] || '';
+const pg = await b.newPage({ viewport: { width: +(process.env.W||540), height: +(process.env.H||960) } });
+pg.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.log('[c]', m.text().slice(0, 300)); });
+pg.on('pageerror', (e) => console.log('[err]', e.message));
+const t0 = Date.now();
+await pg.goto('http://localhost:8123/moto12/index.html?w=' + (process.env.W||540) + '&h=' + (process.env.H||960) + '&' + q);
+await pg.waitForFunction(() => window.ready, null, { timeout: 600000 });
+await pg.evaluate(() => window.renderFrames(6));
+await pg.screenshot({ path: out });
+console.log('ok', (Date.now() - t0) / 1000, 's');
+await b.close(); srv.close();
