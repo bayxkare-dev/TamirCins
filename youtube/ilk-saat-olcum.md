@@ -8,7 +8,7 @@ Bu yüzden bundan sonra her yeni video yayından ~1 saat sonra ölçülür ve bu
 |---|---|---|---|---|---|---|
 | 2026-12-30 | 57 Isınınca stop | çizgi film | 12:00 | ? | ~1.000 | kanal sahibi, Studio (API 712) |
 | 2026-12-30 | 59 Marş basıyor | gerçek görüntü | 15:33 | 152 | 419 (API, 18:35) | kanal sahibi, Studio |
-| 2026-12-30 | 58 Zincir gerginliği | 3D | 19:30 | (20:35'te ölçülecek) | (22:35) | API |
+| 2026-12-30 | 58 Zincir gerginliği | 3D | 19:30 | API 0 (sayaç gecikmeli, Studio bekleniyor) | (22:35) | API |
 
 ## Anlık görüntü 2026-12-30 17:04 TSİ (Studio listesi, kanal sahibi)
 | Video | Tarz | Yaş | İzlenme | Beğeni | Saatlik hız | Beğeni oranı |
@@ -28,3 +28,8 @@ Not: 57 ve 59 aynı öğleden sonra arka arkaya çıktı; birbirinin izleyicisin
 | Gerçek görüntü (59) | 1 | 1,5 saatte 235 | — | 0 beğeni |
 Gözlem: hemen her video ~1.000 civarında duruyor (Shorts'un ilk deneme kitlesi); hiçbir tarz bu tavanı belirgin aşmamış.
 Bu yüzden başarı ölçütü: 3. gün izlenmesi 1.000'i açıkça geçen tarz kazanır.
+
+## Ara karar 2026-12-30 20:35 TSİ
+- 3. saat: 57 çizgi film ~1.000 > 59 gerçek görüntü 419 (21:35 API: 627). 58 3D'nin 1. saati API'de henüz 0 (gecikme).
+- En güçlü tarz şimdilik: ÇİZGİ FİLM. 31 Aralık 12:00 Bölüm 60 çizgi film (hazır), 19:30 videosu da çizgi film (reel/fren-cizgi kopyası, gunluk-uretim.md çizgi film kuralları).
+- Az veriye dayanıyor; 1 Ocak karşılaştırmasıyla teyit edilecek.
