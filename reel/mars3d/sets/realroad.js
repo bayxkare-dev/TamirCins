@@ -10,6 +10,7 @@ import * as THREE from 'three';
 import * as G from '../lib/gl.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
+import { Reflector } from 'three/addons/objects/Reflector.js';
 import { GroundedSkybox } from 'three/addons/objects/GroundedSkybox.js';
 import { motorcycle, tube } from './street.js';
 import { detailedEngine } from './engine.js';
@@ -24,19 +25,82 @@ export async function realroadSet() {
   const scene = new THREE.Scene();
   const cam = G.camera(34, 0.05, 400);
   // ---------------------------------------------------------------- real environment
-  const hdr = await new HDRLoader().loadAsync(PH + 'camdeboo_road_4k.hdr');
+  // ENV 'garage': TamirCins atölyesi (Poly Haven "garage", CC0) — kanal sahibi 30 Aralık: "bizim rakunun tamirhanesini kullansak"
+  // ENV 'studio': sinematik karanlık stüdyo — kanal sahibi 30 Aralık: "Vazgeçtim sinematik görünüm motorlar için daha güzel birşey tasarla"
+  const ENV = window.MARS_ENV || 'studio', G1 = ENV === 'garage', ST = ENV === 'studio';
+  let beams = [], motes = null;
+  if (ST) {
+    // ---- cinematic studio: black cyclorama, glossy wet floor with a real planar reflection, softbox strip reflections,
+    // warm key, teal + amber rim lights, light shafts through haze, floating dust
+    scene.background = new THREE.Color(0x040507); scene.fog = new THREE.FogExp2(0x07080b, 0.06);
+    const envScene = new THREE.Scene(); envScene.background = new THREE.Color(0x020203);
+    const strip = (w, h, c, i, pos, rot) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(i), side: THREE.DoubleSide }));
+      m.position.set(...pos); m.rotation.set(...rot); envScene.add(m); };
+    strip(6, 0.6, 0xffffff, 6, [0, 4.5, 0], [Math.PI / 2, 0, 0]);          // overhead softbox
+    strip(0.5, 3, 0xfff0dd, 5, [-4, 1.6, 2.5], [0, 0.9, 0]);              // key strip
+    strip(0.4, 3, 0x7fd8ff, 1.6, [3.5, 1.4, -3], [0, -0.8, 0]);             // teal rim strip
+    strip(0.4, 3, 0xffb066, 4, [-3.5, 1.4, -3.2], [0, 0.8, 0]);           // amber rim strip
+    const pm = new THREE.PMREMGenerator(G.R); scene.environment = pm.fromScene(envScene, 0.02).texture; scene.environmentIntensity = 1.0;
+    // reflective floor: real mirror under a dark, slightly rough coat
+    const refl = new Reflector(new THREE.PlaneGeometry(30, 30), { textureWidth: 1080, textureHeight: 1920, color: 0x777777 });
+    refl.rotation.x = -Math.PI / 2; refl.position.y = -0.002; scene.add(refl);
+    const fl = document.createElement('canvas'); fl.width = fl.height = 512; const fg = fl.getContext('2d');
+    fg.fillStyle = '#101113'; fg.fillRect(0, 0, 512, 512);
+    for (let i = 0; i < 26; i++) { const gr = fg.createRadialGradient(h(i, 5) * 512, h(i, 6) * 512, 0, h(i, 5) * 512, h(i, 6) * 512, 40 + h(i, 7) * 120);
+      gr.addColorStop(0, `rgba(30,31,34,${0.25 + h(i, 8) * 0.3})`); gr.addColorStop(1, 'rgba(30,31,34,0)'); fg.fillStyle = gr; fg.fillRect(0, 0, 512, 512); }
+    const id = fg.getImageData(0, 0, 512, 512); for (let i = 0; i < 512 * 512; i++) { const n = (h(i, 3) - 0.5) * 10; id.data[i * 4] += n; id.data[i * 4 + 1] += n; id.data[i * 4 + 2] += n; } fg.putImageData(id, 0, 0);
+    const ft = new THREE.CanvasTexture(fl); ft.wrapS = ft.wrapT = THREE.RepeatWrapping; ft.repeat.set(3, 3); ft.colorSpace = THREE.SRGBColorSpace;
+    const coat = new THREE.Mesh(new THREE.CircleGeometry(15, 64), new THREE.MeshStandardMaterial({ map: ft, roughnessMap: ft, color: 0xb0b0b0, roughness: 0.6, metalness: 0, transparent: true, opacity: 0.62, envMapIntensity: 0.25 }));
+    coat.rotation.x = -Math.PI / 2; coat.receiveShadow = true; scene.add(coat);
+    // lights
+    const key = new THREE.SpotLight(0xffe6c8, 95, 14, 0.55, 0.6, 1.6); key.position.set(-2.6, 3.6, 3.2); key.target.position.set(0, 0.5, 0);
+    key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0002; key.shadow.radius = 4; scene.add(key, key.target);
+    const rimT = new THREE.SpotLight(0x58c8ff, 70, 14, 0.3, 0.6, 1.6); rimT.position.set(2.8, 2.6, -3.2); rimT.target.position.set(0, 0.95, 0); scene.add(rimT, rimT.target);
+    const rimA = new THREE.SpotLight(0xff9a3c, 55, 14, 0.42, 0.5, 1.6); rimA.position.set(-3.0, 2.4, -2.8); rimA.target.position.set(0, 0.6, 0); scene.add(rimA, rimA.target);
+    const top = new THREE.SpotLight(0xffffff, 30, 10, 0.7, 0.8, 1.5); top.position.set(0, 5, 0.3); top.target.position.set(0, 0, 0); scene.add(top, top.target);
+    scene.add(new THREE.HemisphereLight(0x223040, 0x050505, 0.25));
+    // light shafts: additive cones with a soft radial falloff, aimed like the rim and key lights
+    const beamMat = (c, a) => new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+      uniforms: { c: { value: new THREE.Color(c) }, a: { value: a } },
+      vertexShader: 'varying vec2 vUv; varying vec3 vN; varying vec3 vV; void main(){ vUv=uv; vN=normalize(normalMatrix*normal); vec4 mv=modelViewMatrix*vec4(position,1.); vV=normalize(-mv.xyz); gl_Position=projectionMatrix*mv; }',
+      fragmentShader: 'uniform vec3 c; uniform float a; varying vec2 vUv; varying vec3 vN; varying vec3 vV; void main(){ float edge=pow(abs(dot(vN,vV)),2.0); float along=smoothstep(0.0,0.25,1.0-vUv.y)*(1.0-vUv.y*0.2)*smoothstep(1.0,0.75,1.0-vUv.y+0.0); gl_FragColor=vec4(c*a*edge*(0.35+0.65*(vUv.y)),1.0); }' });
+    const beam = (from, to, r, c, a) => { const f = new THREE.Vector3(...from), t2 = new THREE.Vector3(...to), len = f.distanceTo(t2);
+      const g = new THREE.CylinderGeometry(0.03, r, len, 48, 1, true); g.translate(0, -len / 2, 0);
+      const m = new THREE.Mesh(g, beamMat(c, a)); m.position.copy(f); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), t2.clone().sub(f).normalize()); scene.add(m); beams.push(m); return m; };
+    beam([2.8, 2.6, -3.2], [0.2, 0, 0.1], 1.1, 0x58c8ff, 0.06); beam([-3.0, 2.4, -2.8], [-0.2, 0, 0.0], 1.0, 0xff9a3c, 0.05); beam([0, 5, 0.3], [0, 0, 0.2], 1.9, 0xffffff, 0.025);
+    // dust motes drifting through the beams (pure functions of t)
+    const N = 260, pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(N * 3), 3));
+    motes = new THREE.Points(pg, new THREE.PointsMaterial({ color: 0xfff1d8, size: 0.012, transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending }));
+    motes.userData.N = N; scene.add(motes);
+    const sun = key; void sun;
+  } else {
+  const YW = G1 ? (window.GYAW ?? -2.5) : YAW;
+  const hdr = await new HDRLoader().loadAsync(PH + (G1 ? 'garage_4k.hdr' : 'camdeboo_road_4k.hdr'));
   hdr.mapping = THREE.EquirectangularReflectionMapping;
-  scene.environment = hdr; scene.environmentIntensity = 0.6; scene.environmentRotation.y = YAW;
-  const photo = await new THREE.TextureLoader().loadAsync(PH + 'camdeboo_road_8k.jpg');
+  scene.environment = hdr; scene.environmentIntensity = G1 ? 0.9 : 0.6; scene.environmentRotation.y = YW;
+  const photo = await new THREE.TextureLoader().loadAsync(PH + (G1 ? 'garage_8k.jpg' : 'camdeboo_road_8k.jpg'));
   photo.colorSpace = THREE.SRGBColorSpace; photo.mapping = THREE.EquirectangularReflectionMapping; photo.anisotropy = 8;
-  const sky = new GroundedSkybox(photo, 1.7, 80, 192); sky.position.y = 1.7 - 0.005; sky.rotation.y = YAW;
+  const camH = G1 ? 1.5 : 1.7;
+  const sky = new GroundedSkybox(photo, camH, G1 ? 9 : 80, 192); sky.position.y = camH - 0.005; sky.rotation.y = YW;
   sky.material.toneMapped = false; scene.add(sky);
-  // ---------------------------------------------------------------- golden-hour sun (raised a little so shadows stay readable)
-  const sunDir = new THREE.Vector3(Math.cos(SUN_AZ), 0.16, Math.sin(SUN_AZ)).normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), YAW);
-  const sun = new THREE.DirectionalLight(0xffc48a, 2.6); sun.position.copy(sunDir).multiplyScalar(20); sun.castShadow = true;
+  const sunDir = G1 ? new THREE.Vector3(0.25, 1, 0.45).normalize()
+    : new THREE.Vector3(Math.cos(SUN_AZ), 0.16, Math.sin(SUN_AZ)).normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), YAW);
+  const sun = new THREE.DirectionalLight(G1 ? 0xfff2e0 : 0xffc48a, G1 ? 1.5 : 2.6); sun.position.copy(sunDir).multiplyScalar(20); sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -3, right: 3, top: 3, bottom: -3, near: 1, far: 50 });
-  sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.02; sun.shadow.radius = 3; scene.add(sun);
-  const catcher = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.ShadowMaterial({ opacity: 0.55, color: 0x1a120a }));
+  sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.02; sun.shadow.radius = G1 ? 6 : 3; scene.add(sun);
+  if (G1) {
+    // workshop sign with the mascot on the back wall
+    const mk = await new THREE.TextureLoader().loadAsync('assets/maskot.png');
+    const c = document.createElement('canvas'); c.width = 1600; c.height = 400; const g = c.getContext('2d');
+    g.fillStyle = '#20242f'; g.fillRect(0, 0, 1600, 400); g.strokeStyle = '#ffcf2e'; g.lineWidth = 14; g.strokeRect(14, 14, 1572, 372);
+    g.drawImage(mk.image, 40, 30, 340, 340); g.fillStyle = '#ffcf2e'; g.font = '900 150px Anton, Impact, sans-serif'; g.textBaseline = 'middle';
+    g.fillText('TAMİRCİNS', 420, 150); g.fillStyle = '#ffffff'; g.font = '800 96px Anton, Impact, sans-serif'; g.fillText('ATÖLYE', 425, 300);
+    const st = new THREE.CanvasTexture(c); st.colorSpace = THREE.SRGBColorSpace; st.anisotropy = 8;
+    const sign = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 0.6), new THREE.MeshStandardMaterial({ map: st, roughness: 0.6, metalness: 0.1 }));
+    sign.position.set(-1.25, 1.55, -2.6); sign.scale.setScalar(0.55); sign.rotation.y = 0.35; scene.add(sign);
+  }
+  }
+  const catcher = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.ShadowMaterial({ opacity: ST ? 0.0 : G1 ? 0.5 : 0.55, color: 0x1a120a }));
   catcher.rotation.x = -Math.PI / 2; catcher.position.y = 0.001; catcher.receiveShadow = true; scene.add(catcher);
   // soft contact shadow under the tyres (ambient occlusion where rubber meets road)
   const aoTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
@@ -59,9 +123,9 @@ export async function realroadSet() {
   if (oldStand) oldStand.visible = false;
   // replace the box engine + flat fins with the detailed engine
   MB.bike.traverse((m) => { const q = m.geometry?.parameters; if (m.geometry?.type === 'BoxGeometry' && q && ((q.width === 0.42 && q.height === 0.32) || (q.width === 0.3 && q.height === 0.012))) m.visible = false; });
-  // real model: "Teal Graphite Street Motorcycle" (Summer Engine asset store, license: Free). Hides the code-built bike.
+  // real model: "Classic Motorcycle" by MoraAzul (Sketchfab 4b76c94d…, CC BY 4.0, via Objaverse). Credit in the description. Hides the code-built bike.
   MB.bike.traverse((m) => { if (m.isMesh) m.visible = false; });
-  const gl = await new GLTFLoader().loadAsync('assets/models/street_bike.glb');
+  const gl = await new GLTFLoader().loadAsync('assets/models/classic_moto.glb');
   const real = gl.scene; const bb = new THREE.Box3().setFromObject(real), sz = bb.getSize(new THREE.Vector3());
   if (sz.z > sz.x) real.rotation.y = Math.PI / 2;
   const holder = new THREE.Group(); holder.add(real); const b2 = new THREE.Box3().setFromObject(holder), s2 = b2.getSize(new THREE.Vector3());
@@ -104,9 +168,14 @@ export async function realroadSet() {
   const puffs = Array.from({ length: 16 }, () => { const p = new THREE.Mesh(new THREE.SphereGeometry(0.05, 12, 10),
     new THREE.MeshStandardMaterial({ color: 0xcfc8c0, transparent: true, opacity: 0, depthWrite: false, roughness: 1 })); MB.bike.add(p); return p; });
 
+  const junk = new THREE.Group(); junk.visible = false; MB.bike.add(junk);
+  [...MB.bike.children].forEach((c) => { if (c !== holder && c !== junk) junk.add(c); });
   return {
     scene, camera: cam, MB, bloom: 0.12, bloomThreshold: 0.98, bloomRadius: 0.4,
     update(t, u, o = {}) {
+      if (motes) { const P = motes.geometry.attributes.position; for (let i = 0; i < motes.userData.N; i++) {
+        P.setXYZ(i, (h(i, 11) - 0.5) * 5 + Math.sin(t * 0.3 + i) * 0.15, ((h(i, 12) + t * 0.02 * (0.5 + h(i, 13))) % 1) * 3.2, (h(i, 14) - 0.5) * 5 + Math.cos(t * 0.25 + i * 1.7) * 0.15); }
+        P.needsUpdate = true; }
       G.lookFrom(cam, o.cam || [1, 1.3, 4.6], o.target || [0, 0.6, 0], o.roll || 0);
       cam.fov = o.fov || 34; cam.updateProjectionMatrix();
       const cr = o.crank ?? 0, run = o.run ?? 0;
