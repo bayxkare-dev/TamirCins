@@ -218,7 +218,7 @@ function mark(ctx, key, t, t0, label) {
   const p = E.outBack(prog(t, t0, t0 + 0.45), 1.8); if (p <= 0 || !SET) return;
   const v = new G.THREE.Vector3(...PTS[key]).project(SET.camera); const x = (v.x * 0.5 + 0.5) * W, y = (-v.y * 0.5 + 0.5) * H;
   ctx.save(); ctx.globalAlpha = clamp(p * 1.5);
-  const r = 95 * p + 6 * Math.sin(t * 5);
+  const r = Math.max(1, 95 * p + 6 * Math.sin(t * 5));
   ctx.lineWidth = 9; ctx.strokeStyle = C.yel; ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 14;
   ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.stroke();
   if (label) { ctx.font = font(40, 900, D); const tw = ctx.measureText(label).width + 50, ly = y + r + 30;
