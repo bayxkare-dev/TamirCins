@@ -31,6 +31,6 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Kışın lastik ve yol tutuşu: 3 hata (güvenlik notu) → Bölüm 56
 - [x] Motor ısınınca stop ediyor: 3 sebep → Bölüm 57 (çizgi film)
 - [x] CG 125, YBR gibi motorlarda zincir gerginliği: 3 işaret → Bölüm 58 (3D)
-- [ ] Marş basıyor ama motor çalışmıyor: 3 kontrol (yakıt/elektrik güvenlik notu)
+- [x] Marş basıyor ama motor çalışmıyor: 3 kontrol → Bölüm 59 (3D, yeni araçlar)
 - [ ] Fren hidroliği koyulaştı mı? 3 işaret (değişim aralığı kılavuzda; güvenlik notu)
 - [ ] Scooter variatör ve kayış aşınması (PCX, NMAX, Activa): 3 işaret
