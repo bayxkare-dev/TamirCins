@@ -213,7 +213,7 @@ export function frame(f, E) {
   for (const k of ["red", "yel", "grn"]) { R.TL[k + "1"].visible = false; R.TL[k + "0"].visible = true; }
   const lightOn = (k) => { R.TL[k + "1"].visible = true; R.TL[k + "0"].visible = false; };
   const spin = (b, x) => { for (const w of [b.wF, b.wB]) w.rotation.z = -x / (0.32 * 1.18); };
-  const rideKerem = (x, z, o = {}) => A.push({ id: "kerem", pos: [x - 0.3, 0.18, z + 0.6], st: st(2, { legs: "sit", arms: [[60, 75], [60, 75]], look: 0.6, ...o }) });
+  const rideKerem = (x, z, o = {}) => A.push({ id: "kerem", blob: false, pos: [x - 0.4, 0.64, z + 0.18], st: st(2, { legs: "sit", arms: [[60, 75], [60, 75]], look: 0.6, ...o }) });
   const ease = (a, b, f0, f1, e = X.smooth || ((u) => u * u * (3 - 2 * u))) => a + (b - a) * e(Math.max(0, Math.min(1, (f - f0) / (f1 - f0))));
   const decel = (u) => 1 - (1 - u) * (1 - u);
 
@@ -241,7 +241,8 @@ export function frame(f, E) {
       if (f < 100) bk.lever.rotation.y = -0.42 * (0.5 + 0.5 * Math.sin(f * 0.5));
       rideKerem(x, 1.6, { face: f < 104 ? "nervous" : "determined", look: f < 100 ? 0.2 : 0.7, sweat: f < 104 });
       if (f >= 80 && f < 100) FX.push({ kind: "question", pos: [x + 0.4, 2.9, 1.9], size: 0.35 * X.back(sp(80, 88)) });
-      cam = E.camAt(f, [{ f: 72, pos: [4.6, 1.7, 5.6], look: [3.8, 1.2, 1.6], fov: 40 }, { f: 104, pos: [4.4, 1.7, 6.6], look: [4.0, 1.2, 1.6], fov: 42 }, { f: 150, pos: [9.0, 1.8, 7.0], look: [10.5, 1.2, 1.6], fov: 44 }]);
+      cam = E.camAt(f, [{ f: 72, pos: [0.8, 1.8, 6.2], look: [0.2, 1.3, 1.6], fov: 42 }, { f: 104, pos: [0.6, 1.8, 6.8], look: [0.4, 1.3, 1.6], fov: 44 }, { f: 150, pos: [-0.6, 1.8, 7.0], look: [0.6, 1.3, 1.6], fov: 46 }]);
+      cam.pos[0] += x - 0.4; cam.look[0] += x - 0.4;
       dof = { focus: [x, 1.2, 1.7], amount: 2 };
       OV.push(nameCard("Kerem", "fren kolu yumuşak", sp(78, 88) * (1 - sp(140, 150))));
       break;
