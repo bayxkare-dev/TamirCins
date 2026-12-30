@@ -28,6 +28,24 @@ Hepsi tarayıcıda çalışan three.js render sistemi (motion-reel / cizgi-short
 | Bloom | `three/examples/jsm/postprocessing/UnrealBloomPass.js` |
 | Particle system (basit) | `THREE.Points`; gelişmişi three.quarks |
 
+## 12 gerçekçilik tekniği (kanal sahibi 2026-12-30 ekran görüntüleri) → karşılıkları
+Hepsi `reel/teknik12/` test sahnesinde birlikte denendi (540x960 tek kare ~2 dk, SwiftShader). Çalıştırma: `cd reel && NODE_PATH=$(npm root -g) node teknik12/shot.mjs cikti.png` (tek tek kapatmak için sayfa adresine `?off=clouds,rain` gibi).
+| # | Teknik | Kullanılan |
+|---|---|---|
+| 01 | Displacement | MeshStandardMaterial `displacementMap` + Poly Haven disp dokuları |
+| 02 | High Poly | `three-subdivide` (LoopSubdivision) + yüksek segmentli arazi |
+| 03 | Normal Map | Poly Haven `nor_gl` dokuları |
+| 04 | PBR | Poly Haven 2k setleri: renk/pürüz/AO/normal (`reel/assets/pbr/`, git dışı; 3d-kur.sh indirir) |
+| 05 | Shadow Map | three DirectionalLight gölgesi; geniş alan için `three/addons/csm/CSM.js` |
+| 06 | Ambient Occlusion | `n8ao` (N8AOPostPass, postprocessing ile) |
+| 07 | Volumetric Clouds | `@takram/three-clouds` (temporalUpscale kapalı: kare kare render için) |
+| 08 | Aerial Perspective | `@takram/three-atmosphere` AerialPerspectiveEffect (+ fiziksel gökyüzü) |
+| 09 | Volumetric Smoke | yumuşak gürültülü billboard yığını; gelişmişi three.quarks |
+| 10 | Particle System | THREE.LineSegments (yağmur) / three.quarks |
+| 11 | Bloom | postprocessing BloomEffect (mipmapBlur) |
+| 12 | Color Grading | postprocessing LUT3DEffect + LookupTexture (kodla teal-orange LUT) |
+Not: takram paketleri sahneyi gerçek bir dünya konumuna yerleştirir (`Ellipsoid.WGS84.getNorthUpEastFrame`); örnek kurulum teknik12/test.js'te.
+
 ## Effekseer'i kaynaktan derleme
 ```
 git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/effekseer/effekseerforwebgl
