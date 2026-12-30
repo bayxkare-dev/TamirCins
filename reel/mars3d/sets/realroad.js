@@ -8,6 +8,7 @@
 // update(t, u, o): o: cam, target, fov, crank, tap, fuel, wet, spark, stand, clutch, run, hi ('tap' | 'plug' | 'stand').
 import * as THREE from 'three';
 import * as G from '../lib/gl.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { GroundedSkybox } from 'three/addons/objects/GroundedSkybox.js';
 import { motorcycle, tube } from './street.js';
@@ -42,7 +43,7 @@ export async function realroadSet() {
     const gr = g.createRadialGradient(64, 64, 4, 64, 64, 62); gr.addColorStop(0, 'rgba(0,0,0,0.75)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
     g.fillStyle = gr; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
   // ---------------------------------------------------------------- the bike, physically based materials
-  const MB = motorcycle(); MB.bike.rotation.y = Math.PI; scene.add(MB.bike);
+  const MB = motorcycle(); MB.bike.rotation.y = Math.PI; MB.bike.rotation.x = 0; scene.add(MB.bike);
   const paint = new THREE.MeshPhysicalMaterial({ color: 0x8e0d0d, metalness: 0.25, roughness: 0.32, clearcoat: 1, clearcoatRoughness: 0.04 });
   const chrome = new THREE.MeshStandardMaterial({ color: 0xd8d8d8, metalness: 1, roughness: 0.12 });
   const gloss = new THREE.MeshPhysicalMaterial({ color: 0x0b0b0c, metalness: 0.4, roughness: 0.35, clearcoat: 0.8, clearcoatRoughness: 0.1 });
@@ -58,7 +59,17 @@ export async function realroadSet() {
   if (oldStand) oldStand.visible = false;
   // replace the box engine + flat fins with the detailed engine
   MB.bike.traverse((m) => { const q = m.geometry?.parameters; if (m.geometry?.type === 'BoxGeometry' && q && ((q.width === 0.42 && q.height === 0.32) || (q.width === 0.3 && q.height === 0.012))) m.visible = false; });
-  MB.bike.add(detailedEngine());
+  // real model: "Teal Graphite Street Motorcycle" (Summer Engine asset store, license: Free). Hides the code-built bike.
+  MB.bike.traverse((m) => { if (m.isMesh) m.visible = false; });
+  const gl = await new GLTFLoader().loadAsync('assets/models/street_bike.glb');
+  const real = gl.scene; const bb = new THREE.Box3().setFromObject(real), sz = bb.getSize(new THREE.Vector3());
+  if (sz.z > sz.x) real.rotation.y = Math.PI / 2;
+  const holder = new THREE.Group(); holder.add(real); const b2 = new THREE.Box3().setFromObject(holder), s2 = b2.getSize(new THREE.Vector3());
+  const k = 2.05 / Math.max(s2.x, s2.z); holder.scale.setScalar(k); const c2 = b2.getCenter(new THREE.Vector3());
+  real.position.set(-c2.x, -b2.min.y, -c2.z);
+  holder.rotation.y = Math.PI * (window.BIKE_FLIP ? 1 : 0);
+  real.traverse((m) => { if (m.isMesh) { m.castShadow = m.receiveShadow = true; if (m.material) m.material.envMapIntensity = 1; } });
+  MB.bike.add(holder);
   const hiMat = (c, e = 0xffc040) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.4, metalness: 0.5, emissive: e, emissiveIntensity: 0 });
   // fuel tap (petcock) under the tank, left side: alloy body, black lever with a coloured tip
   const tap = new THREE.Group(); tap.position.set(0.02, 0.8, -0.14); MB.bike.add(tap);
