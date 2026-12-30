@@ -30,6 +30,6 @@ Gözlem: hemen her video ~1.000 civarında duruyor (Shorts'un ilk deneme kitlesi
 Bu yüzden başarı ölçütü: 3. gün izlenmesi 1.000'i açıkça geçen tarz kazanır.
 
 ## Ara karar 2026-12-30 20:35 TSİ
-- 3. saat: 57 çizgi film ~1.000 > 59 gerçek görüntü 419 (21:35 API: 627). 58 3D'nin 1. saati API'de henüz 0 (gecikme).
+- 3. saat: 57 çizgi film ~1.000 > 59 gerçek görüntü 419 (20:35 API: 627). 58 3D'nin 1. saati API'de henüz 0 (gecikme).
 - En güçlü tarz şimdilik: ÇİZGİ FİLM. 31 Aralık 12:00 Bölüm 60 çizgi film (hazır), 19:30 videosu da çizgi film (reel/fren-cizgi kopyası, gunluk-uretim.md çizgi film kuralları).
 - Az veriye dayanıyor; 1 Ocak karşılaştırmasıyla teyit edilecek.
