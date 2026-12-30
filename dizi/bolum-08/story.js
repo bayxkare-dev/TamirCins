@@ -1,6 +1,10 @@
 // Gizemli Tamirhane · 8. Bölüm: Duran Gece
-import { build, direct, R, TAU, setNote, setTyped, setBottom, setPrint, setPhoto, unbox, doorstep, DOORCAM, BOXCAM, MED, bench, working, sparks } from "./dunya.js";
-export { build };
+import { build as build0, direct, R, TAU, setNote, setTyped, setBottom, setPrint, setPhoto, unbox, doorstep, DOORCAM, BOXCAM, MED, bench, working, sparks } from "./dunya.js";
+let kasa; // Gülşah'ın saate yetişmek için üstüne çıktığı kasalar
+export function build(E2) {
+  build0(E2); kasa = E2.group(null, [-200 + 0.5, 0, -3.02]); const m = E2.mat("#b9824f", { map: E2.T.planks("#b9824f") });
+  kasa.scale.y = 1.75 / 1.34; E2.box(0.95, 0.72, 0.6, m, [0.03, 0, 0], { parent: kasa }); E2.box(0.78, 0.62, 0.52, m, [-0.02, 0.72, 0], { parent: kasa, rot: [0, 0.08, 0] });
+}
 const END = 913; // son kelimenin bittiği kare
 export const meta = { fps: 30, frames: 973 };
 const CK = [[0.2, 3.1, -0.3], [-0.35, 3.0, -3.4], [-0.25, 3.05, -1.0], [-0.35, 2.95, -3.4]];
@@ -11,7 +15,7 @@ export const SHOTS = [
   { f: 84, at: "old", c: [[0.6, 2.0, 3.6], [1.0, 1.4, -2.2], [0.4, 1.95, 3.0], [0.6, 1.45, -2]], fov: 46, s: [[86, "door", -4], [96, "footsteps", -4], [128, "magic", -4]], go: (k) => { open(k); const p = k.sm(86, 128); k.A("kuzey", 1.95 - 0.65 * p, 0.0, -3.1 + 1.6 * p, { face: k.f < 130 ? "nervous" : "wow", arms: "hang", legs: p < 1 ? "walk" : "stand", phase: k.t / 20, look: -0.7 }); k.A("gul", 0.1, 0.62, -1.6, { face: "neutral", arms: "hold", look: 0.8 }); } },
   { f: 168, at: "old", c: [[0.3, 1.9, 2.2], [0.55, 1.68, -1.5], [0.5, 1.85, 1.6], [0.55, 1.66, -1.5]], fov: 46, L: "golden", s: [[174, "magic", -3], [206, "success", -5]], go: (k) => { open(k); k.A("kuzey", 1.0, 0.2, -1.7, { face: k.f < 200 ? "wow" : "happy", arms: k.f < 200 ? "hang" : "present", look: -0.7 }); k.A("gul", 0.12, 0.62, -1.5, { face: k.f < 186 ? "wow" : "grin", arms: k.f < 186 ? "hang" : "cheer", look: 0.7 }); if (k.f > 192) k.fx("hearts", 0.55, 2.75, -1.3, 0.45); } },
   { f: 252, at: "old", c: CK, s: [[254, "whoosh", -2], [268, "buzz", -5], [290, "crash", -10]], go: (k) => { k.hit(252, 8, 0.9); sep(k); k.old.wc.rotation.z = k.sin(1.1, 0.06); k.old.clock.set(-0.12 + k.sin(2, 0.05), -0.5 + k.sin(1.4, 0.35)); k.fx("stars", 0.15, 3.35, -3.1, 0.35, (k.t / 16) % 1); k.fx("puff", -0.8, 3.4, -3.1, 0.35, (k.t / 20) % 1); } },
-  { f: 318, at: "old", c: [[0.7, 2.6, 1.5], [0.0, 2.35, -3], [0.4, 2.7, 0.7], [-0.02, 2.45, -3]], s: [[324, "click", 0], [342, "zip", -5], [362, "click", 0], [382, "zip", -5]], go: (k) => { sep(k); k.old.clock.set(-0.05, -0.3 * (1 - k.p(330, 400))); k.A("gul", 0.42, 1.35, -3.05, { face: "determined", arms: [[80 + k.sin(3, 8), 20], [80, 20]], look: -0.6 }); k.fx("sparkle", 0.1, 3.4, -3.0, 0.32); } },
+  { f: 318, at: "old", c: [[0.7, 2.6, 1.5], [0.0, 2.35, -3], [0.4, 2.7, 0.7], [-0.02, 2.45, -3]], s: [[324, "click", 0], [342, "zip", -5], [362, "click", 0], [382, "zip", -5]], go: (k) => { sep(k); k.old.clock.set(-0.05, -0.3 * (1 - k.p(330, 400))); k.A("gul", 0.5, 1.75, -3.05, { face: "determined", arms: [[98 + k.sin(3, 5), 40 + k.sin(3, 8)], [10, 4]], look: -0.6 }); k.fx("sparkle", 0.1, 3.4, -3.0, 0.32); } },
   { f: 409, at: "old", c: [[-0.35, 3.0, -0.6], [-0.35, 3.0, -3.4], [-0.35, 2.98, -1.5], [-0.35, 2.96, -3.4]], L: "night", s: [[415, "thud", 1], [416, "impact", -2], [446, "riser", -8]], go: (k) => { const st = k.f >= 415; k.old.clock.set(0, st ? 0 : -0.06); k.grade = { uSat: st ? 0.25 : 0.6, uWarm: -0.05 }; k.hit(415, 5, 0.6); k.shake(415, 0.05); } },
   { f: 467, at: "old", c: [[-0.6, 2.2, 3.6], [0.2, 1.45, -1.8], [-0.2, 2.1, 2.6], [0.1, 1.5, -1.8]], fov: 46, L: "night", s: [[474, "door", 0], [500, "thud", -1]], go: (k) => { k.grade = { uSat: 0.6, uWarm: -0.05 }; open(k, -1.7 * (1 - k.sm(470, 500))); k.A("gul", 0.55, 0.62, -1.6, { face: k.f < 500 ? "shock" : "sad", arms: k.f < 500 ? "up" : "hang", look: k.f < 500 ? 0.8 : 0 }); } },
   { f: 521, at: "near", c: [[0.1, 1.5, 2.6], [0, 1.35, 0], [-0.1, 1.42, 1.75], [-0.06, 1.33, 0]], L: "dramatic", s: [[524, "swish", -5], [545, "magic", -5], [588, "impact", -7]], go: (k) => { setPhoto(k.E, 0, 0, "neutral", 1 - k.p(540, 588)); k.put("watch", 0, 1.35, 0, 1, [0, Math.PI, 0]); R.cover.rotation.y = -1.9; } },
@@ -20,4 +24,4 @@ export const SHOTS = [
   { f: 776, at: "old", c: [CK[2], CK[3], [-0.35, 3.05, -1.7], [-0.35, 3.0, -3.4]], L: "night", s: [[782, "tick", 1], [796, "tick", 1], [810, "tick", 1], [833, "bell", -2]], go: (k) => { k.old.clock.set(0, 0.03 * Math.max(0, Math.sin(k.f / 2.2)) * (k.f % 14 < 6 ? 1 : 0)); } },
   { f: 833, noc: 1, at: "old", c: [[0.4, 2.0, 2.6], [1.5, 0.88, -2.6], [1.5, 1.7, 1.7], [1.95, 0.73, -3.0]], ce: 900, fov: 46, L: "dramatic", s: [[836, "riser", -4], [846, "door", 0], [913, "impact", 1]], go: (k) => { open(k, -1.7 + 1.35 * k.p(842, 930)); k.old.spill.visible = true; k.A("gul", 1.3, 0, -1.9, { face: "scared", arms: "up", look: 0.7 }); k.A("kuzey", 2.72, 0, -2.0, { face: "shock", arms: "reach", look: -0.7 }); k.pop("exclaim", 1.9, 2.55, -2.2, 0.45, 850); } },
 ];
-export const frame = (f, E) => direct(E, f, SHOTS, 8, END);
+export const frame = (f, E) => { kasa.visible = f >= 318 && f < 409; return direct(E, f, SHOTS, 8, END); };
