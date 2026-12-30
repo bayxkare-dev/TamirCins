@@ -297,7 +297,7 @@ export class Engine {
     // 4) alan derinliği
     const dof = S.dof || {}, du = this.dofMat.uniforms;
     let focus = dof.focus ?? 6; if (Array.isArray(focus)) focus = cam.position.distanceTo(new THREE.Vector3(...focus));
-    du.uFocus.value = focus; du.uAmt.value = (dof.amount ?? 0) * this.scale * (this.H / 1920); du.uRange.value = dof.range ?? Math.max(1.5, focus * 0.35);
+    du.uFocus.value = focus; du.uAmt.value = (dof.amount ?? 0) * (window.DOF_K ?? 0.25) * this.scale * (this.H / 1920); du.uRange.value = dof.range ?? Math.max(1.5, focus * 0.35);
     this.fsQuad.material = this.dofMat; gl.setRenderTarget(null); gl.render(this.fsScene, this.fsCam);
     // 5) 2D katman
     const g = this.og; g.drawImage(gl.domElement, 0, 0);

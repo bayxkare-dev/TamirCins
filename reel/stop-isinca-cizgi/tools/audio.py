@@ -585,12 +585,35 @@ def st_epic(c):
                 c.main.add(mallet(f, "soft", 1.8), c.T(bar, b), c.V(.5), -0.2)
 
 
+def st_atolye(c):
+    """Atölye: sakin lo-fi groove (TamirCins 2026-12-30: "arkadaki müzik çok komik"). Yumuşak
+    akorlar, yuvarlak bas, hafif fırça; zıplayan marimba/kıkırdak motif yok."""
+    key = 50
+    P = [[(0, MIN), (8, MAJ), (3, MAJ), (10, MAJ)], [(0, MIN), (5, MIN), (8, MAJ), (7, MAJ)]]
+    for bar in range(c.nbars):
+        ph, bp, root, iv, nxt = prog_at(P, bar)
+        bm = key - 12 + root
+        rw = wrap(root)
+        chord = [key + rw + iv[0], key + rw + iv[1], key + rw + iv[2], key + rw + iv[0] + (10 if iv == MIN else 11)]
+        pad_note(c.pad, max(0, bar * c.bar - 0.1), c.bar + 0.6, [mtof(m) for m in chord], .6, .9, .8, 0.0, c.rng)
+        for b in (0, 2.5):
+            t0 = c.T(bar, b)
+            for j, m in enumerate(chord):
+                c.main.add(mallet(mtof(m), "soft", 1.4), t0 + j * .018, c.V(.32), -0.15 + j * .1)
+        c.main.add(bass(mtof(bm), .9, .5), c.T(bar, 0), c.V(.8), -0.05)
+        c.main.add(bass(mtof(bm + 7), .5, .35), c.T(bar, 2.5), c.V(.55), -0.05)
+        if ph >= 1 and bp in (1, 3):
+            c.main.add(mallet(mtof(key + 12 + rw + iv[2]), "glock", 1.2), c.T(bar, 3), c.V(.22), 0.3)
+        perc(c, bar, kicks=(0, 2.5), brushes=(1, 3), shakers=(), kv=.35, bv=.35)
+
+
 STYLES = {
     "mischief": dict(bpm=112, fn=st_mischief, key=57, swing=.15, wet=.18, pad_db=-12, str_db=-12, pad_fc=1500, str_fc=900),
     "march": dict(bpm=120, fn=st_march, key=48, swing=.06, wet=.12, pad_db=-12, str_db=-12, pad_fc=1500, str_fc=900),
     "mystery": dict(bpm=72, fn=st_mystery, key=50, swing=0.0, wet=.35, pad_db=-4, str_db=-12, pad_fc=1100, str_fc=900),
     "happy": dict(bpm=126, fn=st_happy, key=55, swing=.10, wet=.12, pad_db=-12, str_db=-12, pad_fc=1500, str_fc=900),
     "tense": dict(bpm=100, fn=st_tense, key=52, swing=0.0, wet=.22, pad_db=-10, str_db=-1, pad_fc=1000, str_fc=1000),
+    "atolye": dict(bpm=84, fn=st_atolye, key=50, swing=.12, wet=.22, pad_db=-8, str_db=-12, pad_fc=1200, str_fc=900),
     "epic": dict(bpm=80, fn=st_epic, key=48, swing=0.0, wet=.40, pad_db=-3, str_db=-12, pad_fc=1700, str_fc=900),
 }
 
