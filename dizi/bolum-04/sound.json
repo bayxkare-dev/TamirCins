@@ -1,0 +1,158 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 34.13,
+ "music": {
+  "style": "mystery",
+  "start": 0,
+  "stop": 32.1,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 0.467,
+   "kind": "click",
+   "gain_db": 0
+  },
+  {
+   "t": 0.5,
+   "kind": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t": 1.2,
+   "kind": "paper",
+   "gain_db": -3
+  },
+  {
+   "t": 2,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 3.067,
+   "kind": "swish",
+   "gain_db": -4
+  },
+  {
+   "t": 3.533,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 5.533,
+   "kind": "swish",
+   "gain_db": -6
+  },
+  {
+   "t": 6.133,
+   "kind": "swish",
+   "gain_db": -6
+  },
+  {
+   "t": 7.067,
+   "kind": "click",
+   "gain_db": -1
+  },
+  {
+   "t": 7.533,
+   "kind": "zip",
+   "gain_db": -6
+  },
+  {
+   "t": 9.233,
+   "kind": "click",
+   "gain_db": 1
+  },
+  {
+   "t": 9.3,
+   "kind": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t": 9.867,
+   "kind": "paper",
+   "gain_db": -2
+  },
+  {
+   "t": 11.833,
+   "kind": "pop",
+   "gain_db": -6
+  },
+  {
+   "t": 12.933,
+   "kind": "pop",
+   "gain_db": -6
+  },
+  {
+   "t": 14.333,
+   "kind": "riser",
+   "gain_db": -8
+  },
+  {
+   "t": 15.667,
+   "kind": "impact",
+   "gain_db": -5
+  },
+  {
+   "t": 16.633,
+   "kind": "whoosh",
+   "gain_db": -1
+  },
+  {
+   "t": 18,
+   "kind": "tick",
+   "gain_db": -2
+  },
+  {
+   "t": 18.5,
+   "kind": "tick",
+   "gain_db": -2
+  },
+  {
+   "t": 19.433,
+   "kind": "click",
+   "gain_db": 1
+  },
+  {
+   "t": 19.5,
+   "kind": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t": 20.533,
+   "kind": "paper",
+   "gain_db": -2
+  },
+  {
+   "t": 21.667,
+   "kind": "impact",
+   "gain_db": -5
+  },
+  {
+   "t": 22.933,
+   "kind": "paper",
+   "gain_db": -2
+  },
+  {
+   "t": 24.667,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 26.433,
+   "kind": "paper",
+   "gain_db": -1
+  },
+  {
+   "t": 29.067,
+   "kind": "typing",
+   "gain_db": -4
+  },
+  {
+   "t": 30.633,
+   "kind": "impact",
+   "gain_db": -1
+  }
+ ]
+}

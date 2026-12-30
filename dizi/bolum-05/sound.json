@@ -1,0 +1,173 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 33.17,
+ "music": {
+  "style": "tense",
+  "start": 0,
+  "stop": 31.13,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 0.067,
+   "kind": "typing",
+   "gain_db": -2
+  },
+  {
+   "t": 1.333,
+   "kind": "ding",
+   "gain_db": -5
+  },
+  {
+   "t": 1.6,
+   "kind": "typing",
+   "gain_db": -3
+  },
+  {
+   "t": 3.2,
+   "kind": "click",
+   "gain_db": -1
+  },
+  {
+   "t": 3.733,
+   "kind": "zip",
+   "gain_db": -6
+  },
+  {
+   "t": 4.2,
+   "kind": "click",
+   "gain_db": -1
+  },
+  {
+   "t": 5.267,
+   "kind": "paper",
+   "gain_db": -1
+  },
+  {
+   "t": 6.567,
+   "kind": "typing",
+   "gain_db": -2
+  },
+  {
+   "t": 8.133,
+   "kind": "typing",
+   "gain_db": -1
+  },
+  {
+   "t": 9,
+   "kind": "typing",
+   "gain_db": -1
+  },
+  {
+   "t": 10.1,
+   "kind": "typing",
+   "gain_db": -2
+  },
+  {
+   "t": 10.9,
+   "kind": "ding",
+   "gain_db": -3
+  },
+  {
+   "t": 10.933,
+   "kind": "impact",
+   "gain_db": -7
+  },
+  {
+   "t": 11.333,
+   "kind": "typing",
+   "gain_db": -3
+  },
+  {
+   "t": 13.6,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 14.067,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 14.533,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 15.067,
+   "kind": "typing",
+   "gain_db": -4
+  },
+  {
+   "t": 16.433,
+   "kind": "impact",
+   "gain_db": -3
+  },
+  {
+   "t": 16.867,
+   "kind": "drumroll",
+   "gain_db": -10
+  },
+  {
+   "t": 19.133,
+   "kind": "typing",
+   "gain_db": -3
+  },
+  {
+   "t": 21.033,
+   "kind": "typing",
+   "gain_db": 0
+  },
+  {
+   "t": 21.867,
+   "kind": "typing",
+   "gain_db": 0
+  },
+  {
+   "t": 22.7,
+   "kind": "typing",
+   "gain_db": -1
+  },
+  {
+   "t": 24.1,
+   "kind": "impact",
+   "gain_db": -3
+  },
+  {
+   "t": 24.4,
+   "kind": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "t": 26.167,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 26.633,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 27.467,
+   "kind": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 28.667,
+   "kind": "typing",
+   "gain_db": -2
+  },
+  {
+   "t": 29.633,
+   "kind": "typing",
+   "gain_db": -2
+  },
+  {
+   "t": 30.933,
+   "kind": "impact",
+   "gain_db": 0
+  }
+ ]
+}

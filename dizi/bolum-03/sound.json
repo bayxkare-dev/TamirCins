@@ -1,0 +1,173 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 36.13,
+ "music": {
+  "style": "mischief",
+  "start": 0,
+  "stop": 34.1,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 0.033,
+   "kind": "door",
+   "gain_db": -3
+  },
+  {
+   "t": 1,
+   "kind": "boing",
+   "gain_db": -8
+  },
+  {
+   "t": 1.633,
+   "kind": "bell",
+   "gain_db": -5
+  },
+  {
+   "t": 2.2,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 4.2,
+   "kind": "bell",
+   "gain_db": -5
+  },
+  {
+   "t": 4.667,
+   "kind": "success",
+   "gain_db": -9
+  },
+  {
+   "t": 6.2,
+   "kind": "buzz",
+   "gain_db": -8
+  },
+  {
+   "t": 7.933,
+   "kind": "door",
+   "gain_db": -9
+  },
+  {
+   "t": 8.333,
+   "kind": "coin",
+   "gain_db": -5
+  },
+  {
+   "t": 8.933,
+   "kind": "coin",
+   "gain_db": -5
+  },
+  {
+   "t": 9.6,
+   "kind": "coin",
+   "gain_db": -6
+  },
+  {
+   "t": 10.2,
+   "kind": "coin",
+   "gain_db": -6
+  },
+  {
+   "t": 11.4,
+   "kind": "ding",
+   "gain_db": -2
+  },
+  {
+   "t": 14.333,
+   "kind": "tick",
+   "gain_db": -4
+  },
+  {
+   "t": 15,
+   "kind": "tick",
+   "gain_db": -4
+  },
+  {
+   "t": 15.667,
+   "kind": "tick",
+   "gain_db": -4
+  },
+  {
+   "t": 16.833,
+   "kind": "click",
+   "gain_db": 2
+  },
+  {
+   "t": 16.9,
+   "kind": "success",
+   "gain_db": -6
+  },
+  {
+   "t": 17.667,
+   "kind": "bell",
+   "gain_db": -5
+  },
+  {
+   "t": 18.167,
+   "kind": "footsteps",
+   "gain_db": -8
+  },
+  {
+   "t": 19.6,
+   "kind": "boing",
+   "gain_db": -5
+  },
+  {
+   "t": 20.2,
+   "kind": "thud",
+   "gain_db": -3
+  },
+  {
+   "t": 20.667,
+   "kind": "footsteps",
+   "gain_db": -6
+  },
+  {
+   "t": 21.333,
+   "kind": "bell",
+   "gain_db": -7
+  },
+  {
+   "t": 22.133,
+   "kind": "thud",
+   "gain_db": -5
+  },
+  {
+   "t": 22.867,
+   "kind": "magic",
+   "gain_db": -5
+  },
+  {
+   "t": 24.4,
+   "kind": "swish",
+   "gain_db": -2
+  },
+  {
+   "t": 26.667,
+   "kind": "paper",
+   "gain_db": -5
+  },
+  {
+   "t": 29.433,
+   "kind": "stamp",
+   "gain_db": -3
+  },
+  {
+   "t": 30.833,
+   "kind": "stamp",
+   "gain_db": -1
+  },
+  {
+   "t": 30.933,
+   "kind": "impact",
+   "gain_db": -5
+  },
+  {
+   "t": 34.033,
+   "kind": "impact",
+   "gain_db": -4
+  }
+ ]
+}

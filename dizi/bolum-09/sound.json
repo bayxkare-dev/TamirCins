@@ -1,0 +1,193 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 34.67,
+ "music": {
+  "style": "epic",
+  "start": 0,
+  "stop": 32.63,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 0.067,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 0.467,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 0.867,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 1.267,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 1.667,
+   "kind": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 3.367,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 3.767,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 5,
+   "kind": "ding",
+   "gain_db": -2
+  },
+  {
+   "t": 5.067,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 6.867,
+   "kind": "swish",
+   "gain_db": -3
+  },
+  {
+   "t": 8.333,
+   "kind": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t": 10,
+   "kind": "click",
+   "gain_db": 2
+  },
+  {
+   "t": 10.067,
+   "kind": "magic",
+   "gain_db": 0
+  },
+  {
+   "t": 11.333,
+   "kind": "tick",
+   "gain_db": 5
+  },
+  {
+   "t": 12.133,
+   "kind": "tick",
+   "gain_db": 5
+  },
+  {
+   "t": 12.667,
+   "kind": "riser",
+   "gain_db": -7
+  },
+  {
+   "t": 15.4,
+   "kind": "bell",
+   "gain_db": 0
+  },
+  {
+   "t": 15.467,
+   "kind": "success",
+   "gain_db": -2
+  },
+  {
+   "t": 16.6,
+   "kind": "pop",
+   "gain_db": -2
+  },
+  {
+   "t": 17.333,
+   "kind": "success",
+   "gain_db": -7
+  },
+  {
+   "t": 17.933,
+   "kind": "footsteps",
+   "gain_db": -3
+  },
+  {
+   "t": 18.667,
+   "kind": "magic",
+   "gain_db": -1
+  },
+  {
+   "t": 19.467,
+   "kind": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 21.333,
+   "kind": "pop",
+   "gain_db": -2
+  },
+  {
+   "t": 22.667,
+   "kind": "stamp",
+   "gain_db": -1
+  },
+  {
+   "t": 22.8,
+   "kind": "success",
+   "gain_db": -3
+  },
+  {
+   "t": 24.3,
+   "kind": "swish",
+   "gain_db": -4
+  },
+  {
+   "t": 25.5,
+   "kind": "bell",
+   "gain_db": -1
+  },
+  {
+   "t": 26,
+   "kind": "thud",
+   "gain_db": 1
+  },
+  {
+   "t": 26.333,
+   "kind": "thud",
+   "gain_db": 1
+  },
+  {
+   "t": 26.667,
+   "kind": "thud",
+   "gain_db": 1
+  },
+  {
+   "t": 27.067,
+   "kind": "door",
+   "gain_db": -2
+  },
+  {
+   "t": 27.867,
+   "kind": "pop",
+   "gain_db": -2
+  },
+  {
+   "t": 28.733,
+   "kind": "paper",
+   "gain_db": 0
+  },
+  {
+   "t": 30.433,
+   "kind": "stamp",
+   "gain_db": -4
+  },
+  {
+   "t": 31.033,
+   "kind": "impact",
+   "gain_db": 0
+  }
+ ]
+}

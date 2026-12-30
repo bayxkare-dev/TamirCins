@@ -1,0 +1,168 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 32.87,
+ "music": {
+  "style": "mystery",
+  "start": 0,
+  "stop": 30.83,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 0.067,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 1.467,
+   "kind": "boing",
+   "gain_db": -9
+  },
+  {
+   "t": 2.733,
+   "kind": "swish",
+   "gain_db": -4
+  },
+  {
+   "t": 3.2,
+   "kind": "glass",
+   "gain_db": -8
+  },
+  {
+   "t": 3.467,
+   "kind": "magic",
+   "gain_db": -5
+  },
+  {
+   "t": 6.133,
+   "kind": "glass",
+   "gain_db": -12
+  },
+  {
+   "t": 6.667,
+   "kind": "click",
+   "gain_db": -4
+  },
+  {
+   "t": 7.067,
+   "kind": "click",
+   "gain_db": -4
+  },
+  {
+   "t": 7.533,
+   "kind": "click",
+   "gain_db": 0
+  },
+  {
+   "t": 7.933,
+   "kind": "click",
+   "gain_db": 0
+  },
+  {
+   "t": 8.333,
+   "kind": "click",
+   "gain_db": 0
+  },
+  {
+   "t": 9.933,
+   "kind": "click",
+   "gain_db": 2
+  },
+  {
+   "t": 10,
+   "kind": "magic",
+   "gain_db": 0
+  },
+  {
+   "t": 11.533,
+   "kind": "success",
+   "gain_db": -9
+  },
+  {
+   "t": 12.667,
+   "kind": "ding",
+   "gain_db": -5
+  },
+  {
+   "t": 14.2,
+   "kind": "swish",
+   "gain_db": -5
+  },
+  {
+   "t": 15.467,
+   "kind": "paper",
+   "gain_db": -2
+  },
+  {
+   "t": 16.667,
+   "kind": "impact",
+   "gain_db": -6
+  },
+  {
+   "t": 18.433,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 20.133,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 20.533,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 20.933,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 21.333,
+   "kind": "tick",
+   "gain_db": -1
+  },
+  {
+   "t": 22.533,
+   "kind": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 24.267,
+   "kind": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 24.533,
+   "kind": "swish",
+   "gain_db": -7
+  },
+  {
+   "t": 25.667,
+   "kind": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t": 26.667,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 27.733,
+   "kind": "riser",
+   "gain_db": -9
+  },
+  {
+   "t": 30.167,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 30.767,
+   "kind": "impact",
+   "gain_db": -3
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 32.63,
+ "music": {
+  "style": "mystery",
+  "start": 0,
+  "stop": 30.6,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 0.067,
+   "kind": "buzz",
+   "gain_db": -8
+  },
+  {
+   "t": 1,
+   "kind": "magic",
+   "gain_db": -5
+  },
+  {
+   "t": 3.3,
+   "kind": "door",
+   "gain_db": -4
+  },
+  {
+   "t": 3.933,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 5.933,
+   "kind": "swish",
+   "gain_db": -4
+  },
+  {
+   "t": 6.433,
+   "kind": "magic",
+   "gain_db": -4
+  },
+  {
+   "t": 8,
+   "kind": "zip",
+   "gain_db": -6
+  },
+  {
+   "t": 8.6,
+   "kind": "click",
+   "gain_db": -3
+  },
+  {
+   "t": 9.067,
+   "kind": "zip",
+   "gain_db": -7
+  },
+  {
+   "t": 10.2,
+   "kind": "click",
+   "gain_db": 0
+  },
+  {
+   "t": 11.133,
+   "kind": "buzz",
+   "gain_db": -4
+  },
+  {
+   "t": 11.733,
+   "kind": "buzz",
+   "gain_db": -6
+  },
+  {
+   "t": 12.667,
+   "kind": "success",
+   "gain_db": -8
+  },
+  {
+   "t": 14.367,
+   "kind": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t": 14.933,
+   "kind": "thud",
+   "gain_db": -5
+  },
+  {
+   "t": 15.933,
+   "kind": "thud",
+   "gain_db": -5
+  },
+  {
+   "t": 16.867,
+   "kind": "thud",
+   "gain_db": -5
+  },
+  {
+   "t": 17.067,
+   "kind": "success",
+   "gain_db": -9
+  },
+  {
+   "t": 18.433,
+   "kind": "click",
+   "gain_db": 0
+  },
+  {
+   "t": 19.4,
+   "kind": "buzz",
+   "gain_db": -5
+  },
+  {
+   "t": 19.667,
+   "kind": "impact",
+   "gain_db": -8
+  },
+  {
+   "t": 21.733,
+   "kind": "pop",
+   "gain_db": 0
+  },
+  {
+   "t": 21.8,
+   "kind": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t": 22.533,
+   "kind": "buzz",
+   "gain_db": -4
+  },
+  {
+   "t": 23,
+   "kind": "thud",
+   "gain_db": -4
+  },
+  {
+   "t": 24.867,
+   "kind": "magic",
+   "gain_db": -5
+  },
+  {
+   "t": 26.667,
+   "kind": "riser",
+   "gain_db": -9
+  },
+  {
+   "t": 29.467,
+   "kind": "thud",
+   "gain_db": 1
+  },
+  {
+   "t": 29.767,
+   "kind": "thud",
+   "gain_db": 1
+  },
+  {
+   "t": 30.067,
+   "kind": "thud",
+   "gain_db": 1
+  },
+  {
+   "t": 30.567,
+   "kind": "impact",
+   "gain_db": -3
+  }
+ ]
+}
