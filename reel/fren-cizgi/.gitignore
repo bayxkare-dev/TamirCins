@@ -5,3 +5,4 @@ work/*.wav
 work/*.16k.wav
 __pycache__/
 work/render.log
+work/post.log
