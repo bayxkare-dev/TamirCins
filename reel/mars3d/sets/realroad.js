@@ -11,6 +11,7 @@ import * as G from '../lib/gl.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { GroundedSkybox } from 'three/addons/objects/GroundedSkybox.js';
 import { motorcycle, tube } from './street.js';
+import { detailedEngine } from './engine.js';
 
 const PH = 'assets/ph/';
 const h = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -55,6 +56,9 @@ export async function realroadSet() {
   let oldStand = null;
   MB.bike.traverse((m) => { if (m.geometry?.type === 'CylinderGeometry' && m.geometry.parameters.radiusTop === 0.018 && m.position.y < 0.3 && m.position.z < -0.15) oldStand = m; });
   if (oldStand) oldStand.visible = false;
+  // replace the box engine + flat fins with the detailed engine
+  MB.bike.traverse((m) => { const q = m.geometry?.parameters; if (m.geometry?.type === 'BoxGeometry' && q && ((q.width === 0.42 && q.height === 0.32) || (q.width === 0.3 && q.height === 0.012))) m.visible = false; });
+  MB.bike.add(detailedEngine());
   const hiMat = (c, e = 0xffc040) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.4, metalness: 0.5, emissive: e, emissiveIntensity: 0 });
   // fuel tap (petcock) under the tank, left side: alloy body, black lever with a coloured tip
   const tap = new THREE.Group(); tap.position.set(0.02, 0.8, -0.14); MB.bike.add(tap);
@@ -68,7 +72,7 @@ export async function realroadSet() {
   const fuelMat = new THREE.MeshStandardMaterial({ color: 0xd89a28, roughness: 0.15, emissive: 0x6a3a00, emissiveIntensity: 0.4, transparent: true, opacity: 0.9 });
   const drops = Array.from({ length: 12 }, () => { const d = new THREE.Mesh(new THREE.SphereGeometry(0.0055, 8, 6), fuelMat); MB.bike.add(d); return d; });
   // spark plug on the cylinder head, left side
-  const plug = new THREE.Group(); plug.position.set(0.12, 0.75, -0.16); plug.rotation.x = 0.9; plug.scale.setScalar(1.5); MB.bike.add(plug);
+  const plug = new THREE.Group(); plug.position.set(0.2, 0.84, -0.1); plug.rotation.x = -1.1; plug.scale.setScalar(1.3); MB.bike.add(plug);
   const cerMat = hiMat(0xefece4, 0xfff0c0); cerMat.metalness = 0; cerMat.roughness = 0.25;
   const cer = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.014, 0.065, 16), cerMat); cer.position.y = 0.04; plug.add(cer);
   plug.add(new THREE.Mesh(new THREE.CylinderGeometry(0.019, 0.019, 0.02, 6), steel));

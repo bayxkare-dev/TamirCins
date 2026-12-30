@@ -60,7 +60,7 @@ function state(t) {
   }
   if (t < SC[3]) {                                      // 2: wet plug, weak spark
     const k = smooth((t - SC[2]) / 3.8);
-    return { cam: mixv([-0.5, 1.0, 1.05], [-0.4, 0.95, 0.9], k), target: [-0.13, 0.76, 0.2], fov: 30, hi: 'plug',
+    return { cam: mixv([-0.6, 1.08, 1.0], [-0.5, 1.03, 0.86], k), target: [-0.18, 0.82, 0.13], fov: 30, hi: 'plug',
       wet: prog(t, w(10.96), w(11.4)), spark: 0.6 * prog(t, w(12.48), w(12.7)) };
   }
   if (t < SC[4]) {                                      // 3: side stand down (switch glows) -> folds up
@@ -213,7 +213,7 @@ function card(ctx, s2, y, t, t0, ok, x0 = 200) {
   ctx.restore();
 }
 // callout ring around a 3-D point (projected with the set camera), with a short label
-const PTS = { tap: [-0.02, 0.8, 0.14], plug: [-0.12, 0.76, 0.17], stand: [0.03, 0.47, 0.13] };
+const PTS = { tap: [-0.02, 0.8, 0.14], plug: [-0.2, 0.86, 0.13], stand: [0.03, 0.47, 0.13] };
 function mark(ctx, key, t, t0, label) {
   const p = E.outBack(prog(t, t0, t0 + 0.45), 1.8); if (p <= 0 || !SET) return;
   const v = new G.THREE.Vector3(...PTS[key]).project(SET.camera); const x = (v.x * 0.5 + 0.5) * W, y = (-v.y * 0.5 + 0.5) * H;
