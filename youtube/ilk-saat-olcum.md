@@ -18,3 +18,13 @@ Bu yüzden bundan sonra her yeni video yayından ~1 saat sonra ölçülür ve bu
 | 55 Egzoz patlatıyor | 3D | ~29 sa | 943 | 10 | — | %1,1 |
 | 56 Kışın lastik | 3D | ~21 sa | 140 | 5 | — | %3,6 |
 Not: 57 ve 59 aynı öğleden sonra arka arkaya çıktı; birbirinin izleyicisini paylaşıyor olabilir.
+
+## Tarz karşılaştırması (2026-12-30 17:06, Studio listesi + API; "1 B" ≈ 1.000)
+| Tarz | Video sayısı | Ort. toplam izlenme | ~1.000'e ulaşan | Not |
+|---|---|---|---|---|
+| Düz 2D (lacivert kartlar, 1-2 hafta önce) | 21 | ~860 | 15/21 | en tutarlı; beğeni %0,5-1,5 |
+| 3D (Bölüm 46-56) | 11 | ~680 | 5/11 | konuya göre çok değişken (140-1.077) |
+| Çizgi film (57) | 1 | 3 saatte ~1.000 | — | en hızlı başlangıç |
+| Gerçek görüntü (59) | 1 | 1,5 saatte 235 | — | 0 beğeni |
+Gözlem: hemen her video ~1.000 civarında duruyor (Shorts'un ilk deneme kitlesi); hiçbir tarz bu tavanı belirgin aşmamış.
+Bu yüzden başarı ölçütü: 3. gün izlenmesi 1.000'i açıkça geçen tarz kazanır.
