@@ -1,0 +1,8 @@
+{"voice": "work/voice.mp3",
+ "music": {"style": "atolye", "start": 0, "stop": 34.2, "sting": false, "level_db": -18},
+ "sfx": [{"t": 0.1, "kind": "whoosh"}, {"t": 1.33, "kind": "buzz", "gain_db": -10}, {"t": 2.67, "kind": "buzz", "gain_db": -10}, {"t": 4.0, "kind": "buzz", "gain_db": -10},
+         {"t": 5.67, "kind": "whoosh", "gain_db": -4}, {"t": 7.83, "kind": "swish"}, {"t": 8.73, "kind": "ding", "gain_db": -6},
+         {"t": 9.9, "kind": "pop"}, {"t": 12.07, "kind": "stamp", "gain_db": -4}, {"t": 13.6, "kind": "pop"}, {"t": 14.67, "kind": "stamp", "gain_db": -6},
+         {"t": 15.67, "kind": "click"}, {"t": 16.33, "kind": "success", "gain_db": -8}, {"t": 19.1, "kind": "pop"}, {"t": 21.33, "kind": "stamp", "gain_db": -4},
+         {"t": 22.07, "kind": "swish"}, {"t": 22.13, "kind": "riser", "gain_db": -8}, {"t": 28.0, "kind": "whoosh"},
+         {"t": 29.97, "kind": "click"}, {"t": 30.83, "kind": "bell", "gain_db": -4}, {"t": 32.07, "kind": "pop"}]}

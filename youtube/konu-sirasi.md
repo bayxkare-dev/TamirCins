@@ -34,3 +34,4 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Marş basıyor ama motor çalışmıyor: 3 kontrol → Bölüm 59 (3D, yeni araçlar)
 - [x] Fren hidroliği koyulaştı mı? 3 işaret → Bölüm 60 (çizgi film, Kerem atölyeye gelir)
 - [ ] Scooter variatör ve kayış aşınması (PCX, NMAX, Activa): 3 işaret
+- [x] Soğuk sabah motor zor çalışıyor: 3 sebep → Bölüm 61 (çizgi film)
