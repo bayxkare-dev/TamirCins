@@ -274,8 +274,8 @@ await M.film({
     } else if (t < SC[4]) {                                              // 3
       tag(ctx, 'KONTROL 3', 150, t, SC[3]);
       title(ctx, ['Emniyet şalteri'], 270, 92, t, SC[3] + 0.05);
-      card(ctx, 'Yan sehpa açık', 1480, t, w(14.44), false, 150);
-      card(ctx, 'Debriyaj şalteri', 1615, t, w(15.44), false, 150);
+      card(ctx, 'Yan sehpa açık', 330, t, w(14.44), false, 150);
+      card(ctx, 'Debriyaj şalteri', 465, t, w(15.44), false, 150);
       dots(ctx, 3);
     } else {                                                             // KAPANIŞ
       grad(ctx, 0, 1000, 0.55, 0.0);
