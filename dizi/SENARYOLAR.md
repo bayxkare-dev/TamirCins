@@ -6,20 +6,20 @@
 
 ## Dizinin sırrı (spoiler)
 
-Elif, Kuzey'in kız kardeşi. Otuz yıl önce, duvardaki büyük saat on ikide durduğunda o gecenin içinde kaldı ve herkes onu unuttu. Eşyaları o gönderiyor: "Dokuz günün var" notu, Kuzey'in onu hatırlaması için kalan süre. İlk gece gelen cep saatinin geriye işlemesi arıza değil. Elif'i o geceden çıkaracak tek şey, geriye işleyen bir saat.
+Gülşah, Kuzey'in kız kardeşi. Otuz yıl önce, duvardaki büyük saat on ikide durduğunda o gecenin içinde kaldı ve herkes onu unuttu. Eşyaları o gönderiyor: "Dokuz günün var" notu, Kuzey'in onu hatırlaması için kalan süre. İlk gece gelen cep saatinin geriye işlemesi arıza değil. Gülşah'ı o geceden çıkaracak tek şey, geriye işleyen bir saat.
 
 ## Karakterler
 
-- **Kuzey Usta:** Kır bıyıklı, gözlüklü, mavi kasketli ve mavi önlüklü tamirci. Kendinden emin, biraz ters, yumuşak kalpli.
-- **Elif:** Kırmızı elbiseli, uzun saçlı küçük kız. Önce fotoğrafta, sonra seste, sonra aynada görünür. Yüz yüze ilk kez 8. bölümde gelir.
+- **Kuzey Usta:** Kır bıyıklı, gözlüklü, mavi kasketli ve mavi önlüklü saat tamircisi. Dükkânının tabelası: KUZEY SAAT. Kendinden emin, biraz ters, yumuşak kalpli.
+- **Gülşah:** Kırmızı elbiseli, uzun saçlı küçük kız. Önce fotoğrafta, sonra seste, sonra aynada görünür. Yüz yüze ilk kez 8. bölümde gelir.
 - **Çocuk Kuzey:** Yalnızca fotoğraflarda ve anılarda.
 
 ## Tekrar eden ipuçları
 
 | İpucu | İlk görünüş | Karşılığı |
 |---|---|---|
-| Geriye işleyen cep saati | 1 | 9: Elif'i kurtarır |
-| Saatin arkasındaki "K · E" yazısı | 1 | 3: Kuzey ve Elif |
+| Geriye işleyen cep saati | 1 | 9: Gülşah'ı kurtarır |
+| Saatin arkasındaki "K · G" yazısı | 1 | 3: Kuzey ve Gülşah |
 | On ikide durmuş duvar saati | 1 (arka planda) | 8: Zamanın durduğu an |
 | Raflı dolap | 1 (arka planda) | 7: Arkasında gizli kapı var |
 | "Dokuz günün var" notu | 1 | 9: Yeni notla döngü kapanır |
@@ -39,7 +39,7 @@ Elif, Kuzey'in kız kardeşi. Otuz yıl önce, duvardaki büyük saat on ikide d
 ## 3. Bölüm: Üç Tekerlekli Tren
 **Eşya:** Oyuncak tren
 
-> Kapıyı açtı. Karşısında, bir oyuncak tren duruyordu. Tek başına gelmişti. Üstelik bir tekerleği eksikti. Kuzey Usta, çekmecesinde uygun bir tekerlek aradı. Buldu da. Otuz yıldır sakladığı, neye ait olduğunu bilmediği tekerlek. Tam oturdu. Tren kendi kendine yürüdü, masadan indi, odayı geçti. Ve rafların önünde durdu. Altını çevirdi. Çocuk eliyle iki isim kazınmıştı. Birincisi, Kuzey. İkincisi, Elif. Kuzey Usta fısıldadı: Elif kim?
+> Kapıyı açtı. Karşısında, bir oyuncak tren duruyordu. Tek başına gelmişti. Üstelik bir tekerleği eksikti. Kuzey Usta, çekmecesinde uygun bir tekerlek aradı. Buldu da. Otuz yıldır sakladığı, neye ait olduğunu bilmediği tekerlek. Tam oturdu. Tren kendi kendine yürüdü, masadan indi, odayı geçti. Ve rafların önünde durdu. Altını çevirdi. Çocuk eliyle iki isim kazınmıştı. Birincisi, Kuzey. İkincisi, Gülşah. Kuzey Usta fısıldadı: Gülşah kim?
 
 ## 4. Bölüm: Yalan Söylemeyen Kamera
 **Eşya:** Şipşak fotoğraf makinesi
@@ -64,9 +64,9 @@ Elif, Kuzey'in kız kardeşi. Otuz yıl önce, duvardaki büyük saat on ikide d
 ## 8. Bölüm: Duran Gece
 **Eşya:** Duvar saati
 
-> Burada saat, otuz yıldır on iki. Kuzey Usta kapıdan geçti ve küçük kızı gördü. Elif, dedi. Ve her şeyi hatırladı. O gece büyük saat bozulmuştu. Elif onu tek başına tamir etmek istemişti. Saat durmuş, zaman durmuş, Elif içeride kalmıştı. Dışarıdaki herkes de onu unutmuştu. Hadi, dedi Kuzey Usta, eve gidiyoruz. Ama Elif kapıdan geçemedi. Çünkü bu gece, hiç bitmiyordu. Ve kapı, yavaş yavaş kapanmaya başladı.
+> Burada saat, otuz yıldır on iki. Kuzey Usta kapıdan geçti ve küçük kızı gördü. Gülşah, dedi. Ve her şeyi hatırladı. O gece büyük saat bozulmuştu. Gülşah onu tek başına tamir etmek istemişti. Saat durmuş, zaman durmuş, Gülşah içeride kalmıştı. Dışarıdaki herkes de onu unutmuştu. Hadi, dedi Kuzey Usta, eve gidiyoruz. Ama Gülşah kapıdan geçemedi. Çünkü bu gece, hiç bitmiyordu. Ve kapı, yavaş yavaş kapanmaya başladı.
 
 ## 9. Bölüm: Dokuzuncu Gün
 **Eşya:** Yine cep saati
 
-> İlk gece gelen saat, aslında bozuk değildi. Geriye işliyordu, çünkü geri dönmesi gereken biri vardı. Kuzey Usta cep saatini çıkardı ve duran saatin içine taktı. Bir tık. Bir tık daha. Otuz yıldır ilk kez, saat on ikiyi bir geçti. Elif elini tuttu, birlikte kapıdan geçtiler. Sabah tabela değişmişti: Kuzey ve Elif, Tamirhane. O gece saat tam on ikide, kapı yine çaldı. Yerde bir kutu vardı. Üstünde bir not: Bu sefer, ikinizin dokuz günü var.
+> İlk gece gelen saat, aslında bozuk değildi. Geriye işliyordu, çünkü geri dönmesi gereken biri vardı. Kuzey Usta cep saatini çıkardı ve duran saatin içine taktı. Bir tık. Bir tık daha. Otuz yıldır ilk kez, saat on ikiyi bir geçti. Gülşah elini tuttu, birlikte kapıdan geçtiler. Sabah tabela değişmişti: Kuzey ve Gülşah Saat. O gece saat tam on ikide, kapı yine çaldı. Yerde bir kutu vardı. Üstünde bir not: Bu sefer, ikinizin dokuz günü var.

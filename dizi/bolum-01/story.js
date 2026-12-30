@@ -23,6 +23,19 @@ function clock(E, parent, r, dialMat, z = 0) {
   const hh = mk(r * 0.55, r * 0.09, 0.012), mm = mk(r * 0.82, r * 0.055, 0.024); E.cyl(r * 0.07, r * 0.07, 0.03, E.mat("#b8262e"), [0, 0, 0.03], { parent: g, center: true, rot: [Math.PI / 2, 0, 0] });
   return { g, set: (h, mn) => { hh.rotation.z = -h; mm.rotation.z = -mn; } };
 }
+/** küçük yuvarlak saat (çanlı: çalar saat) */
+function miniClock(E, parent, pos, r, col, dm, hour, bells) {
+  const g = E.group(parent, pos); E.cyl(r, r, 0.14, col, [0, 0, 0], { parent: g, center: true, rot: [Math.PI / 2, 0, 0], seg: 28 }); clock(E, g, r * 0.84, dm, 0.075).set((hour / 12) * 6.283, (hour * 5 % 12) / 12 * 6.283);
+  for (const s of [-1, 1]) { const l = E.box(0.04, r * 0.45, 0.05, "#2b2f3a", [s * r * 0.6, -r * 1.12, 0], { parent: g }); l.rotation.z = s * 0.4; if (bells) E.sphere(r * 0.34, "#e0b04a", [s * r * 0.55, r * 0.95, 0], { parent: g }); }
+}
+/** ahşap masa saati */
+function mantel(E, parent, pos, col, dm, hour, k = 1) {
+  const g = E.group(parent, pos); g.scale.setScalar(k); E.box(0.42, 0.05, 0.24, "#4a2f20", [0, 0, 0], { parent: g }); E.box(0.34, 0.34, 0.18, col, [0, 0.05, 0], { parent: g }); E.cyl(0.17, 0.17, 0.18, col, [0, 0.39, 0], { parent: g, center: true, rot: [Math.PI / 2, 0, 0], seg: 28 });
+  const c = E.group(g, [0, 0.33, 0]); clock(E, c, 0.135, dm, 0.095).set((hour / 12) * 6.283, (hour * 7 % 12) / 12 * 6.283);
+}
+function hourglass(E, parent, pos, col, k = 1) {
+  const g = E.group(parent, pos); g.scale.setScalar(k); for (const y of [0, 0.42]) E.cyl(0.16, 0.16, 0.04, col, [0, y, 0], { parent: g }); E.cyl(0.03, 0.13, 0.19, "#f2d28a", [0, 0.04, 0], { parent: g }); E.cyl(0.13, 0.03, 0.19, "#dff0f6", [0, 0.23, 0], { parent: g }); for (const s of [-1, 1]) E.cyl(0.015, 0.015, 0.4, col, [s * 0.14, 0.03, 0], { parent: g, seg: 6 });
+}
 function drawPhoto(E, g, w, h, look, blink, face) {
   g.save(); g.filter = "sepia(0.62) saturate(0.85)";
   g.fillStyle = "#b99b6b"; g.fillRect(0, 0, w, h); g.fillStyle = "#8f7448"; g.fillRect(0, h * 0.8, w, h * 0.2);
@@ -48,10 +61,10 @@ export function build(E) {
   const cols = ["#c2543f", "#e0a33c", "#3f7a9a", "#7a5a9a", "#5f9e5a", "#d9cbb3"];
   for (let r = 0; r < 4; r++) for (let i = 0; i < 4; i++) {
     const x = -0.92 + i * 0.61, y = 0.13 + r * 0.75, c = cols[(r * 3 + i * 2) % 6], k = (r + i * 3) % 4;
-    if (k === 0) { E.box(0.44, 0.34, 0.3, c, [x, y, 0.05], { parent: sh }); E.cyl(0.09, 0.09, 0.04, "#fbf3dc", [x - 0.08, y + 0.17, 0.21], { parent: sh, center: true, rot: [Math.PI / 2, 0, 0] }); }
-    else if (k === 1) { E.cyl(0.14, 0.18, 0.4, c, [x, y, 0.05], { parent: sh }); E.sphere(0.09, "#2b2f3a", [x, y + 0.45, 0.05], { parent: sh }); }
-    else if (k === 2) { E.box(0.2, 0.44, 0.3, c, [x - 0.1, y, 0.05], { parent: sh }); E.box(0.18, 0.36, 0.3, cols[(i + 1) % 6], [x + 0.12, y, 0.05], { parent: sh }); }
-    else { E.sphere(0.2, c, [x, y + 0.2, 0.05], { parent: sh }); }
+    if (k === 0) miniClock(E, sh, [x, y + 0.24, 0.1], 0.22, c, dm, r + i, true);
+    else if (k === 1) mantel(E, sh, [x, y, 0.05], c, dm, r * 2 + i);
+    else if (k === 2) hourglass(E, sh, [x, y, 0.05], c);
+    else miniClock(E, sh, [x, y + 0.24, 0.1], 0.22, c, dm, r * 3 + i, false);
   }
   // duvar saati: otuz yıldır 12'de duruyor
   const wc = E.group(null, [-0.35, 3.05, -3.4]); E.cyl(0.62, 0.62, 0.12, E.mat("#5a3420"), [0, 0, 0], { parent: wc, center: true, rot: [Math.PI / 2, 0, 0], seg: 40 }); clock(E, wc, 0.53, dm, 0.07).set(0, 0);
@@ -62,10 +75,9 @@ export function build(E) {
   S.counter(0, -0.7, { w: 4.6, col: "#8a5a36", top: "#c79a5b" }); S.hangLamp(0.1, 4.1, -0.9, { col: "#c2543f", i: 7 });
   R.fix = [];
   { // tezgâhtaki tamir edilmiş eşyalar
-    const a = E.group(null, [-1.12, 1.18, -0.75]); E.box(0.62, 0.42, 0.3, "#c2543f", [0, 0, 0], { parent: a }); E.cyl(0.13, 0.13, 0.03, "#fbf3dc", [-0.13, 0.22, 0.16], { parent: a, center: true, rot: [Math.PI / 2, 0, 0] }); E.box(0.02, 0.5, 0.02, "#2b2f3a", [0.24, 0.4, 0], { parent: a }); R.fix.push(a);
-    const b = E.group(null, [-0.62, 1.18, -0.5]); E.box(0.34, 0.36, 0.22, "#9aa3b2", [0, 0.12, 0], { parent: b }); E.box(0.26, 0.22, 0.2, "#d9dde6", [0, 0.5, 0], { parent: b }); for (const s of [-1, 1]) { E.sphere(0.035, E.mat("#ffcf4a", { emissive: "#ffb000", glow: 1 }), [s * 0.06, 0.62, 0.11], { parent: b }); E.box(0.09, 0.12, 0.14, "#5d6b7a", [s * 0.1, 0, 0], { parent: b }); } E.cyl(0.012, 0.012, 0.14, "#b8262e", [0, 0.72, 0], { parent: b }); R.fix.push(b);
-    const c = E.group(null, [0.66, 1.18, -0.5]); E.cyl(0.2, 0.24, 0.1, "#3f7a5a", [0, 0, 0], { parent: c }); E.cyl(0.025, 0.025, 0.42, "#e0b04a", [0, 0.1, 0], { parent: c }); E.cone(0.26, 0.26, E.mat("#ffe9a8", { emissive: "#ffcf6a", glow: 0.8 }), [0, 0.46, 0], { parent: c }); R.fix.push(c);
-    const d = E.group(null, [1.12, 1.18, -0.75]); E.cyl(0.2, 0.24, 0.42, "#3f7a9a", [0, 0, 0], { parent: d }); E.cone(0.2, 0.14, "#2b2f3a", [0, 0.42, 0], { parent: d }); const sp = E.box(0.24, 0.05, 0.06, "#3f7a9a", [0.3, 0.26, 0], { parent: d }); sp.rotation.z = 0.5; R.fix.push(d);
+    const at = (x, z) => { const g = E.group(null, [x, 1.18, z]); R.fix.push(g); return g; };
+    mantel(E, at(-1.12, -0.75), [0, 0, 0], "#7a4a2a", dm, 2, 1.35); miniClock(E, at(-0.62, -0.5), [0, 0.29, 0], 0.25, "#c2543f", dm, 10, true);
+    const c = at(0.66, -0.5); hourglass(E, c, [0, 0, 0], "#3f7a5a", 1.15); mantel(E, at(1.12, -0.75), [0, 0, 0], "#3f7a9a", dm, 4, 1.35);
   }
   // ============ gece sokağı (PX) ============
   E.ground(T.cobble("#8d8aa0"), 160, 0.22, [PX, -0.03, 0]);
@@ -81,7 +93,7 @@ export function build(E) {
   const warm = E.mat("#ffd98a", { emissive: "#ffb84a", glow: 0.75 });
   for (const [x, y, w, h] of [[2.15, 1.0, 1.7, 1.5], [-2.05, 1.0, 1.4, 1.5]]) { E.box(w + 0.2, h + 0.2, 0.1, "#5a3420", [x, y, 0.2], { parent: st }); E.box(w, h, 0.1, warm, [x, y + 0.1, 0.23], { parent: st }); E.box(0.07, h, 0.1, "#5a3420", [x, y + 0.1, 0.27], { parent: st }); }
   for (const x of [-2, 0.1, 2.2]) { E.box(1.1, 1.4, 0.1, "#5a3420", [x, 4.4, 0.18], { parent: st }); E.box(0.9, 1.2, 0.1, "#2a3560", [x, 4.5, 0.21], { parent: st }); }
-  E.label(T.sign("CİNS TAMİR", { bg: "#2f4a3a", fg: "#ffe9b8", border: "#e0b04a", size: 150 }), 2.7, 0.8, [0, 3.42, 0.27], { parent: st });
+  E.label(T.sign("KUZEY SAAT", { bg: "#2f4a3a", fg: "#ffe9b8", border: "#e0b04a", size: 128 }), 2.7, 0.8, [0, 3.42, 0.27], { parent: st });
   const pl = new THREE.PointLight(0xffc070, 9, 9, 2); pl.position.set(PX, 2.6, 1.7); E.scene.add(pl);
   S.row(PX - 42, PX - 4, -3.2, { seed: 4 }); S.row(PX + 3.8, PX + 42, -3.2, { seed: 8 });
   S.lamp(PX + 3.3, 1.6, { on: true }); S.lamp(PX - 4.4, 1.6, { on: true });
@@ -113,10 +125,10 @@ export function build(E) {
   const back = E.group(W, [0, 0, -0.09], Math.PI);
   R.phC = canvasTex(E, 900, 900, () => {}); R.phKey = ""; const ph = new THREE.Mesh(new THREE.CircleGeometry(0.47, 56), E.flat("#ffffff", { map: R.phC.t, fog: false })); ph.position.z = 0.012; back.add(ph);
   R.cover = E.group(back, [-0.54, 0, 0.03]); E.cyl(0.54, 0.54, 0.05, gold, [0.54, 0, 0.02], { parent: R.cover, center: true, rot: [Math.PI / 2, 0, 0], seg: 48 });
-  const eng = canvasTex(E, 512, 512, (g) => { g.strokeStyle = g.fillStyle = "#7a5410"; g.lineWidth = 9; g.beginPath(); g.arc(256, 256, 215, 0, 7); g.stroke(); g.lineWidth = 4; g.beginPath(); g.arc(256, 256, 195, 0, 7); g.stroke(); g.font = "900 150px CizgiFont, Nunito"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("C · E", 256, 264); });
+  const eng = canvasTex(E, 512, 512, (g) => { g.strokeStyle = g.fillStyle = "#7a5410"; g.lineWidth = 9; g.beginPath(); g.arc(256, 256, 215, 0, 7); g.stroke(); g.lineWidth = 4; g.beginPath(); g.arc(256, 256, 195, 0, 7); g.stroke(); g.font = "900 150px CizgiFont, Nunito"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("K · G", 256, 264); });
   R.eng = E.plane(1, 1, E.flat("#ffffff", { map: eng.t, transparent: true }), [0.54, 0, 0.05], { parent: R.cover, noink: true, noShadow: true });
   // ============ karakterler ============
-  E.actor("cins", { shirt: "#d9a441", apron: "#3f5f8a", pants: "#4a4258", hat: "cap", hatCol: "#54708f", moustache: "#8f8a88", glasses: true, skin: "#f0d0b0", seed: 21, build: "stout" });
+  E.actor("kuzey", { shirt: "#d9a441", apron: "#3f5f8a", pants: "#4a4258", hat: "cap", hatCol: "#54708f", moustache: "#8f8a88", glasses: true, skin: "#f0d0b0", seed: 21, build: "stout" });
 }
 
 const nameCard = (g, w, title, sub, a) => {
@@ -137,7 +149,12 @@ function setNote(f) {
 }
 function setPhoto(E, look, blink, face) { const key = `${Math.round(look * 10)}${blink}${face}`; if (key === R.phKey) return; R.phKey = key; const g = R.phC.c.getContext("2d"); drawPhoto(E, g, 900, 900, look, blink, face); R.phC.t.needsUpdate = true; }
 
-export function frame(f, E) {
+// Zaman eşlemesi: [yeni ses karesi, sahne karesi]. Sahneler kelimelere bu tabloyla oturur.
+const MAP = [[0, 0], [40.8, 39.0], [97.8, 90.0], [140.4, 142.8], [195.6, 198.6], [267.6, 278.4], [315.6, 324.6], [380.4, 380.4], [456.0, 457.8], [512.4, 494.4], [547.8, 534.0], [613.8, 583.8], [690.0, 676.2], [777.0, 768.0], [828.6, 820.8], [919.2, 918.6], [982.2, 981.0], [1132.2, 1131.0]];
+const warp = (f) => { let i = 0; while (i < MAP.length - 2 && f > MAP[i + 1][0]) i++; const [a, b] = MAP[i], [c, d] = MAP[i + 1]; return b + ((f - a) * (d - b)) / (c - a); };
+
+export function frame(realF, E) {
+  const f = warp(realF);
   const X = E.X, { name, t } = shotAt(f), A = [], FX = [], TAU = Math.PI * 2;
   const st = (o = {}) => ({ blink: E.blink(f, 3), ...E.idle(f, 3), ...o });
   let cam, light = "interior", dof = { focus: 4, amount: 0 }, flash = 0, focusPt = null, fade = 1, ov = null;
@@ -155,18 +172,18 @@ export function frame(f, E) {
       light = "night"; R.outDoor.rotation.y = -1.9;
       const j = f % 26 < 9 ? 1 : 0, hop = j * Math.abs(Math.sin(f * 1.05)) * 0.07;
       R.box.visible = true; R.box.position.set(PX + 0.1, 0.14 + hop, 0.95); R.box.scale.setScalar(0.85); R.box.rotation.set(0, -0.3, j * Math.sin(f * 1.3) * 0.06); R.lid.position.y = 0.62 + j * 0.09 * Math.abs(Math.sin(f * 1.6)); R.glow.visible = true;
-      A.push({ id: "cins", pos: [PX - 0.05, 0.12, -0.25], st: st({ face: f < 40 ? "shock" : "scared", arms: f < 40 ? "up" : "shrug", look: 0 }) });
+      A.push({ id: "kuzey", pos: [PX - 0.05, 0.12, -0.25], st: st({ face: f < 40 ? "shock" : "scared", arms: f < 40 ? "up" : "shrug", look: 0 }) });
       cam = E.camAt(f, [{ f: 0, pos: [PX + 0.75, 1.55, 4.9], look: [PX, 1.12, 0], fov: 40 }, { f: 88, pos: [PX + 0.35, 1.35, 3.7], look: [PX, 1.1, 0], fov: 40 }]);
       FX.push({ kind: "sparkle", pos: [PX + 0.62, 1.0, 1.1], size: 0.55, t: t / 30 }, { kind: "sparkle", pos: [PX - 0.45, 0.85, 1.2], size: 0.45, t: t / 30 + 0.5 });
       dof = { focus: [PX, 1.2, 0.3], amount: 8 }; focusPt = [PX, 0, 0]; break;
     }
     case "intro": {
-      A.push({ id: "cins", pos: [0, 0.38, -1.6], st: st({ face: "smug", arms: "cross", look: 0.1 }) });
+      A.push({ id: "kuzey", pos: [0, 0.38, -1.6], st: st({ face: "smug", arms: "cross", look: 0.1 }) });
       cam = E.camAt(f, [{ f: 88, pos: [-0.9, 2.1, 3.7], look: [-0.05, 1.9, -1.8], fov: 42 }, { f: 141, pos: [-0.3, 2.05, 2.5], look: [-0.02, 1.95, -1.8], fov: 42 }]);
-      dof = { focus: [0, 1.7, -1.4], amount: 4 }; ov = (g, w) => nameCard(g, w, "Cins Usta", "Her şeyi tamir eder", X.easeOut(X.span(f, 99, 110))); break;
+      dof = { focus: [0, 1.7, -1.4], amount: 4 }; ov = (g, w) => nameCard(g, w, "Kuzey Usta", "Saat tamircisi", X.easeOut(X.span(f, 99, 110))); break;
     }
     case "skills": {
-      A.push({ id: "cins", pos: [0.0, 0.38, -1.6], st: st({ face: f > 172 ? "laugh" : "determined", arms: f > 172 ? "cheer" : "hold", look: Math.sin(t / 6) }) });
+      A.push({ id: "kuzey", pos: [0.0, 0.38, -1.6], st: st({ face: f > 172 ? "laugh" : "determined", arms: f > 172 ? "cheer" : "hold", look: Math.sin(t / 6) }) });
       R.fix.forEach((g, i) => { const f0 = 145 + i * 9, p = X.span(f, f0, f0 + 14); g.position.y = 1.18 + 0.38 * Math.sin(Math.PI * p) + (f > f0 + 14 ? 0.035 * Math.abs(Math.sin(f / 5 + i)) : 0); g.rotation.z = 0.25 * Math.sin(p * TAU); if (f > f0 && f < f0 + 26) FX.push({ kind: "sparkle", pos: [g.position.x + 0.2, 2.0, -0.3], size: 0.4, t: (f - f0) / 26 }); });
       cam = E.camAt(f, [{ f: 141, pos: [-1.3, 2.3, 3.0], look: [-0.35, 1.72, -1], fov: 46 }, { f: 196, pos: [0.9, 2.25, 3.5], look: [0.12, 1.75, -1], fov: 46 }]);
       dof = { focus: [0, 1.4, -0.8], amount: 4 }; break;
@@ -178,21 +195,21 @@ export function frame(f, E) {
     }
     case "knock": {
       const k = [251, 258, 265].reduce((s, q) => s + (f >= q && f < q + 4 ? 1 : 0), 0); R.inDoor.position.x = -2.9 + k * 0.05 * (f % 2 ? 1 : -1);
-      A.push({ id: "cins", pos: [-1.3, 0.38, -1.9], st: st({ face: f < 254 ? "neutral" : "shock", arms: f < 254 ? "hang" : "up", look: -0.9, bob: f < 254 ? 0 : -14 * X.back(X.span(f, 254, 260)) }) });
+      A.push({ id: "kuzey", pos: [-1.3, 0.38, -1.9], st: st({ face: f < 254 ? "neutral" : "shock", arms: f < 254 ? "hang" : "up", look: -0.9, bob: f < 254 ? 0 : -14 * X.back(X.span(f, 254, 260)) }) });
       cam = E.camAt(f, [{ f: 249, pos: [-1.6, 2.0, 2.2], look: [-1.95, 1.7, -3], fov: 46 }, { f: 277, pos: [-1.7, 1.95, 1.7], look: [-2.0, 1.72, -3], fov: 45 }]); shk(251, 0.05, 6); shk(258, 0.05, 6);
       if (k) FX.push({ kind: "lines", pos: [-2.25, 2.45, -3.0], size: 0.6, t: 0 }); FX.push({ kind: "exclaim", pos: [-0.95, 3.0, -1.7], size: 0.55 * X.back(X.span(f, 254, 261)) + 0.001 }); dof = { focus: [-1.6, 1.6, -2.2], amount: 3 }; break;
     }
     case "nobody": {
       light = "night"; R.outDoor.rotation.y = -1.9 * X.easeOut(X.span(f, 277, 288));
       const lk = X.keyed(f, [[290, 0], [297, -1], [306, -1], [313, 1], [322, 1]]);
-      A.push({ id: "cins", pos: [PX, 0.12, X.keyed(f, [[277, -0.7], [292, 0.1]])], st: st({ face: "think", arms: f > 300 ? "shrug" : "hang", look: lk, headTilt: lk * 7 }) });
+      A.push({ id: "kuzey", pos: [PX, 0.12, X.keyed(f, [[277, -0.7], [292, 0.1]])], st: st({ face: "think", arms: f > 300 ? "shrug" : "hang", look: lk, headTilt: lk * 7 }) });
       cam = E.camAt(f, [{ f: 277, pos: [PX - 0.6, 1.9, 5.6], look: [PX, 1.55, 0], fov: 42 }, { f: 323, pos: [PX - 0.25, 1.8, 4.5], look: [PX, 1.55, 0], fov: 42 }]);
       if (f > 299) FX.push({ kind: "question", pos: [PX + 0.5, 2.62, 0.35], size: 0.5 * X.back(X.span(f, 299, 307)) + 0.001 }); dof = { focus: [PX, 1.5, 0], amount: 4 }; focusPt = [PX, 0, 0]; break;
     }
     case "box": {
       light = "night"; R.outDoor.rotation.y = -1.9; const p = X.back(X.span(f, 351, 360));
       R.box.visible = true; R.box.position.set(PX + 0.1, 0.14, 1.0); R.box.rotation.y = -0.35; R.box.scale.setScalar(0.85 + 0.06 * Math.sin(Math.PI * X.span(f, 351, 362)));
-      A.push({ id: "cins", pos: [PX - 0.1, 0.12, -0.15], st: st({ face: "wow", arms: "think", look: 0.2, headTilt: 6 }) });
+      A.push({ id: "kuzey", pos: [PX - 0.1, 0.12, -0.15], st: st({ face: "wow", arms: "think", look: 0.2, headTilt: 6 }) });
       cam = E.camAt(f, [{ f: 323, pos: [PX - 0.5, 1.75, 4.3], look: [PX, 1.35, 0], fov: 42 }, { f: 362, pos: [PX + 0.55, 1.15, 3.6], look: [PX + 0.05, 0.85, 0.7], fov: 42 }, { f: 379, pos: [PX + 0.55, 1.1, 3.4], look: [PX + 0.05, 0.82, 0.7], fov: 42 }]);
       FX.push({ kind: "sparkle", pos: [PX + 0.62, 0.95, 1.3], size: 0.45 * p + 0.001, t: t / 30 }); dof = { focus: [PX, 0.6, 1], amount: 7 }; focusPt = [PX, 0, 0]; break;
     }
@@ -208,12 +225,12 @@ export function frame(f, E) {
       shk(470, 0.03, 6); shk(492, 0.06, 9); light = ["interior", "dramatic", 0.7 * X.span(f, 490, 510)]; dof = { focus: [NX, 1.5, 0], amount: 7 }; break;
     }
     case "laugh": {
-      const l = f > 545; A.push({ id: "cins", pos: [0, 0.38, -1.6], st: st({ face: l ? "laugh" : "smug", arms: "holdR", look: 0.2, bob: l ? 12 * Math.abs(Math.sin(f / 3.2)) : 0, headTilt: l ? 6 * Math.sin(f / 5) : 0, prop: { kind: "paper", hand: "r" } }) });
+      const l = f > 545; A.push({ id: "kuzey", pos: [0, 0.38, -1.6], st: st({ face: l ? "laugh" : "smug", arms: "holdR", look: 0.2, bob: l ? 12 * Math.abs(Math.sin(f / 3.2)) : 0, headTilt: l ? 6 * Math.sin(f / 5) : 0, prop: { kind: "paper", hand: "r" } }) });
       cam = E.camAt(f, [{ f: 533, pos: [0.5, 2.1, 2.4], look: [0.03, 1.78, -1.6], fov: 42 }, { f: 583, pos: [0.3, 2.05, 1.8], look: [0.03, 1.74, -1.6], fov: 42 }]); dof = { focus: [0, 1.7, -1.5], amount: 5 }; break;
     }
     case "repair": {
       R.watch.visible = true; R.watch.scale.setScalar(0.34); R.watch.position.set(0, 1.42 + 0.02 * Math.sin(f / 2), -0.65); R.watch.rotation.z = 0.12 * Math.sin(f / 4); R.crack.visible = f < 612;
-      A.push({ id: "cins", pos: [0, 0.38, -1.6], st: st({ face: "determined", arms: Math.floor(f / 4) % 2 ? [[40, 60], [22, 96]] : [[22, 96], [40, 60]], look: 0, headTilt: 4 * Math.sin(f / 3), bob: 5 * Math.sin(f / 2) }) });
+      A.push({ id: "kuzey", pos: [0, 0.38, -1.6], st: st({ face: "determined", arms: Math.floor(f / 4) % 2 ? [[40, 60], [22, 96]] : [[22, 96], [40, 60]], look: 0, headTilt: 4 * Math.sin(f / 3), bob: 5 * Math.sin(f / 2) }) });
       for (let i = 0; i < 3; i++) { const q = ((f - 583) / 11 + i / 3) % 1; FX.push({ kind: "stars", pos: [(i - 1) * 0.3, 1.5 + q * 0.4, -0.4], size: 0.3 + 0.2 * q, t: q }); }
       cam = E.camAt(f, [{ f: 583, pos: [-0.7, 2.15, 2.4], look: [0, 1.85, -1.2], fov: 42 }, { f: 630, pos: [0.4, 2.1, 1.9], look: [0, 1.82, -1.2], fov: 42 }]); dof = { focus: [0, 1.55, -0.8], amount: 4 }; break;
     }
@@ -229,7 +246,7 @@ export function frame(f, E) {
     }
     case "worry": {
       run(); light = "dramatic"; R.watch.visible = true; R.watch.scale.setScalar(0.38); R.watch.position.set(0.4, 1.62 + 0.03 * Math.sin(f / 5), -0.6); R.watch.rotation.set(0, 0.2, 0.08 * Math.sin(f));
-      A.push({ id: "cins", pos: [-0.24, 0.38, -1.6], st: st({ face: "nervous", arms: "shrug", look: 0.7, sweat: true }) }); FX.push({ kind: "question", pos: [-0.62, 2.95, -1.4], size: 0.42 * X.back(X.span(f, 733, 741)) + 0.001 });
+      A.push({ id: "kuzey", pos: [-0.24, 0.38, -1.6], st: st({ face: "nervous", arms: "shrug", look: 0.7, sweat: true }) }); FX.push({ kind: "question", pos: [-0.62, 2.95, -1.4], size: 0.42 * X.back(X.span(f, 733, 741)) + 0.001 });
       cam = E.camAt(f, [{ f: 728, pos: [0.4, 2.1, 2.4], look: [0.02, 1.95, -1.5], fov: 42 }, { f: 766, pos: [0.25, 2.05, 1.9], look: [0.02, 1.95, -1.5], fov: 42 }]); dof = { focus: [0, 1.6, -1.2], amount: 5 }; break;
     }
     case "lid": {
@@ -238,7 +255,7 @@ export function frame(f, E) {
     }
     case "freeze": {
       light = "dramatic"; flash = 0.95 * (1 - X.span(f, 797, 803)); const fr = f >= 807;
-      A.push({ id: "cins", pos: [0, 0.38, -1.6], tint: fr ? "#a9c8ff" : undefined, st: { face: "shock", arms: "up", look: 0, bob: fr ? 0 : 5 * Math.sin(f) } });
+      A.push({ id: "kuzey", pos: [0, 0.38, -1.6], tint: fr ? "#a9c8ff" : undefined, st: { face: "shock", arms: "up", look: 0, bob: fr ? 0 : 5 * Math.sin(f) } });
       cam = E.camAt(f, [{ f: 797, pos: [0, 2.1, 1.9], look: [0, 1.75, -1.6], fov: 42 }, { f: 821, pos: [0, 2.15, 0.9], look: [0, 1.7, -1.6], fov: 42 }]); shk(807, 0.05, 7); if (fr) FX.push({ kind: "exclaim", pos: [0.5, 3.0, -1.3], size: 0.5 * X.back(X.span(f, 807, 813)) + 0.001 }); dof = { focus: [0, 1.8, -1.6], amount: 7 }; break;
     }
     case "photo": case "girl": {
