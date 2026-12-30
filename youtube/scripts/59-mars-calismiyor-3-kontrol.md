@@ -1,7 +1,8 @@
 # Shorts 59 — Marş basıyor, motor çalışmıyor: 3 kontrol (Bölüm 59)
 
 Neden bu konu (2026-12-30): konu-sirasi.md'de sıradaki madde. Kanal sahibi 30 Aralık: "Yeni araçlarla bir sonraki videoyu yap".
-Gerçek görüntü sürümü (kanal sahibi 30 Aralık: "Tamamı gerçek bir video yap"): Mixkit ücretsiz stok video (Mixkit Free License, atıf gerekmez), 4K motosiklet atölyesi çekimleri 9:16 kesildi; yazılar ve maskotlu CTA motion-reel ile üstüne (reel/marsreal). 3D denemeler (sets/sunset.js, realroad.js) arşivde.
+Gerçek görüntü sürümü (kanal sahibi 30 Aralık: "Tamamı gerçek bir video yap"): Mixkit ücretsiz stok video (Mixkit Free License, atıf gerekmez), 4K motosiklet atölyesi çekimleri 9:16 kesildi; yazılar ve maskotlu CTA motion-reel ile üstüne (reel/marsreal). 3D denemeler (sets/sunset.js, realroad.js) arşivde. Kontrol 3 yan ayaklık: Coverr "a motorcyclist bringing his vehicle to a halt" (Coverr ücretsiz lisans).
+DENEME (kanal sahibi 30 Aralık: "deneme için yayınlayalım izlenme ve beğenme sayısına göre karar verelim"): gerçek görüntü formatı; 48 saat sonra izlenme/beğeni Bölüm 57 ve 58 ile karşılaştırılacak.
 Büyüme kuralı 8: seslendirme "Bölüm" ile başlamaz, ilk cümle sonucu söyler. Sayı yok. Güvenlik notu var (elektrik + yakıt).
 Başlık kalıbı bir önceki videodan farklı (soru değil, durum + "3 kontrol"). Sıradaki konu hiçbir yerde söylenmez.
 Ses: ElevenLabs Yolcu · eleven_v4 · TEK okuma · 28,9 sn · ~199 kredi (youtube/audio/59-mars-yolcu.mp3)
