@@ -1,12 +1,12 @@
 # Shorts 59 — Marş basıyor, motor çalışmıyor: 3 kontrol (Bölüm 59)
 
 Neden bu konu (2026-12-30): konu-sirasi.md'de sıradaki madde. Kanal sahibi 30 Aralık: "Yeni araçlarla bir sonraki videoyu yap".
-Yeni araçlar: gün batımı gökyüzü (three.js Sky, atmosferik saçılma), fastnoise-lite ile prosedürel çimen/tepe dokusu ve yer değiştirmeli tepeler,
-ez-tree fraktal ağaçlar, deterministik parçacıklar (buji kıvılcımı, hortumda yakıt damlaları, egzoz dumanı), bloom.
+Gerçekçi sürüm (kanal sahibi 30 Aralık: "çok yapmacık ... gerçek dokularla yap"): Poly Haven gerçek fotoğraf ortamı camdeboo_road (CC0, 4k HDR ışık + 8k fotoğraf zemin kubbesi), gerçek gölge, fiziksel tabanlı motor malzemeleri (vernikli boya, krom, alüminyum, kauçuk),
+deterministik parçacıklar (buji kıvılcımı, hortumda yakıt, egzoz dumanı), parça işaret halkaları. İlk deneme (procedural gökyüzü/ağaç) yapmacık bulundu: sets/sunset.js arşivde.
 Büyüme kuralı 8: seslendirme "Bölüm" ile başlamaz, ilk cümle sonucu söyler. Sayı yok. Güvenlik notu var (elektrik + yakıt).
 Başlık kalıbı bir önceki videodan farklı (soru değil, durum + "3 kontrol"). Sıradaki konu hiçbir yerde söylenmez.
 Ses: ElevenLabs Yolcu · eleven_v4 · TEK okuma · 28,9 sn · ~199 kredi (youtube/audio/59-mars-yolcu.mp3)
-Görüntü: reel/mars3d (motion-reel 3D, sets/sunset.js) · 1080x1920 · 30 fps
+Görüntü: reel/mars3d (motion-reel 3D, sets/realroad.js) · 1080x1920 · 30 fps
 
 ```
 Marşa basıp durursan aküyü de bitirirsin. Motor dönüyor ama çalışmıyorsa şu üç şeye bak.

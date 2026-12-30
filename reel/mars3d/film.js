@@ -2,7 +2,7 @@
 // The voice-over (audio/vo.wav, placed at +0.3 s) is the clock: scenes start on its words (ElevenLabs word timings).
 import * as M from './lib/motion.js';
 import * as G from './lib/gl.js';
-import { sunsetSet } from './sets/sunset.js';
+import { realroadSet } from './sets/realroad.js';
 
 const { W, H, E, prog, lerp, clamp, font, text, rrect, hash01 } = M;
 const C = { yel: '#F5C518', navy: '#0C142A', red: '#E74C3C', grn: '#2ECC71', wht: '#FFFFFF', gry: '#96A0B6', card: 'rgba(30,44,82,0.88)' };
@@ -212,13 +212,26 @@ function card(ctx, s2, y, t, t0, ok, x0 = 200) {
   if (ok) check(ctx, W - x0 - 65, y + 52, 32); else cross(ctx, W - x0 - 65, y + 52, 32, 1);
   ctx.restore();
 }
+// callout ring around a 3-D point (projected with the set camera), with a short label
+const PTS = { tap: [-0.02, 0.8, 0.14], plug: [-0.12, 0.76, 0.17], stand: [0.03, 0.47, 0.13] };
+function mark(ctx, key, t, t0, label) {
+  const p = E.outBack(prog(t, t0, t0 + 0.45), 1.8); if (p <= 0 || !SET) return;
+  const v = new G.THREE.Vector3(...PTS[key]).project(SET.camera); const x = (v.x * 0.5 + 0.5) * W, y = (-v.y * 0.5 + 0.5) * H;
+  ctx.save(); ctx.globalAlpha = clamp(p * 1.5);
+  const r = 95 * p + 6 * Math.sin(t * 5);
+  ctx.lineWidth = 9; ctx.strokeStyle = C.yel; ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 14;
+  ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.stroke();
+  if (label) { ctx.font = font(40, 900, D); const tw = ctx.measureText(label).width + 50, ly = y + r + 30;
+    rrect(ctx, x - tw / 2, ly, tw, 64, 32); ctx.fillStyle = C.yel; ctx.fill(); ctx.fillStyle = C.navy; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, x, ly + 34); }
+  ctx.restore();
+}
 // ------------------------------------------------------------------ the film
 M.film({
   fonts: [font(100, 900, D), font(40, 700, UI)],
   images: { maskot: 'assets/maskot.png' },
   hits: HITS,
   samples: 1,
-  async init(ctx, IMG) { await G.initGL({ exposure: 0.95 }); SET = await sunsetSet(); MASKOT = IMG.maskot; },
+  async init(ctx, IMG) { await G.initGL({ exposure: 0.95 }); SET = await realroadSet(); MASKOT = IMG.maskot; },
   draw(ctx, u, t) {
     ctx.fillStyle = '#070b16'; ctx.fillRect(0, 0, W, H);
     G.renderSet(ctx, SET, t, u, state(t));
@@ -237,18 +250,21 @@ M.film({
     } else if (t < SC[2]) {                                              // 1
       tag(ctx, 'KONTROL 1', 150, t, SC[1]);
       title(ctx, ['Yakıt musluğu'], 270, 92, t, SC[1] + 0.05);
+      mark(ctx, 'tap', t, SC[1] + 0.3, t < w(9.3) ? 'KAPALI' : 'AÇIK');
       pill(ctx, 'KAPALI MI?', 1400, C.red, C.wht, 46, prog(t, w(8.0), w(8.3)));
       pill(ctx, 'DEPO BOŞ MU?', 1560, C.card, C.wht, 46, prog(t, w(8.88), w(9.2)));
       dots(ctx, 1);
     } else if (t < SC[3]) {                                              // 2
       tag(ctx, 'KONTROL 2', 150, t, SC[2]);
       title(ctx, ['Buji'], 270, 100, t, SC[2] + 0.05);
+      mark(ctx, 'plug', t, SC[2] + 0.3, '');
       pill(ctx, 'ISLAK YA DA KİRLİ', 1400, C.card, C.wht, 44, prog(t, w(10.96), w(11.3)));
       pill(ctx, 'KIVILCIM ZAYIF', 1560, C.red, C.wht, 46, prog(t, w(12.48), w(12.8)));
       dots(ctx, 2);
     } else if (t < SC[4]) {                                              // 3
       tag(ctx, 'KONTROL 3', 150, t, SC[3]);
       title(ctx, ['Emniyet şalteri'], 270, 92, t, SC[3] + 0.05);
+      if (t < w(17.4)) mark(ctx, 'stand', t, SC[3] + 0.3, 'SEHPA AÇIK');
       card(ctx, 'Yan sehpa açık', 1480, t, w(14.44), false, 150);
       card(ctx, 'Debriyaj şalteri', 1615, t, w(15.44), false, 150);
       dots(ctx, 3);
