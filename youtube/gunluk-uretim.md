@@ -52,5 +52,5 @@ Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye d
 Kanal sahibi Bölüm 57 için: "kurgu ve metin, başlangıç, sonuç çok güzel ama bulanık görünen yerler var ve arkadaki müzik çok komik".
 - Yeni çizgi film projesi reel/stop-isinca-cizgi'den kopyalanır (engine/ ve tools/ düzeltilmiş hâlleriyle), kit şablonundan değil.
 - Bulanıklık: alan derinliği engine.js'te `DOF_K` = 0.25 ile kısıldı; story.js'te dof.amount 0-3 arası kalsın, arka plan okunur olsun.
-- Müzik: sound.json'da `"style": "atolye"` (sakin lo-fi, 84 bpm), level_db -18. "mischief" ve "happy" kullanılmaz.
+- Müzik (kanal sahibi onayladı: "denenebilir"): sound.json'da `"style": "atolye"` (sakin lo-fi, 84 bpm), level_db -18. "mischief" ve "happy" kullanılmaz.
 - İkonlar (✕ / ✓) numara etiketinin (1/2/3 chip) üstüne binmesin.
