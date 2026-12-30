@@ -16,5 +16,9 @@ for r in TokisanGames/Terrain3D Zylann/godot_voxel RodZill4/material-maker guill
 (cd ozz-animation && "$CM" -S . -B build -DCMAKE_BUILD_TYPE=Release -Dozz_build_samples=OFF -Dozz_build_howtos=OFF -Dozz_build_tests=OFF -Dozz_build_fbx=OFF >/dev/null && "$CM" --build build -j8 >/dev/null)
 (cd Terrain3D && git submodule update -q --init --depth 1 && scons -j8 target=template_release >/dev/null)
 (cd godot_voxel && GODOT_CPP_PATH="$HEDEF/godot-cpp-4.5" scons -j8 target=template_release >/dev/null)
+# Godot editör sürümü "debug" kitaplık adını arar: derlenen release .so'ları ona bağla
+T=Terrain3D/project/addons/terrain_3d; ln -sf libterrain.linux.release.x86_64.so $T/bin/libterrain.linux.debug.x86_64.so
+V=godot_voxel/project/addons/zylann.voxel/voxel.gdextension
+grep -q '^linux.x86_64' $V || sed -i '/^\[libraries\]/a linux.x86_64 = "res://addons/zylann.voxel/bin/libvoxel.linux.template_release.x86_64.so"' $V
 (cd material-maker && ../godot --headless --import --path . >/dev/null 2>&1 || true)
 echo "kuruldu: $HEDEF"

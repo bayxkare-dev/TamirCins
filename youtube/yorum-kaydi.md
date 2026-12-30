@@ -68,3 +68,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-29 09:20 · IG/TT · yeni yorum yok · YT: Windsor YouTube günlük API kotası dolu (11:00 TSİ'de sıfırlanır), öğlen tekrar bakılacak
 - 2026-12-29 13:20 · YT/IG/TT · yeni yorum yok
 - 2026-12-29 21:20 · YT/IG/TT · yeni yorum yok
+- 2026-12-30 13:45 · YT/IG/TT · yeni yorum yok (sabah ve öğle kontrolü birlikte)

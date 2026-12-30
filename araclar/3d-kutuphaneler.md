@@ -37,3 +37,16 @@ python3 -m venv .venv && .venv/bin/pip install dukpy jsmin
 source emsdk/emsdk_env.sh && .venv/bin/python build.py
 ```
 Çıktı Release/ klasörüne düşer (effekseer.min.js + effekseer.wasm); TamirCins'te reel/vendor/effekseer/ altına kopyalanır.
+
+## Godot ve C/C++ araçları (`bash araclar/oyun-motoru-kur.sh`, ~30 dk)
+Kurulum yeri /home/user/araclar-ext (kapsayıcı geçici; yeni oturumda betik yeniden çalıştırılır). 2026-12-30 kontrolü:
+| Araç | Durum |
+|---|---|
+| Godot 4.8 (headless) | çalışıyor: `araclar-ext/godot --headless` |
+| Terrain3D | derlendi, Godot'ta `Terrain3D` sınıfı yükleniyor (araclar-ext/Terrain3D/project/addons/terrain_3d) |
+| Voxel Tools | GDExtension olarak derlendi, `VoxelTerrain`/`VoxelLodTerrain` yükleniyor (araclar-ext/godot_voxel/project/addons/zylann.voxel) |
+| Material Maker | kaynak Godot 4.8 ile içe aktarıldı (headless; arayüzü ekran ister) |
+| ozz-animation | derlendi: kütüphaneler + gltf2ozz / dump2ozz araçları |
+| raylib | derlendi: libraylib.a |
+Not: Godot sahneleri headless modda görüntü render edemez (ekran kartı/ekran yok); videolarda bunlar
+sahne/arazi/model üretmek ve dışa aktarmak (glTF) için kullanılır, son render three.js'te yapılır.
