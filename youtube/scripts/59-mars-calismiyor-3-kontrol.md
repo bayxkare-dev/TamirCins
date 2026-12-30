@@ -16,7 +16,7 @@ Bir: Yakıt musluğu kapalı ya da depo boş.
 Buji bakarken kontak kapalı olsun, benzin kokusu varsa kıvılcım denemesi yapma. Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi unutma.
 ```
 
-## Yükleme (planlı: 2026-12-31 12:00 TSİ, doğrudan YouTube API)
+## Yükleme (ara yayın: 2026-12-30 ~15:40 TSİ, kanal sahibi: "Test için ara yayın yayınlayabilirsin tek seferlik"; doğrudan YouTube API)
 **Başlık:** Marş basıyor, motor çalışmıyor: 3 kontrol 🔋 #shorts
 **Açıklama:**
 TamirCins Bölüm 59
@@ -34,3 +34,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 **Kategori:** 2
 
 ## Yayın
+2026-12-30 ~15:40 TSİ · YouTube · https://youtube.com/shorts/gVYxWUGF6Yo · public · açıklama ve başlık dosyayla birebir aynı (same: true). Tek seferlik ara yayın; 31 Aralık 12:00 görevi kapatıldı, o saat için gece hazırlığı yeni video üretir.
