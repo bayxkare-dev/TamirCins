@@ -1,0 +1,156 @@
+{
+ "emanet": {
+  "alt": "EMANET, animasyon gerilim dizisi. Tüm bölümler oynatma listesinde.\n\n#shorts #emanet #animasyon #gerilim",
+  "etiket": [
+   "emanet",
+   "emanet dizisi",
+   "animasyon",
+   "türkçe animasyon",
+   "gerilim",
+   "gizem",
+   "kısa hikaye",
+   "seçimli hikaye",
+   "animasyon dizi"
+  ]
+ },
+ "kuyruk": [
+  {
+   "id": "11",
+   "dizi": "tamirhane",
+   "gun": "2027-01-01",
+   "yayin": "2027-01-02T18:00"
+  },
+  {
+   "id": "12",
+   "dizi": "tamirhane",
+   "gun": "2027-01-01",
+   "yayin": "2027-01-02T20:00"
+  },
+  {
+   "id": "13",
+   "dizi": "tamirhane",
+   "gun": "2027-01-01",
+   "yayin": "2027-01-03T10:00"
+  },
+  {
+   "id": "14",
+   "dizi": "tamirhane",
+   "gun": "2027-01-01",
+   "yayin": "2027-01-03T12:00"
+  },
+  {
+   "id": "15",
+   "dizi": "tamirhane",
+   "gun": "2027-01-02",
+   "yayin": "2027-01-03T14:00"
+  },
+  {
+   "id": "16",
+   "dizi": "tamirhane",
+   "gun": "2027-01-02",
+   "yayin": "2027-01-03T16:00"
+  },
+  {
+   "id": "17",
+   "dizi": "tamirhane",
+   "gun": "2027-01-02",
+   "yayin": "2027-01-03T18:00"
+  },
+  {
+   "id": "18",
+   "dizi": "tamirhane",
+   "gun": "2027-01-02",
+   "yayin": "2027-01-03T20:00"
+  },
+  {
+   "id": "emanet-1",
+   "dizi": "emanet",
+   "gun": "2027-01-03",
+   "yayin": "2027-01-04T20:00",
+   "baslik": "Emaneti Bırakan Adam 10 Yıl Önce Ölmüş 📦 Kutu mu, Kapı mı? | EMANET 1",
+   "aciklama": "Emanetçi Cemal'in tek kuralı var: Emanet açılmaz. Ama kutuyu bırakan adam on yıl önce ölmüş ve şimdi kutu içeriden çalınıyor. 📦\n\nKararı sen ver: KUTU mu, KAPI mı? 2. bölüm çoğunluğun seçimiyle başlayacak. 👇",
+   "video": "emanet/bolum-01/emanet-bolum-01.mp4",
+   "kapak": "emanet/kapaklar/kapak-1.jpg"
+  },
+  {
+   "id": "emanet-2-kutu",
+   "dizi": "emanet",
+   "gun": "2027-01-03",
+   "yayin": "2027-01-05T18:00",
+   "baslik": "Kutuyu Açtın: İçinden Vuran Şey El Değildi 📦 | EMANET 2 · KUTU",
+   "aciklama": "KUTU diyenlerin yolu. Kuralı ilk kez bozdun ve kapağı kaldırdın. İçinden çıkan defterin kırkıncı satırında tek kelime var. 📦\n\nYorumlara tek kelime yaz: KAÇARDIM mı, SORARDIM mı? 👇",
+   "video": "emanet/bolum-02-kutu/emanet-bolum-02-kutu.mp4",
+   "kapak": "emanet/kapaklar/kapak-2-kutu.jpg"
+  },
+  {
+   "id": "emanet-2-kapi",
+   "dizi": "emanet",
+   "gun": "2027-01-04",
+   "yayin": "2027-01-05T20:00",
+   "baslik": "Kapıyı Açtın: İçeri Giren Adam İz Bırakmadı 🚪 | EMANET 2 · KAPI",
+   "aciklama": "KAPI diyenlerin yolu. Şapkalı adam sırılsıklam ama bastığı yer kupkuru. Kutuya değil, sana bakıyor. 🚪\n\nYorumlara tek kelime yaz: KAÇARDIM mı, SORARDIM mı? 👇",
+   "video": "emanet/bolum-02-kapi/emanet-bolum-02-kapi.mp4",
+   "kapak": "emanet/kapaklar/kapak-2-kapi.jpg"
+  },
+  {
+   "id": "emanet-3",
+   "dizi": "emanet",
+   "gun": "2027-01-04",
+   "yayin": "2027-01-06T20:00",
+   "baslik": "40 Yıl Önce Bu Dükkâna Bir Bebek Bırakıldı 🧺 | EMANET 3",
+   "aciklama": "Karlı bir gece, genç bir kadın, bir sepet ve kırmızı bir bere. Annen neden dönmedi? 🧺\n\nYorumlara tek kelime yaz: Rıza KORKTU mu, KISKANDI mı? 👇",
+   "video": "emanet/bolum-03/emanet-bolum-03.mp4",
+   "kapak": "emanet/kapaklar/kapak-3.jpg"
+  },
+  {
+   "id": "emanet-4",
+   "dizi": "emanet",
+   "gun": "2027-01-05",
+   "yayin": "2027-01-07T20:00",
+   "baslik": "Annen Geri Geldi, Ama Bir Gün Geç Kaldı ❄️ | EMANET 4",
+   "aciklama": "Kırk birinci gün kapı çaldı. Rıza'nın söylediği tek bir yalan, kırk yıla mal oldu. ❄️\n\nYorumlara tek kelime yaz: AFFEDERİM mi, AFFETMEM mi? 👇",
+   "video": "emanet/bolum-04/emanet-bolum-04.mp4",
+   "kapak": "emanet/kapaklar/kapak-4.jpg"
+  },
+  {
+   "id": "emanet-5",
+   "dizi": "emanet",
+   "gun": "2027-01-06",
+   "yayin": "2027-01-08T20:00",
+   "baslik": "Bu 40 Mektup 40 Yıldır Hiç Açılmadı ✉️ | EMANET 5",
+   "aciklama": "Hepsi aynı kadından, hepsinde aynı soru var. Ve en alttaki zarfın tarihi: Dün. ✉️\n\nYorumlara tek kelime yaz: AÇARDIM mı, AÇMAZDIM mı? 👇",
+   "video": "emanet/bolum-05/emanet-bolum-05.mp4",
+   "kapak": "emanet/kapaklar/kapak-5.jpg"
+  },
+  {
+   "id": "emanet-6",
+   "dizi": "emanet",
+   "gun": "2027-01-07",
+   "yayin": "2027-01-09T20:00",
+   "baslik": "Annesini Bulmak İçin 1 Saati Var 🚂 | EMANET 6",
+   "aciklama": "Son mektupta altı treni yazıyor. Saat beş. Gar, şehrin öbür ucunda. 🚂\n\nYorumlara tek kelime yaz: BİNDİ mi, BİNMEDİ mi? 👇",
+   "video": "emanet/bolum-06/emanet-bolum-06.mp4",
+   "kapak": "emanet/kapaklar/kapak-6.jpg"
+  },
+  {
+   "id": "emanet-7",
+   "dizi": "emanet",
+   "gun": "2027-01-08",
+   "yayin": "2027-01-10T18:00",
+   "baslik": "Sen Ona Koşarken, O Sana Gelmişti 🚪 | EMANET 7",
+   "aciklama": "Fişin arkasında titrek bir yazı var. Rıza, kırk yıl önce yalan söylediği kapıyı bir kez daha açıyor. 🚪\n\nSen olsan ona ilk ne söylerdin? 👇",
+   "video": "emanet/bolum-07/emanet-bolum-07.mp4",
+   "kapak": "emanet/kapaklar/kapak-7.jpg"
+  },
+  {
+   "id": "emanet-8",
+   "dizi": "emanet",
+   "gun": "2027-01-08",
+   "yayin": "2027-01-10T20:00",
+   "baslik": "Bu Kutunun Sahibi Artık Sensin 📦 FİNAL | EMANET 8",
+   "aciklama": "Kırk yıllık emanet sahibini buluyor. Ama kırk gün sonra kapı yine çalıyor ve etikette bu kez başka bir isim var. 📦\n\nYorumlara tek kelime yaz: AÇARDIM mı, AÇMAZDIM mı? 👇",
+   "video": "emanet/bolum-08/emanet-bolum-08.mp4",
+   "kapak": "emanet/kapaklar/kapak-8.jpg"
+  }
+ ]
+}

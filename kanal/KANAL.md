@@ -341,7 +341,7 @@ gizemli tamirhane, kuzey usta, gülşah, animasyon, türkçe animasyon, gizem, k
 4. "Çocuklara özel" sorusunu kendin değerlendir: "Evet" dersen yorumlar kapanır.
 
 ## Yüklenen bölümler (gizli, 1-10 zamanlandı)
-11-18. bölümler YouTube'un günlük yükleme sınırı nedeniyle bekliyor. `kanal/kaynak` içinde sırayla: `python3 sezon2.py yukle`, `python3 sezon2.py zamanla 2027-01-01`.
+Kalan videolar `kuyruk.json` planına göre `python3 kuyruk.py` ile yüklenir (her gün 12.52, zamanlanmış görev).
 
 - 1. bölüm: https://youtu.be/jEn9IKQ-e9A
 - 2. bölüm: https://youtu.be/V2eCK5xCA60
@@ -356,4 +356,16 @@ gizemli tamirhane, kuzey usta, gülşah, animasyon, türkçe animasyon, gizem, k
 - Oynatma listesi: https://www.youtube.com/playlist?list=PLfPFyeZe9CbU
 
 ## EMANET
-1. bölüm yayın tarihi: 4 Ocak 2027 Pazartesi, 20.00 (Türkiye saati). Yükleme sınırı açılınca: `python3 emanet.py yukle` (başlık, açıklama ve etiketler dosyanın içinde).
+| Video | Yükleme | Yayın (Türkiye saati) |
+|---|---|---|
+| Emaneti Bırakan Adam 10 Yıl Önce Ölmüş 📦 Kutu mu, Kapı mı? · EMANET 1 | 3 Ocak | 4 Ocak 20.00 |
+| Kutuyu Açtın: İçinden Vuran Şey El Değildi 📦 · EMANET 2 · KUTU | 3 Ocak | 5 Ocak 18.00 |
+| Kapıyı Açtın: İçeri Giren Adam İz Bırakmadı 🚪 · EMANET 2 · KAPI | 4 Ocak | 5 Ocak 20.00 |
+| 40 Yıl Önce Bu Dükkâna Bir Bebek Bırakıldı 🧺 · EMANET 3 | 4 Ocak | 6 Ocak 20.00 |
+| Annen Geri Geldi, Ama Bir Gün Geç Kaldı ❄️ · EMANET 4 | 5 Ocak | 7 Ocak 20.00 |
+| Bu 40 Mektup 40 Yıldır Hiç Açılmadı ✉️ · EMANET 5 | 6 Ocak | 8 Ocak 20.00 |
+| Annesini Bulmak İçin 1 Saati Var 🚂 · EMANET 6 | 7 Ocak | 9 Ocak 20.00 |
+| Sen Ona Koşarken, O Sana Gelmişti 🚪 · EMANET 7 | 8 Ocak | 10 Ocak 18.00 |
+| Bu Kutunun Sahibi Artık Sensin 📦 FİNAL · EMANET 8 | 8 Ocak | 10 Ocak 20.00 |
+
+1. bölümdeki söz gereği 5 Ocak'ta oylar sayılır: KAPI öndeyse KAPI 18.00'e, KUTU 20.00'ye alınır.
