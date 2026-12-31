@@ -33,3 +33,4 @@ Bu yüzden başarı ölçütü: 3. gün izlenmesi 1.000'i açıkça geçen tarz 
 - 3. saat: 57 çizgi film ~1.000 > 59 gerçek görüntü 419 (20:35 API: 627). 58 3D'nin 1. saati API'de henüz 0 (gecikme).
 - En güçlü tarz şimdilik: ÇİZGİ FİLM. 31 Aralık 12:00 Bölüm 60 çizgi film (hazır), 19:30 videosu da çizgi film (reel/fren-cizgi kopyası, gunluk-uretim.md çizgi film kuralları).
 - Az veriye dayanıyor; 1 Ocak karşılaştırmasıyla teyit edilecek.
+- 60 (çizgi film, fren hidroliği, igMDsnhA-yA): 3. saat 720 izlenme, 15 beğeni, 0 yorum (API, 15:00). Karşılaştırma: 57 ~1.000, 59 419, 58 ~104 (58 şu an toplam 328). Çizgi film yine önde.
