@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script><script type="module">
+import * as ENG from "./engine.js"; import { makeSets } from "./sets.js"; import * as CAST from "./cast.js";
+const q = new URLSearchParams(location.search), n = q.get("n"), ep = q.get("ep");
+const font = new FontFace("CizgiFont", "url(../fonts/Nunito.ttf)", { weight: "200 1000" }); await font.load(); document.fonts.add(font);
+const m = await import(ep ? `../ep${ep}.js` : "../sanat.js"), c = ep ? { w: 1080, h: 1920 } : m.cfg(n);
+const E = new ENG.Engine({ w: c.w, h: c.h, fps: 30, scale: 1 }); E.words = []; E.S = makeSets(E); E.X = ENG; E.CAST = CAST; E.captions = false; await m.build(E);
+window.al = (f) => { let s; if (ep) { s = m.frame(f, E); s.overlay = null; s.caption = false; } else s = m.kare(n, E); E.render(f, s); return E.out.toDataURL("image/png"); };
+window.ready = true;
+</script>
