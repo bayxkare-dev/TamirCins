@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Boss Sensin</title>
+<meta name="claude:search" content="Boss Sensin adlı YouTube kanalı için oynanabilir kanal fikri. Ziyaretçi 30 saniyelik kapı deneyini ve refleks testini yapar, 10 bölümlük sezonu, kapakları, ilk bölümün tam senaryosunu ve 14 günlük planı okur. Sarı, mor ve pembe renkli, çizgi canavarlı bir oyun sayfası. Kanal konsepti, içerik planı, video senaryosu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@500;700;900&display=swap">
+<style>
+:root{--y:#ffc81a;--ink:#2a0d38;--p:#ff3b6b;--w:#fffaf0;--v:#4a1a63}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:var(--y);color:var(--ink);font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3,.big{font-family:"Baloo 2",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,76px)}h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}h3{font-size:21px;line-height:1.15}
+p{margin:0 0 14px;max-width:66ch}.dark{background:var(--ink);color:var(--w)}.white{background:var(--w)}.pink{background:var(--p);color:var(--ink)}
+button{font:900 17px Nunito,sans-serif;min-height:48px;padding:10px 22px;border:0;border-radius:14px;background:var(--ink);color:var(--w);cursor:pointer;box-shadow:0 5px 0 #0005}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #0005}button.alt{background:var(--w);color:var(--ink)}
+:focus-visible{outline:4px solid var(--p);outline-offset:3px}.pink :focus-visible{outline-color:var(--w)}
+svg{display:block;width:100%;height:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p{font-size:19px}.row{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+#msg{font-weight:900;min-height:3.1em;margin:0}
+.scene{border-radius:26px;overflow:hidden;background:var(--v)}
+#la,#ra{transition:transform 3.6s cubic-bezier(.3,.1,.3,1)}#frame{transition:opacity .8s}
+#ghost{opacity:0;transition:opacity 1.6s 1.4s}.up #ghost{opacity:1}.up #frame{opacity:.12}
+.up #la{transform:rotate(82deg)}.up #ra{transform:rotate(-82deg)}
+.vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-radius:20px;overflow:hidden;margin-top:22px}
+.vs div{padding:22px;background:var(--v)}.vs div:nth-child(2){background:#5d2679}.vs div:last-child{background:var(--y);color:var(--ink)}.vs p{margin:8px 0 0}
+.beat{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;padding:12px 0;align-items:start}
+.beat b.big{font-size:24px;color:#b3123f}.beat p{margin:2px 0 0}
+.track{display:flex;height:42px;border-radius:12px;overflow:hidden;margin:20px 0 12px}.track i{display:block;border-right:3px solid var(--w)}.track i:last-child{border:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:30px 24px;margin-top:26px}
+.ep svg{border-radius:16px;margin-bottom:12px}@media(min-width:761px){.ep:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px}.ep:last-child svg{grid-row:1/3;margin:0}.ep:last-child h3{align-self:end;font-size:34px}}.ep p{font-size:16px;margin:6px 0 0}
+#arena{width:100%;min-height:300px;border-radius:24px;background:var(--ink);color:var(--w);display:grid;place-items:center;align-content:center;gap:8px;touch-action:manipulation;user-select:none;padding:16px}
+#arena.go{background:var(--y);color:var(--ink)}#arena svg{width:120px;transition:none}#arena.go svg{width:210px}#arena .big{font-size:32px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.line{display:grid;grid-template-columns:84px minmax(0,1.6fr) minmax(0,1fr);gap:20px;padding:16px 0;border-top:2px solid #ffffff2b}
+.line b{color:var(--y);font-size:18px}.line p{margin:0}.line .s{font-size:15px;color:#e2cdea}
+ol,ul{padding-left:22px;margin:0}li{margin-bottom:10px}a{color:inherit}
+.white .note,.note{font-size:15px}
+@media(max-width:760px){.hero,.two,.vs{grid-template-columns:minmax(0,1fr)}.line{grid-template-columns:minmax(0,1fr);gap:6px}.beat{grid-template-columns:72px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+
+<section class="band"><div class="in hero">
+<div>
+<h1>Boss Sensin</h1>
+<p style="margin-top:14px">Diğer iki kanalda rakip çoğunlukla iri bir adam. Bu kanalda rakip <b>izleyenin kendi vücudu</b>. Her videoda vücudunun bir hilesi canavar olarak çıkar, izleyen onu olduğu yerde dener.</p>
+<p><b>Birinci boss’u şimdi dene:</b> bir kapı aralığında dur. Ellerinin tersiyle iki yana, kasaya sertçe bastır.</p>
+<div class="row"><button id="go">30 saniyeyi başlat</button><button id="skip" class="alt">Sadece sonucu göster</button></div>
+<p id="msg" role="status">Omzun ağrıyorsa deneme.</p>
+</div>
+<div class="scene" id="scene"><svg viewBox="0 0 560 480" role="img" aria-label="Kapı aralığında kollarını kasaya bastıran karakter">
+<rect width="560" height="480" fill="#4a1a63"/><rect y="400" width="560" height="80" fill="#381049"/>
+<ellipse cx="280" cy="418" rx="130" ry="15" fill="#220730"/>
+<g id="ghost"><path d="M80 330C40 180 130 40 280 40s240 140 200 290c-20-24-44-24-62 0-22-26-46-26-68 0-22-26-46-26-70 0-22-26-46-26-68 0-24-26-46-26-68 0-18-24-44-24-64 0Z" fill="#ff3b6b"/><path d="M280 40c150 0 240 140 200 290-20-24-44-24-62 0 34-130-20-250-138-290Z" fill="#d61f50"/><ellipse cx="205" cy="105" rx="25" ry="29" fill="#fffaf0"/><ellipse cx="355" cy="105" rx="25" ry="29" fill="#fffaf0"/><circle cx="211" cy="115" r="12" fill="#2a0d38"/><circle cx="349" cy="115" r="12" fill="#2a0d38"/></g>
+<g id="frame"><path d="M132 60h296v340h-34V94H166v306h-34Z" fill="#ffc81a"/><path d="M166 94h228v10H176v296h-10Z" fill="#c98a00"/></g>
+<g id="la" style="transform-origin:246px 228px"><path d="M246 228 L190 316" stroke="#f2a877" stroke-width="27" stroke-linecap="round"/><path d="M246 228 L226 259" stroke="#19b5a5" stroke-width="33" stroke-linecap="round"/><circle cx="187" cy="321" r="17" fill="#f2a877"/></g>
+<g id="ra" style="transform-origin:314px 228px"><path d="M314 228 L370 316" stroke="#d98a5c" stroke-width="27" stroke-linecap="round"/><path d="M314 228 L334 259" stroke="#0f9284" stroke-width="33" stroke-linecap="round"/><circle cx="373" cy="321" r="17" fill="#d98a5c"/></g>
+<path d="M258 318v84M302 318v84" stroke="#2a0d38" stroke-width="33"/><path d="M234 415q0-18 40-15v15ZM286 415v-15q40-3 40 15Z" fill="#fffaf0"/>
+<path d="M234 226q0-18 22-18h48q22 0 22 18l-6 106h-80Z" fill="#19b5a5"/><path d="M292 208h12q22 0 22 18l-6 106h-22Z" fill="#0f9284"/>
+<rect x="266" y="190" width="28" height="26" fill="#d98a5c"/><ellipse cx="280" cy="156" rx="42" ry="46" fill="#f2a877"/><path d="M236 150c-6-50 28-62 48-58 34-4 46 28 40 60-10-10-14-20-16-28-22 10-50 8-60 2-2 10-6 18-12 24Z" fill="#2a0d38"/>
+<circle cx="265" cy="160" r="5" fill="#2a0d38"/><circle cx="296" cy="160" r="5" fill="#2a0d38"/><ellipse cx="281" cy="181" rx="8" ry="5" fill="#8c2f3c"/>
+<text id="cnt" x="280" y="456" text-anchor="middle" font-family="Baloo 2,Impact" font-weight="800" font-size="40" fill="#fffaf0">30</text></svg></div>
+</div></section>
+
+<section class="band dark"><div class="in"><h2>Fark, izleyenin ne yaptığında</h2>
+<p>İzleyen bir deneyin ortasındaysa çıkmaz, çünkü kendi sonucunu görmek ister. Kanalın bütün fikri bu.</p>
+<div class="vs"><div><h3>Çelik Çene</h3><p>Rakip: iri adam.<br>İzleyen: seyreder ve öğrenir.<br>Dönme sebebi: yeni konu.</p></div>
+<div><h3>Titanyum Vücut</h3><p>Rakip: yine iri adam.<br>İzleyen: benzer tendon videolarını görür.<br>Dönme sebebi: belirsiz.</p></div>
+<div><h3>Boss Sensin</h3><p>Rakip: kendi vücudu.<br>İzleyen: dener, şaşırır, puanını yazar.<br>Dönme sebebi: sıradaki boss ve sezon finali.</p></div></div></div></section>
+
+<section class="band white"><div class="in"><h2>Bir bölümün ritmi</h2><p>Beş dakikada altı küçük ödül var. Her cevap yeni bir soru açar.</p>
+<div class="track" aria-hidden="true" id="track"></div><div id="beats"></div></div></section>
+
+<section class="band"><div class="in"><h2>Birinci sezon: 10 boss</h2><p>Siyah zeminli kapakların arasında düz ve parlak renk fark edilir. Her kapakta tek canavar ve en fazla iki kelime var.</p><div class="grid" id="eps"></div></div></section>
+
+<section class="band pink"><div class="in two"><div><h2>Dördüncü boss’u da dene</h2><p>Yumruk belirince dokun. Üç tur var, erken basarsan aldanmış sayılırsın.</p><p>Aynı test videoda da olur: ekranda yumruk belirir, izleyen telefona dokunur. “Bir daha deneyeyim” duygusu videoyu geri sardırır.</p><p id="res" role="status" style="font-weight:900">Ekranın gecikmesi de sonuca eklenir, o yüzden bu bir oyun, ölçüm değil.</p></div>
+<button id="arena"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M22 40q0-18 17-18 4-10 17-8 8-8 19 0 16-3 18 13 14 5 11 24l-3 24q-4 20-26 20H46q-18 0-22-18Z" fill="#ff3b6b"/><path d="M39 24v26M57 16v32M76 16v32M24 58h50q12 0 12-10" stroke="#8f1238" stroke-width="5" fill="none" stroke-linecap="round"/></svg><span class="big" id="at">Başlamak için dokun</span></button></div></section>
+
+<section class="band dark"><div class="in"><h2>Birinci bölümün senaryosu</h2><p>Hayalet Kol. Yaklaşık 4 dakika 40 saniye, okumaya hazır.</p><button id="copy" class="alt">Senaryoyu kopyala</button><div id="script" style="margin-top:26px"></div></div></section>
+
+<section class="band white"><div class="in two"><div><h2>Shorts, kapıyı açar</h2><p>İlk üçü alet istemez ve sonu başına bağlanır.</p><ol>
+<li><b>Kilitli Parmak.</b> “Elini masaya koy, orta parmağını içe kıvır. Şimdi yüzük parmağını kaldır. Kaldıramadın, değil mi?”</li>
+<li><b>Kör An.</b> “Aynada sol gözüne bak. Şimdi sağ gözüne. Gözünün hareket ettiğini gördün mü? Göremezsin.”</li>
+<li><b>Hayalet Kol.</b> “Kapıyı 30 saniye it.” Sayaç yarıda kesilir, devamı uzun videodadır.</li></ol></div>
+<div><h2>İlk 14 gün</h2><ul>
+<li><b>1–3. gün:</b> karakteri, sesi ve üç bölümün senaryosunu bitir. Seste kendi sesin en iyisi.</li>
+<li><b>4. gün:</b> Hayalet Kol ve iki Shorts.</li>
+<li><b>7. gün:</b> Kör An ve iki Shorts.</li>
+<li><b>10. gün:</b> Kilitli Parmak ve iki Shorts.</li>
+<li><b>14. gün:</b> üç videonun izleyici tutma grafiğini aç. En çok çıkılan saniyeyi bul, dördüncü videoda yalnız orayı değiştir.</li></ul></div></div></section>
+
+<section class="band"><div class="in two"><div><h2>Kuralları baştan koy</h2><ul>
+<li>Bir bölümün deneyi diğerinde tekrar etmez. YouTube birbirine benzeyen videolara para kazandırmayabiliyor.</li>
+<li>“Herkeste olur” deme. Hayalet Kol yaklaşık dört kişiden üçünde görülüyor.</li>
+<li>Nefes bölümünde suda, ayakta ya da araç kullanırken denenmeyeceğini söyle.</li>
+<li>Bu plan izlenme garantisi vermez. İlk üç video fikri ölçmek içindir.</li></ul></div>
+<div><h2>Kaynaklar</h2><ul class="note">
+<li>Hayalet Kol: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926/">Kohnstamm fenomeni derlemesi</a></li>
+<li>Kopya Kol: <a href="https://pubmed.ncbi.nlm.nih.gov/15075311/">tek taraflı antrenman meta-analizi</a>, çalışmayan tarafta ortalama yaklaşık %8</li>
+<li>Şeker Hilesi: <a href="https://link.springer.com/article/10.1007/s40279-022-01658-3">ağız çalkalama meta-analizi</a>, etki küçük ve sonuçlar karışık</li>
+<li>Kükreyen: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8445920/">bağırma ve kavrama gücü çalışması</a></li>
+<li>Para kazanma: <a href="https://support.google.com/youtube/answer/1311392?hl=en">YouTube politikası</a></li>
+<li>Diğer bölümlerin kaynakları senaryoları yazılırken eklenmeli.</li></ul></div></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),I='#2a0d38',W='#fffaf0',P='#ff3b6b',Y='#ffc81a',S='#f2a877';
+// Kapı deneyi
+let tm;const scene=$('scene');
+const rise=t=>{clearInterval(tm);scene.classList.add('up');$('cnt').textContent='Hayalet Kol';$('go').textContent='Tekrar dene';$('msg').textContent=t};
+$('go').onclick=()=>{clearInterval(tm);scene.classList.remove('up');const end=Date.now()+30000;$('go').textContent='Baştan başlat';
+ const f=()=>{const n=Math.ceil((end-Date.now())/1000);if(n<=0)return rise('Şimdi kasadan çık ve kollarını bırak. Kendi kendine kalkıyor mu? Olmadıysa daha sert bastırıp yeniden dene.');$('cnt').textContent=n;
+ $('msg').textContent=n>20?'Bastır. Daha sert.':n>10?'Boss uyanıyor. Bırakma.':'Az kaldı. Bırakınca kollarını sen kaldırma.'};f();tm=setInterval(f,200)};
+$('skip').onclick=()=>rise('Kaslar, sen bıraktıktan sonra da kasılmaya devam ediyor. Kol bu yüzden kendi kendine kalkıyor.');
+// Ritim
+const B=[['0:00',10,P,'Meydan okuma','“Kolun birazdan sensiz kalkacak.” Selamlama ve kanal tanıtımı yok.'],['0:10',50,Y,'Deney','İzleyen telefonu bırakır ve dener. Boss sayaç boyunca laf atar.'],['1:00',35,'#19b5a5','Ödül','Olay kendi vücudunda gerçekleşir. Videonun en güçlü anı burasıdır.'],['1:35',75,'#7a3b9a','Sır','Neden oldu? Tek cümleyle cevap, tek çizimle açıklama.'],['2:50',70,P,'İkinci faz','Boss güçlenir ve aynı deneyin daha zor hali gelir.'],['4:00',40,Y,'Ganimet','Puan, rozet ve sıradaki boss’un yarım görüntüsü. Abone ol cümlesi yalnız burada.']];
+$('track').innerHTML=B.map(b=>`<i style="width:${b[1]/2.8}%;background:${b[2]}"></i>`).join('');
+$('beats').innerHTML=B.map(b=>`<div class="beat"><b class="big">${b[0]}</b><div><h3>${b[3]}</h3><p>${b[4]}</p></div></div>`).join('');
+// Kapaklar
+const eye=(x,y,r=15)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${W}"/><circle cx="${x+r*.2}" cy="${y+r*.15}" r="${r*.48}" fill="${I}"/>`;
+const mouth=(x,y,w=34)=>`<path d="M${x-w/2} ${y}h${w}q-3 ${w*.6}-${w/2} ${w*.6}t-${w/2}-${w*.6}Z" fill="${I}"/><path d="M${x-w/3} ${y}l5 9 5-9Zm${w/2.6} 0l5 9 5-9Z" fill="${W}"/>`;
+const arm=(c,d)=>`<path d="M20 190C24 140 34 120 34 84c-14-6-18-24-14-44 2-8 12-7 12 2l2 14 2-40c1-9 13-9 13 0l1 32 4-38c1-9 13-8 13 1l-1 38 7-31c2-8 13-6 12 3l-6 38 9-14c5-7 15-1 11 7-8 18-13 28-22 33 0 36 10 62 18 100Z" fill="${c}"/><path d="M62 88c8 0 12-2 15-4 0 36 10 62 18 106H68c4-40 2-70-6-102Z" fill="${d}"/>`;
+const E=[
+['Hayalet Kol','30 Saniye Kapıyı İt, Kolun Kendi Kendine Kalksın','Kasaya bastıran kas, bırakınca da kasılmayı sürdürür.','#19b5a5','KOLUN|KALKACAK',`<g transform="translate(205 6) rotate(6)">${arm(P,'#d61f50')}${eye(50,72,12)}</g>`],
+['Kör An','Aynada Bunu ASLA Göremezsin','Göz hareket ederken beyin görüntüyü bastırır.',P,'BUNU|GÖR',`<path d="M172 90q66-86 136 0-70 86-136 0Z" fill="${W}"/><circle cx="240" cy="90" r="36" fill="#19b5a5"/><circle cx="240" cy="90" r="17" fill="${I}"/><circle cx="252" cy="77" r="7" fill="${W}"/><path d="M172 90q66-86 136 0-66-34-136 0Z" fill="#7a3b9a"/>`],
+['Kilitli Parmak','Bu Parmağını Kaldıramazsın (Dene)','Komşu parmakların kas ve tendonları ortak çalışır.','#7ac7ff','KALDIR',`<g transform="translate(200 6)">${arm(S,'#d98a5c')}<path d="M58 34h30v22H58Z" fill="${I}"/><path d="M64 34v-9q9-13 18 0v9" fill="none" stroke="${I}" stroke-width="6"/><circle cx="73" cy="45" r="4" fill="${Y}"/>${eye(42,92,11)}${eye(66,92,11)}</g>`],
+['Görünmez Yumruk','Yumruğu Gördüğünde Neden Artık Çok Geç?','Usta dövüşçü yumruğu değil, omzu okur.','#7a3b9a','GEÇ|KALDIN',`<g transform="translate(180 26) scale(1.15)"><path d="M22 40q0-18 17-18 4-10 17-8 8-8 19 0 16-3 18 13 14 5 11 24l-3 24q-4 20-26 20H46q-18 0-22-18Z" fill="${Y}" stroke="${W}" stroke-width="4" stroke-dasharray="10 7"/>${eye(48,56)}${eye(80,56)}${mouth(64,76,30)}</g>`],
+['Nefes Alarmı','Nefesin Bitmedi, Beynin Yalan Söylüyor','Boğulma hissini asıl biriken karbondioksit başlatır.','#ff8a3c','YALAN',`<path d="M236 20v50" stroke="${W}" stroke-width="13"/><path d="M230 58c-10-22-58 8-60 74-1 32 58 34 60 2Zm14 0c10-22 58 8 60 74 1 32-58 34-60 2Z" fill="${P}"/><path d="M280 62c14 18 23 40 24 70 1 24-32 31-49 18 26-14 32-50 25-88Z" fill="#d61f50"/>${eye(207,105)}${eye(266,105)}`],
+['Kopya Kol','Sol Koluna Dokunmadan Onu Güçlendir','Bir tarafı çalıştırmak diğerine de biraz güç taşır.','#a9dc3f','BEDAVA|GÜÇ',`<g transform="translate(168 16) scale(.8)">${arm(P,'#d61f50')}${eye(50,76,13)}</g><g transform="translate(310 16) scale(-.8 .8)" opacity=".55">${arm('#7a3b9a','#4a1a63')}${eye(50,76,13)}</g>`],
+['Karanlık Zemin','Gözünü Kapat, Tek Ayakta 10 Saniye Dur','Dengenin büyük kısmı gözüne yaslanıyor. Duvar yanında dene.','#4a1a63','10|SANİYE',`<ellipse cx="238" cy="158" rx="72" ry="11" fill="${I}"/><path d="M216 0h42l4 104c30 10 46 24 46 48h-98c-6-28 4-50 6-70Z" fill="${S}"/><path d="M243 0h15l4 104c30 10 46 24 46 48h-40c0-30-26-44-25-70Z" fill="#d98a5c"/><path d="M222 74q8 8 16 0M246 74q8 8 16 0" stroke="${I}" stroke-width="5" fill="none"/>${mouth(242,94,24)}`],
+['Şeker Hilesi','İçme, Tükür: Vücudun Yine de Hızlanır mı?','Ağız şekeri fark edince beyin freni biraz gevşetebilir.','#19b5a5','TÜKÜR',`<path d="M178 60q60-52 122 0-4 84-61 84t-61-84Z" fill="${P}"/><path d="M194 70q45-26 90 0-6 56-45 56t-45-56Z" fill="${I}"/><path d="M212 110q27-24 54 0-10 16-27 16t-27-16Z" fill="#ff8a3c"/><path d="M204 66l10 15 10-17Zm50-3l10 17 10-14Z" fill="${W}"/><rect x="224" y="88" width="30" height="30" rx="4" fill="${W}" transform="rotate(14 239 103)"/>${eye(208,32)}${eye(270,32)}`],
+['Kükreyen','Bağırınca Neden Daha Güçlü Oluyorsun?','Bağırmak kavrama gücünü artırabiliyor.',P,'BAĞIR',`<path d="M168 92c0-60 44-80 74-80s72 20 72 80-40 78-72 78-74-18-74-78Z" fill="${Y}"/><path d="M270 18c30 12 44 36 44 74 0 60-40 78-72 78 40-24 56-90 28-152Z" fill="#e0a300"/><ellipse cx="240" cy="112" rx="38" ry="42" fill="${I}"/><path d="M212 84l10 18 10-24Zm36-6l10 24 10-18Z" fill="${W}"/>${eye(212,48)}${eye(268,48)}`],
+['Son Boss','10 Boss, Tek Deneme: Kaçını Geçersin?','Sezonun bütün testleri tek videoda. Final puanı yoruma.',W,'10’DA|KAÇ?',`<path d="M166 176c-8-92 20-128 74-128s86 36 78 128Z" fill="#4a1a63"/><path d="M272 54c36 16 52 54 46 122h-50c16-40 18-84 4-122Z" fill="${I}"/><path d="M192 54l-4-44 28 22 25-28 25 28 28-22-4 44Z" fill="${P}"/>${eye(212,94,19)}${eye(268,94,19)}${mouth(240,124,54)}`]];
+$('eps').innerHTML=E.map(e=>{const t=e[4].split('|'),d=['#4a1a63','#7a3b9a'].includes(e[3]),z=Math.max(...t.map(x=>x.length))>7?31:Math.max(...t.map(x=>x.length))>5?36:44;
+ return `<article class="ep"><svg viewBox="0 0 320 180" role="img" aria-label="${e[0]} kapağı"><rect width="320" height="180" fill="${e[3]}"/><circle cx="240" cy="92" r="104" fill="#fff" opacity=".16"/>${e[5]}<g font-family="Baloo 2,Impact" font-weight="800" font-size="${z}" fill="${d?W:I}">${t.map((x,i)=>`<text x="14" y="${(t.length>1?82:104)+i*(z+3)}">${x}</text>`).join('')}</g></svg><h3>${e[1]}</h3><p><b>${e[0]}.</b> ${e[2]}</p></article>`}).join('');
+// Refleks
+let st='idle',t0,wt,R=[];const A=$('arena'),T=s=>$('at').textContent=s;
+const next=()=>{st='wait';A.classList.remove('go');T('Bekle…');wt=setTimeout(()=>{st='go';A.classList.add('go');T('VUR!');t0=performance.now()},1400+Math.random()*2600)};
+const hit=()=>{if(st==='wait'){clearTimeout(wt);st='idle';T('Aldandın! Tekrar dokun')}
+ else if(st==='go'){const m=Math.round(performance.now()-t0);R.push(m);A.classList.remove('go');st='idle';
+  if(R.length<3)T(m+' ms. Tur '+(R.length+1)+' için dokun');else{const a=Math.round(R.reduce((x,y)=>x+y)/3);T('Ortalaman '+a+' ms');$('res').textContent=(a<250?'Boss devrildi. Hızlısın.':a<350?'Boss yaralı. Bir daha dener misin?':'Boss ayakta. Rövanş hakkın var.')+' Üç turun: '+R.join(', ')+' ms.';R=[]}}
+ else next()};
+A.addEventListener('pointerdown',hit);A.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();hit()}});
+// Senaryo
+const C=[
+['0:00','Birazdan kolun kalkacak. Ama onu sen kaldırmayacaksın.','Karakterin kolu yavaşça yükselir, yüzü şaşkın. Yazı: SEN YAPMIYORSUN.'],
+['0:10','Kalk, bir kapı aralığına geç. Telefonu sesini duyacağın bir yere koy. Kollarını indir, ellerinin tersini iki yandan kasaya daya. Omzunda sakatlık varsa sadece izle. Hazır mısın? Bastır!','Üç basit çizimle duruş. Omuz uyarısı ekranda.'],
+['0:28','Otuz saniye. Daha sert! Şu an omzunda bir şey uyanıyor. Adı Hayalet Kol. Yirmi. Bırakmanı istiyor, çünkü bırakırsan uyuyacak. On beş. Kolların yanıyor mu? Güzel. On. Birazdan bir adım öne çıkacaksın ve hiçbir şey yapmayacaksın. Üç, iki, bir!','Gerçek 30 saniyelik sayaç. Boss her 10 saniyede biraz daha görünür, müzik hızlanır.'],
+['1:00','Çık. Kollarını bırak. Bekle…','Müzik kesilir. Dört saniye sessizlik.'],
+['1:08','Kalkıyor. Kendi kolun, senden izin almadan kalkıyor. Hiçbir şey olmadıysa üzülme: yaklaşık dört kişiden üçünde oluyor. Videoyu geri al, bu sefer iki kat sert bastır.','Kollar kalkar, boss tam boy görünür. Can barı ekrana gelir.'],
+['1:35','Peki kolunu kim kaldırdı? Sen kapıyı iterken omzundaki kasa sürekli tek emir gitti: kaldır. Kapı izin vermedi. Sen durdun ama emir hemen susmadı. Kas kasılmaya devam etti, bu kez önünde kapı yoktu.','Vücudun içi: beyinden omza giden ışık. Kapı kalkınca ışık sönmez.'],
+['2:10','İşin garip yanı şu: çalışan senin kasın, ama hareket sana ait gibi gelmiyor. Bilim bunu yüz yıldan uzun süredir inceliyor. Adı Kohnstamm fenomeni. Biz ona Hayalet Kol diyoruz.','Eski laboratuvar çizimi, sonra boss göz kırpar.'],
+['2:50','Ama boss ölmedi. İkinci faz! Şimdi yalnız sağ kolunla bastır. Yirmi saniye. Sonra gözlerini kapat ve tahmin et: kolun ne kadar kalktı? Başla.','Boss ikiye bölünür. 20 saniyelik sayaç.'],
+['3:22','Gözünü aç. Tahminin tuttu mu? Şimdi son vuruş: kolun kalkarken ona “dur” de. Zorla bastırma, sadece dur. Durduysa boss’u yendin. Emri yine sen verdin.','Karakter kolunu durdurur. Boss’un canı biter, küçülüp rozete dönüşür.'],
+['4:00','Puanını yaz. Kolun kalktıysa bir, tahminin tuttuysa iki, durdurabildiysen üç. Rozetin: Hayalet Avcısı.','Ekran görüntüsü alınacak rozet kartı ve puanlar.'],
+['4:18','Bu sezonda on boss var ve hepsi senin içinde. Sıradaki şu an gözünün içinde duruyor. Aynaya baksan da onu göremezsin. Yakalamak istiyorsan abone ol. Boss sensin.','Karanlıkta tek göz açılır, görüntü yarıda kesilir.']];
+$('script').innerHTML=C.map(c=>`<div class="line"><b>${c[0]}</b><p>${c[1]}</p><p class="s">${c[2]}</p></div>`).join('');
+$('copy').onclick=async()=>{const x='BOSS SENSİN, 1. BÖLÜM: HAYALET KOL\n\n'+C.map(c=>`[${c[0]}]\nSES: ${c[1]}\nEKRAN: ${c[2]}`).join('\n\n');try{await navigator.clipboard.writeText(x);$('copy').textContent='Kopyalandı'}catch{$('copy').textContent='Kopyalanamadı, metni seçerek al'}};
+}</script></body></html>
