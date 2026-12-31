@@ -1,0 +1,169 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 39.81,
+ "music": {
+  "style": "tense",
+  "bpm": 84,
+  "start": 0,
+  "stop": 39.41,
+  "sting": true,
+  "level_db": -17
+ },
+ "sfx": [
+  {
+   "t": 0.033,
+   "kind": "riser",
+   "gain_db": -8
+  },
+  {
+   "t": 1.567,
+   "kind": "click",
+   "gain_db": 2
+  },
+  {
+   "t": 1.567,
+   "kind": "impact",
+   "gain_db": 0
+  },
+  {
+   "t": 2.267,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 3.733,
+   "kind": "door",
+   "gain_db": -4
+  },
+  {
+   "t": 5.267,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 7.333,
+   "kind": "pop",
+   "gain_db": -2
+  },
+  {
+   "t": 7.8,
+   "kind": "tick",
+   "gain_db": 2
+  },
+  {
+   "t": 8.467,
+   "kind": "tick",
+   "gain_db": 2
+  },
+  {
+   "t": 9.1,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 10.633,
+   "kind": "thud",
+   "gain_db": 3
+  },
+  {
+   "t": 11.367,
+   "kind": "thud",
+   "gain_db": 4
+  },
+  {
+   "t": 12.467,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 14.033,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 15.367,
+   "kind": "thud",
+   "gain_db": -2
+  },
+  {
+   "t": 18.1,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 18.2,
+   "kind": "paper",
+   "gain_db": -2
+  },
+  {
+   "t": 20.933,
+   "kind": "impact",
+   "gain_db": 2
+  },
+  {
+   "t": 21.7,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 22.767,
+   "kind": "door",
+   "gain_db": 0
+  },
+  {
+   "t": 24.1,
+   "kind": "riser",
+   "gain_db": -8
+  },
+  {
+   "t": 25.767,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 27.367,
+   "kind": "impact",
+   "gain_db": -3
+  },
+  {
+   "t": 29,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 31.333,
+   "kind": "riser",
+   "gain_db": -7
+  },
+  {
+   "t": 32.367,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 32.467,
+   "kind": "impact",
+   "gain_db": 3
+  },
+  {
+   "t": 34.967,
+   "kind": "impact",
+   "gain_db": 2
+  },
+  {
+   "t": 35.9,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 37.4,
+   "kind": "pop",
+   "gain_db": -1
+  },
+  {
+   "t": 38.133,
+   "kind": "pop",
+   "gain_db": -1
+  }
+ ]
+}

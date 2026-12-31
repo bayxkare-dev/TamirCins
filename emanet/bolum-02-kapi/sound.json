@@ -1,0 +1,144 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 36.05,
+ "music": {
+  "style": "tense",
+  "bpm": 84,
+  "start": 0,
+  "stop": 35.65,
+  "sting": true,
+  "level_db": -17
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "door",
+   "gain_db": 1
+  },
+  {
+   "t": 2.367,
+   "kind": "impact",
+   "gain_db": -1
+  },
+  {
+   "t": 3.533,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 6.3,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 8.367,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 8.467,
+   "kind": "thud",
+   "gain_db": -3
+  },
+  {
+   "t": 10.5,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 11.233,
+   "kind": "impact",
+   "gain_db": 2
+  },
+  {
+   "t": 12.4,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 14.433,
+   "kind": "thud",
+   "gain_db": 2
+  },
+  {
+   "t": 15.267,
+   "kind": "crash",
+   "gain_db": 1
+  },
+  {
+   "t": 15.9,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 16.367,
+   "kind": "click",
+   "gain_db": 2
+  },
+  {
+   "t": 17.433,
+   "kind": "pop",
+   "gain_db": -1
+  },
+  {
+   "t": 19.367,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 20.3,
+   "kind": "thud",
+   "gain_db": 3
+  },
+  {
+   "t": 21,
+   "kind": "thud",
+   "gain_db": 4
+  },
+  {
+   "t": 23.3,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 25.933,
+   "kind": "paper",
+   "gain_db": -2
+  },
+  {
+   "t": 27.233,
+   "kind": "impact",
+   "gain_db": 0
+  },
+  {
+   "t": 28.433,
+   "kind": "impact",
+   "gain_db": 3
+  },
+  {
+   "t": 29.133,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 31.1,
+   "kind": "impact",
+   "gain_db": 3
+  },
+  {
+   "t": 32.067,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 33.567,
+   "kind": "pop",
+   "gain_db": -1
+  },
+  {
+   "t": 34.3,
+   "kind": "pop",
+   "gain_db": -1
+  }
+ ]
+}
