@@ -183,9 +183,11 @@ def cmd_upload(a):
     check_metadata(meta, ch)
     body = {
         "snippet": {**meta, "defaultLanguage": "tr", "defaultAudioLanguage": "tr"},
-        "status": {"privacyStatus": a.privacy, "selfDeclaredMadeForKids": False, "embeddable": True,
+        "status": {"privacyStatus": "private" if a.publish_at else a.privacy, "selfDeclaredMadeForKids": False,
+                   "embeddable": True, **({"publishAt": a.publish_at} if a.publish_at else {}),
                    **({"containsSyntheticMedia": True} if a.synthetic else {})},
     }
+    want = "private" if a.publish_at else a.privacy
     if a.dry_run:
         print(f"kanal: {ch['name']} ({ch['id']}), değişkenler {ch['prefix']}*")
         print(json.dumps(body, ensure_ascii=False, indent=2)); print(f"dosya: {a.file}"); return
@@ -205,8 +207,12 @@ def cmd_upload(a):
     got = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
     same = got["snippet"]["description"] == meta["description"] and got["snippet"]["title"] == meta["title"]
     print("açıklama ve başlık dosyayla birebir aynı" if same else "UYARI: YouTube'daki başlık/açıklama dosyadan farklı")
-    if got["status"].get("privacyStatus") != a.privacy:
-        print(f"UYARI: istenen {a.privacy}, YouTube'daki durum {got['status'].get('privacyStatus')} "
+    if a.publish_at:
+        print(f"zamanlandı: gizli, yayın zamanı {got['status'].get('publishAt')} (istenen {a.publish_at})")
+        if not got["status"].get("publishAt"):
+            print("UYARI: YouTube yayın zamanını kaydetmedi; video gizli kalabilir")
+    if got["status"].get("privacyStatus") != want:
+        print(f"UYARI: istenen {want}, YouTube'daki durum {got['status'].get('privacyStatus')} "
               "(doğrulanmamış API projelerinde videolar gizli kalabilir)")
     print(json.dumps({"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "same": same}, ensure_ascii=False))
 
@@ -260,6 +266,7 @@ def main():
     pu.add_argument("--title"); pu.add_argument("--description"); pu.add_argument("--tags", help="virgülle ayrılmış")
     pu.add_argument("--category", default="2")
     pu.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
+    pu.add_argument("--publish-at", help="zamanlı yayın, RFC3339 (ör. 2026-12-31T19:30:00+03:00): gizli yüklenir, o saatte herkese açık olur")
     pu.add_argument("--no-notify", action="store_true", help="abonelere bildirim gönderme")
     pu.add_argument("--token", default=str(TOKEN_DEFAULT))
     pu.add_argument("--dry-run", action="store_true")

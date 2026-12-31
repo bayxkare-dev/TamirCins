@@ -31,3 +31,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #motorbakım #kış #motorcu #shorts
 **Etiketler:** motor soğukta çalışmıyor, motosiklet zor çalışıyor, jikle nasıl kullanılır, akü soğukta, buji değişimi, kışın motosiklet, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+- 2026-12-31 15:1x TSİ: https://youtube.com/shorts/IuXF90SWc8U gizli yüklendi, zamanlı yayın 19:30 TSİ (publishAt 16:30Z); açıklama birebir aynı
