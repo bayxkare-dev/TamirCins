@@ -28,7 +28,7 @@ gizemli tamirhane, kuzey usta, animasyon dizi, türkçe animasyon, gizem hikayel
 | `kanal-afisi-2560x1440.jpg` | Banner resmi |
 | `profil-resmi-800x800.png` | Profil resmi |
 | `filigran-150x150.png` | Video filigranı |
-| `bolum-kapaklari/kapak-1..9.jpg` | Bölüm kapakları (1080x1920) |
+| `bolum-kapaklari/kapak-1..18.jpg` | Bölüm kapakları (1080x1920) |
 
 ## Oynatma listesi
 - **Ad:** Gizemli Tamirhane | Tüm Bölümler
