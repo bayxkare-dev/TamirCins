@@ -14,7 +14,7 @@ Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, 
 
 ### Üretim ve yayın
 - Her gün 2 video üret ve yayınla (YouTube Shorts + Instagram Reels); bunun için kullanıcıya sorma.
-- Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve hazır olunca hemen gizli + zamanlı yükle (`yt_upload.py upload --publish-at`, 12:00 / 19:30 TSİ; kullanıcı komutu 2026-12-31: "akşam hazırladığın videoları youtubeye planlı yükle zamanı gelince yayına alsın"). Yayın saatinde yalnızca public olduğu kontrol edilir.
+- Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve hazır olunca hemen gizli + zamanlı yükle (`yt_upload.py upload --publish-at`, 12:00 / 19:30 TSİ; kullanıcı komutu 2026-12-31: "akşam hazırladığın videoları youtubeye planlı yükle zamanı gelince yayına alsın"). Yayın saatinde yalnızca public olduğu kontrol edilir. Hazırlanan videolar kullanıcıya gönderilmez (kullanıcı 2026-12-31: "Bana yollamana gerek yok"); yalnızca kısa yazılı özet verilir.
 - SABİT YouTube saatleri (kullanıcı komutu 2026-12-29): her gün 12:00 ve 19:30 TSİ. Bu saatler kullanıcı onayı olmadan DEĞİŞTİRİLMEZ; haftalık incelemede değişiklik gerekirse yalnızca öneri olarak kullanıcıya sorulur.
 - Instagram Reels 12:30 ve 20:30 TSİ'de paylaşılır (akşam paylaşımları belirgin şekilde daha fazla etkileşim alıyor).
 - Yüklemeleri kullanıcı onayı beklemeden yap.
