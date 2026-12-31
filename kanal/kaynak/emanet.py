@@ -1,4 +1,4 @@
-"""EMANET 1. bölüm: 'yukle' 19 Ocak 2027 20.00 (TSİ) için zamanlanmış olarak yükler; 'liste' Gizemli Tamirhane listesini herkese açar."""
+"""EMANET 1. bölüm: 'yukle' 4 Ocak 2027 20.00 (TSİ) için zamanlanmış olarak yükler; 'liste' Gizemli Tamirhane listesini herkese açar."""
 import yt,json,sys
 assert yt.benim()['id']==yt.KANAL
 R='/home/user/TamirCins/'; D=R+'kanal/kaynak/yuklenen.json'; Y=json.load(open(D))
@@ -12,7 +12,7 @@ EMANET, seyircinin yönettiği animasyon gerilim dizisi.
 
 #shorts #emanet #animasyon #gerilim"""
     snip={'title':'Emaneti Bırakan Adam 10 Yıl Önce Ölmüş 📦 Kutu mu, Kapı mı? | EMANET 1','description':A,'tags':['emanet','emanet dizisi','animasyon','türkçe animasyon','gerilim','gizem','kısa hikaye','seçimli hikaye','animasyon dizi'],'categoryId':'1','defaultLanguage':'tr','defaultAudioLanguage':'tr'}
-    st={'privacyStatus':'private','publishAt':'2027-01-19T17:00:00Z','selfDeclaredMadeForKids':False,'embeddable':True,'publicStatsViewable':True,'license':'youtube'}
+    st={'privacyStatus':'private','publishAt':'2027-01-04T17:00:00Z','selfDeclaredMadeForKids':False,'embeddable':True,'publicStatsViewable':True,'license':'youtube'}
     v=open(R+'emanet/bolum-01/emanet-bolum-01.mp4','rb').read()
     s,r,h=yt.http('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=true',json.dumps({'snippet':snip,'status':st}).encode(),{'Authorization':'Bearer '+yt.token(),'Content-Type':'application/json','X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(len(v))},'POST')
     if s!=200: sys.exit(f'başlamadı {s} {r[:300]}')

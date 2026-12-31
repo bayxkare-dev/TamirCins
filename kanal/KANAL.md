@@ -356,4 +356,4 @@ gizemli tamirhane, kuzey usta, gülşah, animasyon, türkçe animasyon, gizem, k
 - Oynatma listesi: https://www.youtube.com/playlist?list=PLfPFyeZe9CbU
 
 ## EMANET
-1. bölüm yayın tarihi: 19 Ocak 2027, 20.00 (Türkiye saati). Yükleme sınırı açılınca: `python3 emanet.py yukle` (başlık, açıklama ve etiketler dosyanın içinde).
+1. bölüm yayın tarihi: 4 Ocak 2027 Pazartesi, 20.00 (Türkiye saati). Yükleme sınırı açılınca: `python3 emanet.py yukle` (başlık, açıklama ve etiketler dosyanın içinde).
