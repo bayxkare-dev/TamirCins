@@ -1,9 +1,8 @@
 # Müzik ve efektler sıfırdan üretilir (telifsiz), sesle karıştırılır
 import numpy as np,subprocess,wave,os
 R=44100;D=33;n=R*D;d=os.path.dirname(os.path.abspath(__file__));rng=np.random.default_rng(4)
-vo=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',d+'/ses.mp3','-f','f32le','-ac','1','-ar',str(R),'-'],capture_output=True,check=True).stdout,np.float32)
-V=np.zeros(n);c=lambda a,b,t:V.__setitem__(slice(int(t*R),int(t*R)+len(vo[int(a*R):int(b*R)])),vo[int(a*R):int(b*R)])
-c(0,10.76,0);c(10.76,14.08,13.16);c(14.08,99,17.48)
+import soundfile as sf
+V=sf.read(d+'/ses.wav')[0][:n]
 M=np.zeros(n);F=np.zeros(n)
 def add(X,t,s,g):
     i=int(t*R);s=s[:max(0,n-i)];X[i:i+len(s)]+=s*g
@@ -32,5 +31,5 @@ for x in (7.7,21,29.55,30.52):add(F,x,pop(600),.32)
 t=T(.7);add(F,24.1,(np.sin(2*np.pi*55*t)+.4*rng.normal(size=len(t))*np.exp(-t*20))*np.exp(-t*6),.5)
 for f in (440,554.4,659.3,880):add(F,31.65,pluck(f,1.2)*1,.12)
 e=np.convolve(np.abs(V),np.ones(4000)/4000,'same');duck=1-.5*np.clip(e/.05,0,1)
-X=V*1.5+M*.62*duck+F*.75;X=np.tanh(X*.95);X[-R//2:]*=np.linspace(1,0,R//2)
-w=wave.open('/tmp/kocaman_mix.wav' if not os.environ.get('CIK') else os.environ['CIK'],'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((X*32000).astype('<i2').tobytes())
+X=V*1.25+M*.62*duck+F*.75;X=np.tanh(X*.95);X[-R//2:]*=np.linspace(1,0,R//2)
+w=wave.open('/tmp/icindekidev_mix.wav' if not os.environ.get('CIK') else os.environ['CIK'],'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((X*32000).astype('<i2').tobytes())

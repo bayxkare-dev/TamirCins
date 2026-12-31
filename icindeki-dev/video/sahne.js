@@ -1,10 +1,6 @@
 // kare(t): t saniyesindeki görüntüyü SVG olarak döndürür
 const D=33,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,a,b)=>{const x=cl((t-a)/(b-a));return x*x*(3-2*x)},back=(t,a,d=.45)=>{const x=cl((t-a)/d);return x<=0?0:1+2.7*(x-1)**3+1.7*(x-1)**2};
 const mix=(a,b,k)=>a+(b-a)*k,g=(x,y,s,c,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${c}</g>`;
-// Seste iki boşluk açılıyor: geri sayım (2,4 sn) ve sessizlik (1 sn)
-const map=x=>x<10.76?x:x<14.08?x+2.4:x+3.4;
-const KS=[["Birazdan",0],["kolun",.56],["kalkacak.",.8,1.52,1],["Ama",1.68],["onu",1.92],["sen",2.24],["kaldırmayacaksın!",2.52,3.64,1],["Bir",3.84],["kapı",4.08],["aralığında",4.32],["dur.",4.88,5.32,1],["Ellerinin",5.52],["tersini",6.08],["kasaya",6.56],["daya",6.96,7.3,1],["ve",7.44],["otuz",7.68],["saniye",8.08],["boyunca",8.48,9.04,1],["var",9.12],["gücünle",9.44],["bastır!",9.92,10.64,1],["Şimdi",10.88],["bir",11.44],["adım",11.6],["öne",11.84],["çık…",12.08,12.72,1],["ve",12.8],["kollarını",12.96],["bırak.",13.44,14,1],["Kalkıyor!",14.96,15.8,1],["Çünkü",16],["sen",16.44],["bıraktın,",16.6,17.28,1],["ama",17.4],["omuz",17.6],["kasın",17.96],["hâlâ",18.24],["kasılıyor.",18.72,19.28,1],["İlk",19.6],["boss’un",19.96],["bu:",20.32,20.64,1],["",20.8,21.76,1],["Her",21.92],["boss’u",22.16],["yendiğinde,",22.45,23.2,1],["biraz",23.28],["daha",23.6],["büyüyeceksin.",23.84,24.8,1]];
-const GR=[];{let c=[];for(const k of KS){c.push([k[0],map(k[1])]);if(k[3]){GR.push({w:c,a:c[0][1],b:map(k[2])+.12});c=[]}}}
 const caption=t=>{const q=GR.find(q=>t>=q.a&&t<q.b);if(!q||!q.w[0][0])return'';const s=mix(.86,1,cl((t-q.a)/.12));
  return `<g transform="translate(960 1015) scale(${s})"><text text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="82" stroke="${I}" stroke-width="22" paint-order="stroke" stroke-linejoin="round" xml:space="preserve">${q.w.map((x,i)=>{const on=t>=x[1]&&(i==q.w.length-1||t<q.w[i+1][1]);return`<tspan fill="${on?Y:W}">${x[0]}${i<q.w.length-1?' ':''}</tspan>`}).join('')}</text></g>`};
 // Kolu açıyla hareket eden karakter (0 = aşağı, 90 = yana)
@@ -25,7 +21,7 @@ function kare(t){let s='';
    adam(960+sh,mix(860,905,adim),mix(2.42,2.62,adim),t<5.4?mix(8,8,1):t<13.3?mix(8,37,p(t,5.5,6.9)):mix(37,7,p(t,15.7,16.7)),bas||adim>.9?(adim>.9?'wow':'grin'):'grin',t,bas?sh*.5:0);
   if(t>6.9&&t<13.16){const u=(t*3)%1;s+=[-1,1].map(d=>`<g transform="translate(${960+d*(400+u*34)} 640) scale(${d*1.2} 1.2)" opacity="${1-u*.6}"><path d="M0-22h52v-28l56 50-56 50v-28H0Z" fill="${P}" stroke="${I}" stroke-width="8" stroke-linejoin="round"/></g>`).join('')}
   if(geri)s+=buyuk(960,1030,190,n,n<=5?P:W,1+.16*(1-((k*30)%1)));
-  if(t>7.68&&t<10.76)s+=buyuk(1590,330,230,'30',Y,back(t,map(7.68)),6)+buyuk(1590,420,80,'saniye',W,back(t,map(7.9)),6)}
+  if(t>7.68&&t<10.76)s+=buyuk(1590,330,230,'30',Y,back(t,7.68),6)+buyuk(1590,420,80,'saniye',W,back(t,7.9),6)}
  else if(t<19.35){const a=mix(7,98,p(t,18.1,19.25));s=oda()+hayalet(40,2.15,t,mix(.45,1,p(t,18.1,18.8)))+golge(960,260)+adam(960,905,2.62,a,'wow',t,Math.sin(t*9)*2)}
  else if(t<22.85){const k=back(t,19.35,.55),pu=.5+.5*Math.sin(t*9),on=p(t,20.9,21.4);
   s=`<rect width="1920" height="1080" fill="${T}"/><g transform="translate(700 480)">${rays(0,0,'#2cc4b4',1700)}</g>`+
@@ -37,7 +33,7 @@ function kare(t){let s='';
  else if(t<28.22){const N=[.5,.85,1.3,1.8,2.45],i=cl(Math.floor((t-25.5)/.5),0,4),k=back(t,25.5+i*.5,.38),sc=i?mix(N[i-1],N[i],k):N[0]*back(t,25.3,.3);
   s=`<rect width="1920" height="1080" fill="${Y}"/><g transform="translate(960 860)">${rays(0,0,'#ffd95a',1900)}</g><rect y="850" width="1920" height="230" fill="${V}"/><rect x="430" y="70" width="110" height="780" fill="${W}"/><path d="M516 70h24v780h-24Z" fill="#e4dccb"/>${Array.from({length:20},(_,j)=>`<rect x="430" y="${105+j*38}" width="${j%5?34:66}" height="7" fill="${I}"/>`).join('')}<path d="M560 ${850-318*sc}l54-34v68Z" fill="${P}" stroke="${I}" stroke-width="7" stroke-linejoin="round"/>`+golge(960,95*sc)+adam(960,862,sc,sc>2.2?128:18,'grin',t)}
  else{const k=back(t,28.24,.5),b=t>29.5?back(t,29.55,.4):0;s=`<rect width="1920" height="1080" fill="${Y}"/><g transform="translate(1420 560) rotate(${t*4})">${rays(0,0,'#ffd95a',2200)}</g>`+g(1420,560,3.5*k,`<rect x="-20" y="40" width="40" height="40" rx="10" fill="${SD}"/><path d="M-86 160q0-88 66-92h40q66 4 66 92Z" fill="${T}"/><path d="M20 68q66 4 66 92H36Z" fill="${TD}"/>`+g(0,0,1,head(),Math.sin(t*3)*3))+
-   g(560,430,k,`<text text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="200" fill="${I}">Kocaman</text><text y="180" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="200" fill="${I}">Olcam</text>`)+
+   g(560,430,k,`<text text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="200" fill="${I}">İçindeki</text><text y="180" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="200" fill="${I}">Dev</text>`)+
    (b?g(560,745,b*(1+.03*Math.sin(t*7)),`<rect x="-210" y="-62" width="420" height="124" rx="62" fill="${P}"/><text y="25" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="74" fill="${W}">Abone ol</text>`):'')+(t>30.5?g(560,905,back(t,30.52),`<text text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="78" fill="${I}">Boss sensin.</text>`):'')}
  // geçişte kısa beyaz parlama
  for(const c of [3.78,19.35,22.85,25.28,28.22])if(t>=c&&t<c+.12)s+=`<rect width="1920" height="1080" fill="${W}" opacity="${.7*(1-(t-c)/.12)}"/>`;

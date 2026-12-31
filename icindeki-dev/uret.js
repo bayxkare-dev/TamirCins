@@ -4,7 +4,7 @@ const {I,W,P,PD,Y,S,SD,T,TD,V,txt,eye,head,L,man,ghost,rays,o}=require('./cizim.
 const A={
 'profil':[800,800,`<rect width="800" height="800" fill="${Y}"/>${rays(400,430,'#ffd95a',800)}<path d="M150 800q0-170 170-178h160q170 8 170 178Z" fill="${T}"/><path d="M440 622h40q170 8 170 178H480Z" fill="${TD}"/><rect x="335" y="560" width="130" height="100" rx="30" fill="${SD}"/><g transform="translate(400 420) scale(3.75)">${head()}</g>`],
 'afis':[2560,1440,`<rect width="2560" height="1440" fill="${Y}"/>${rays(1640,900,'#ffd13f',2200)}<rect y="926" width="2560" height="514" fill="${V}"/><rect y="926" width="2560" height="16" fill="${I}"/>
-${txt(530,700,156,'Kocaman')}${txt(530,838,156,'Olcam')}${txt(536,904,50,'Boss’u yen, kocaman ol.')}
+${txt(530,700,156,'İçindeki')}${txt(530,838,156,'Dev')}${txt(536,904,50,'Boss’u yen, devini büyüt.')}
 ${ghost(1610,496,1.5)}${[[1330,.28],[1430,.45],[1560,.66],[1725,.93],[1930,1.22]].map(([x,s])=>`<ellipse cx="${x}" cy="930" rx="${70*s}" ry="${9*s}" fill="${I}"/>`+man(x,930,s,s>1?'flex':'hip')).join('')}
 ${Array.from({length:9},(_,i)=>`<rect x="60" y="${180+i*84}" width="${i%2?60:110}" height="10" fill="${I}"/>`).join('')}`],
 'kapak-1-hayalet-kol':[1280,720,`<rect width="1280" height="720" fill="${T}"/>${rays(890,380,'#2cc4b4',1300)}${ghost(560,40,1.62)}${man(885,735,1.85,'up','wow')}${txt(48,270,150,'KOLUN',W,'start',o)}${txt(48,420,150,'KALKTI!',Y,'start',o)}`],
