@@ -32,3 +32,6 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 #motosiklet #motorbakım #frenhidroliği #motorcu #shorts
 **Etiketler:** fren hidroliği, fren kolu yumuşak, fren hidroliği değişimi, motosiklet fren, fren tutmuyor, motosiklet bakımı, motorcu, shorts
 **Kategori:** 2
+
+## Yayın
+- 2026-12-31 12:00 TSİ: https://youtube.com/shorts/igMDsnhA-yA (public, açıklama birebir aynı; yt_upload.py)
