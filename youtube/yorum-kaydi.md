@@ -69,3 +69,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-29 13:20 · YT/IG/TT · yeni yorum yok
 - 2026-12-29 21:20 · YT/IG/TT · yeni yorum yok
 - 2026-12-30 13:45 · YT/IG/TT · yeni yorum yok (sabah ve öğle kontrolü birlikte)
+- 2026-12-31 13:20 · IG/TT · yeni yorum yok (TT tamerkaradagli80 'Vurdur çalışır' zaten cevaplı) · YT: okunamadı (Windsor okumaları ücretsiz plan hesap sınırı yüzünden durdu; TC_YT_ token'ında yorum izni force-ssl yok)
