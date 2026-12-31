@@ -31,8 +31,8 @@ gizemli tamirhane, kuzey usta, animasyon dizi, türkçe animasyon, gizem hikayel
 | `bolum-kapaklari/kapak-1..9.jpg` | Bölüm kapakları (1080x1920) |
 
 ## Oynatma listesi
-- **Ad:** Gizemli Tamirhane | 1. Sezon (Tüm Bölümler)
-- **Açıklama:** Kuzey Usta'ya dokuz gece boyunca dokuz kutu geliyor. Hepsi aynı sırra çıkıyor. 1. bölümden başlayarak sırayla izle.
+- **Ad:** Gizemli Tamirhane | Tüm Bölümler
+- **Açıklama:** Kuzey Usta'ya her gece aynı saatte bir kutu geliyor. 18 bölüm, tek bir sır. 1. bölümden başlayarak sırayla izle.
 
 ## Bölümler
 ### 1. Bölüm
@@ -340,7 +340,9 @@ Her akşam 20.00'de (Türkiye saati) bir bölüm, YouTube otomatik yayınlar.
 3. Oynatma listesini oluştur, bölümleri sırayla ekle.
 4. "Çocuklara özel" sorusunu kendin değerlendir: "Evet" dersen yorumlar kapanır.
 
-## Yüklenen bölümler (gizli)
+## Yüklenen bölümler (gizli, 1-10 zamanlandı)
+11-18. bölümler YouTube'un günlük yükleme sınırı nedeniyle bekliyor. `kanal/kaynak` içinde sırayla: `python3 sezon2.py yukle`, `python3 sezon2.py zamanla 2027-01-01`.
+
 - 1. bölüm: https://youtu.be/jEn9IKQ-e9A
 - 2. bölüm: https://youtu.be/V2eCK5xCA60
 - 3. bölüm: https://youtu.be/1rJiKU5ldLo
@@ -350,4 +352,5 @@ Her akşam 20.00'de (Türkiye saati) bir bölüm, YouTube otomatik yayınlar.
 - 7. bölüm: https://youtu.be/ty-EFlF7_xw
 - 8. bölüm: https://youtu.be/Qz5LjrTNMCM
 - 9. bölüm: https://youtu.be/my2hemRJchY
+- 10. bölüm: https://youtu.be/GRCbZTmsS_Y
 - Oynatma listesi: https://www.youtube.com/playlist?list=PLfPFyeZe9CbU
