@@ -354,3 +354,6 @@ Her akşam 20.00'de (Türkiye saati) bir bölüm, YouTube otomatik yayınlar.
 - 9. bölüm: https://youtu.be/my2hemRJchY
 - 10. bölüm: https://youtu.be/GRCbZTmsS_Y
 - Oynatma listesi: https://www.youtube.com/playlist?list=PLfPFyeZe9CbU
+
+## EMANET
+1. bölüm yayın tarihi: 19 Ocak 2027, 20.00 (Türkiye saati). Yükleme sınırı açılınca: `python3 emanet.py yukle` (başlık, açıklama ve etiketler dosyanın içinde).
