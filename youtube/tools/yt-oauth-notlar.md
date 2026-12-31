@@ -25,3 +25,8 @@ Durum (28 Aralık 2026): kurulum yarım, ertelendi. Günlük yüklemeler Windsor
 - 2026-12-28 21:30 TSİ: Trafik Hoca (başka proje, bayxkare4 hesabı) için ayrı istemci "Trafik Hoca yükleme"; değerleri düz YT_* adlarında. Token testi başarılı (yükleme yapılmadı): kanal Trafik Hoca UC5-4vfn4-_3fIsBDRUgs4LA, izinler youtube, youtube.upload, youtubepartner. TamirCins TC_YT_*, Trafik Hoca YT_*; birbirine karıştırma.
 - 2026-12-28 22:29 TSİ: Mystery Pulse (@mysterypulsetr, UC52si1pqzUS_vXuLtUz6lfQ) için ayrı istemci "Mystery Pulse yükleme"; değerleri MP_YT_* adlarında. Token testi başarılı (yalnızca okuma; izinler youtube.upload + youtube.readonly). KURAL: bu kanala paylaşım, yükleme, zamanlama YOK; yalnızca bağlantı kuruldu.
 - Özet: TamirCins = TC_YT_*, Trafik Hoca = YT_*, Mystery Pulse = MP_YT_*. Hepsi aynı Google Cloud projesinde (tamircins), ayrı istemcilerle.
+
+## 2026-12-31: Gizemli Tamirhane
+- Kanal Gizemli Tamirhane (UCyrknrGjfOJvUJS3DSeJmVg), hesap bayxkare5. İstemci "Gizemli Tamirhane yükleme"; değerler GT_YT_* adlarında. İzinler youtube.upload + youtube.readonly + youtube.force-ssl. Token testi başarılı (yalnızca okuma).
+- Ders: bu ortamın değişken kutusu üç kanal penceresinde ortak. Yeni kanal eklerken mevcut satırların ADINI değiştirme, altına yeni satır aç (ilk denemede Trafik Hoca'nın YT_* satırları GT_YT_ olmuştu, düzeltildi).
+- Güncel özet: TamirCins = TC_YT_*, Mystery Pulse = MP_YT_*, Trafik Hoca = YT_*, Gizemli Tamirhane = GT_YT_*.
