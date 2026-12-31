@@ -1,0 +1,22 @@
+// Gizemli Tamirhane · 10. Bölüm: Eksik İbre
+import { build, direct, R, TAU, setNote, setTyped, setBottom, setPrint, setPhoto, setCups, setPrint3, buyuk, tutan, unbox, doorstep, DOORCAM, BOXCAM, MED, bench, working, sparks } from "./dunya.js";
+export { build };
+const D = "#2a2440", RD = "#b8262e", CK = [[0.1, 3.05, -0.6], [-0.35, 3.0, -3.4], [-0.3, 3.05, -1.3], [-0.35, 2.98, -3.4]], BK = [[0.3, 2.0, 0.7], [0, 1.85, -3.3], [0.1, 2.0, -0.2], [0, 1.88, -3.3]];
+const G2 = (k, x, st, y = 0.8) => k.A("gul", x, y, -1.6, st), KP = (k, a = -1.7) => { k.old.shelf.position.x = 3.95; k.old.leaf.rotation.y = a; k.old.spill.visible = true; }, KN = (k, a = 0) => { k.now.shelf.position.x = 3.95; k.now.leaf.rotation.y = a; k.now.spill.visible = true; };
+const don = (k) => (k.grade = { uSat: 0.55, uWarm: -0.05 }), sepya = (k) => (k.grade = { uSat: 0.5, uWarm: 0.07 }), GL = "#171420";
+const wide = [[0.5, 2.2, 3.3], [0.05, 1.75, -1.6], [0.25, 2.1, 2.5], [0.05, 1.72, -1.6]];
+const END = 936;
+export const meta = { fps: 30, frames: 996 };
+export const SHOTS = [
+  { f: 0, at: "in", c: CK, L: "dramatic", s: [[2, "tick", 0], [30, "tick", 0], [56, "magic", -4]], go: (k) => { k.now.clock.set(0, 0.02); k.pop("question", -0.35, 3.0, -3.0, 0.45, 56); } },
+  { f: 87, at: "out", c: [[-0.6, 1.9, 5.8], [0, 1.6, 0], [0.4, 1.4, 4.6], [0.05, 1.2, 0.4]], s: [[90, "bell", -3], [108, "thud", 1], [116, "thud", 1], [124, "door", -2]], go: (k) => { R.sign1.visible = false; R.sign2.visible = true; R.outDoor.rotation.y = -1.9 * k.e(122, 132); [108, 116].forEach((a) => k.shake(a, 0.05, 6)); if (k.f >= 120) { k.A("kuzey", 0.3, 0.12, -0.3, { face: "nervous", arms: "chin", look: -0.2 }); k.A("gul", -0.38, 0.12, 0.1, { face: "wow", arms: "hang", look: 0.3 }); } k.put("box", 0.12, 0.14, 1.05, 0.72, [0, -0.35, 0]); } },
+  { f: 138, at: "near", c: [[-0.2, 1.5, 4.0], [0, 0.6, 0], [0, 1.15, 3.1], [0, 0.42, 0]], s: [[167, "stamp", -5], [187, "stamp", -4]], go: (k) => { const r = [["Sahibi:", 84, "#7a7488", 95]]; if (k.f > 165) r.push(["KUZEY", 128, D, 230]); if (k.f > 185) r.push(["ve GÜLŞAH", 116, RD, 390]); setNote(r); k.put("box", 0, 0, -0.2, 1.25); k.put("note", 0, 0.62, 0.62, 0.48, [-0.05, 0, 0.02]); } },
+  { f: 241, at: "near", c: BOXCAM, s: [[244, "swish", -4], [260, "magic", -3]], go: (k) => unbox(k, 245, (q, p) => q.put("ibre", 0, 0.45 + 0.95 * p, 0, 0.62, [0, 0.5 * q.sin(10), -0.25])) },
+  { f: 318, at: "near", c: [[0.2, 1.5, 3.9], [0, 1.25, 0], [0, 1.4, 3.1], [0, 1.25, 0]], L: "dramatic", s: [[322, "ding", -3], [334, "tick", -1], [350, "tick", -1]], go: (k) => { k.put("ibre", 0, 1.2, 0, 0.8, [0, 0, -Math.min(3, Math.floor(k.t / 9)) * 0.11 + 0.02 * Math.sin(k.f / 5)]); k.fx("sparkle", 0.5, 2.0, 0.3, 0.45); } },
+  { f: 363, at: "in", c: wide, s: [[386, "swish", -5]], go: (k) => { bench(k, { face: "think", arms: k.f < 386 ? "chin" : "point", look: k.f < 386 ? 0 : -0.7 }, -0.45); G2(k, 0.6, { face: "wow", arms: "hang", look: -0.8 }); k.put("ibre", 0.08, 1.62, -0.5, 0.3, [0, 0, -0.4]); } },
+  { f: 440, at: "in", c: CK, s: [[443, "tick", 2], [471, "tick", 2], [514, "riser", -8], [576, "buzz", -4]], go: (k) => { k.now.clock.set(0, 0.02); k.pop("check", -0.02, 3.28, -3.1, 0.2, 446); k.pop("check", -0.62, 3.42, -3.1, 0.2, 474); k.pop("cross", -0.35, 2.75, -3.05, 0.34, 577); } },
+  { f: 623, at: "in", c: [[0.4, 2.1, 2.7], [0.05, 1.75, -1.6], [0.15, 2.05, 2.0], [0.05, 1.72, -1.6]], L: "dramatic", s: [[628, "impact", -8]], go: (k) => { bench(k, { face: "shock", arms: "shrug", look: 0.6 }, -0.45); G2(k, 0.6, { face: "nervous", arms: "shrug", look: -0.6 }); k.pop("question", 0.1, 2.85, -1.3, 0.42, 636); } },
+  { f: 706, at: "in", c: [[0.6, 2.0, 1.9], [0.1, 1.6, -1.6], [0.3, 1.9, 1.3], [0.1, 1.6, -1.6]], s: [[738, "paper", -1]], go: (k) => { G2(k, 0.1, { face: k.f < 738 ? "think" : "wow", arms: "hold", look: 0, prop: k.f < 738 ? null : { kind: "paper", hand: "r" } }); k.put("box", -0.55, 1.18, -0.55, 0.42); R.lid.visible = false; } },
+  { f: 779, at: "near", c: [[0, 1.55, 3.5], [0, 1.3, 0], [0, 1.5, 3.0], [0, 1.32, 0]], L: "dramatic", s: [[782, "paper", -1], [850, "typing", -4], [902, "impact", 0]], go: (k) => { const r = []; if (k.f >= 849) r.push(["İki kişi", 104, D, 95], ["hatırladınız.", 100, D, 210]); if (k.f >= 901) r.push(["Üçüncüyü", 108, RD, 345], ["unuttunuz.", 108, RD, 460]); setNote(r); k.put("note", 0, 0.4 + 1.1 * k.b(779, 793), 0, 0.82, [-0.06, k.sin(15, 0.05), 0.02]); k.shake(902, 0.08, 10); } },
+];
+export const frame = (f, E) => direct(E, f, SHOTS, 10, END);

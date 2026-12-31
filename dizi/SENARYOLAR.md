@@ -70,3 +70,54 @@ Gülşah, Kuzey'in kız kardeşi. Otuz yıl önce, duvardaki büyük saat on iki
 **Eşya:** Yine cep saati
 
 > İlk gece gelen saat, aslında bozuk değildi. Geriye işliyordu, çünkü geri dönmesi gereken biri vardı. Kuzey Usta cep saatini çıkardı ve duran saatin içine taktı. Bir tık. Bir tık daha. Otuz yıldır ilk kez, saat on ikiyi bir geçti. Gülşah elini tuttu, birlikte kapıdan geçtiler. Sabah tabela değişmişti: Kuzey ve Gülşah Saat. O gece saat tam on ikide, kapı yine çaldı. Yerde bir kutu vardı. Üstünde bir not: Bu sefer, ikinizin dokuz günü var.
+
+# 2. Sezon: 10-18. bölümler (final)
+
+**Sır (spoiler):** Kutuları bu kez Demir Usta gönderiyor. Kuzey ile Gülşah'ın babası ve dükkânın kurucusu. Otuz yıl önce Gülşah'ı aramak için duran saatin içine girdi. Saat, içine gireni herkese unutturur; 4. bölümdeki "Sana unutturdular" sözünün karşılığı budur. Saat iki ibreyle durmuştu, üçüncü ibre takılınca kimsenin içeride kalması gerekmez.
+
+**Yeni karakter, Demir Usta:** Uzun boylu, siyah sakallı, kahverengi şapkalı. Hiç yaşlanmamış.
+
+## 10. Bölüm: Eksik İbre
+**Eşya:** Saatin saniye ibresi
+
+> Bu saatin, bir parçası hep eksikti. Onuncu gece kapı çaldı. Kutunun üstünde, Kuzey ve Gülşah'ın adı yazıyordu. İçinden ince, kırmızı bir ibre çıktı. Bir saniye ibresi. Kuzey Usta duvardaki büyük saate baktı. Akrep vardı, yelkovan vardı. Ama saniye ibresi, otuz yıldır yoktu. Ve kimse bunu fark etmemişti. Gülşah kutunun dibinde bir not buldu. Üstünde tek satır vardı: İki kişi hatırladınız. Üçüncüyü unuttunuz.
+
+## 11. Bölüm: Boş Yer
+**Eşya:** Şipşak fotoğraf makinesi
+
+> Bu fotoğrafta, iki kişi var. Ama üç gölge. On birinci gece kutudan boş bir film çıktı. Kuzey Usta filmi eski kameraya taktı. Gülşah'la yan yana durdular. Fotoğraf yavaş yavaş belirdi. Solda Kuzey. Sağda Gülşah. Ve ortalarında, kocaman bir boşluk. Gülşah ışığı açtı ve fotoğrafa yaklaştı. Boşluğun yerde bir gölgesi vardı. Uzun boylu, şapkalı bir adam. Eli, ikisinin de omzundaydı. Gülşah fısıldadı: Ben bu eli tanıyorum.
+
+## 12. Bölüm: Radyodaki Adam
+**Eşya:** Radyonun lambası
+
+> Bu radyo, her gece geriye sayıyor. On ikinci kutudan, küçük bir radyo lambası çıktı. Kuzey Usta onu eski radyoya taktı. Önce cızırtı. Sonra yorgun bir erkek sesi. Altı, dedi. Sadece altı gece kaldı. Kuzey Usta sordu: Sen kimsin? Radyo sustu. Sonra adam, bir ninni mırıldandı. Gülşah'ın gözleri doldu. Çünkü o ninniyi, dünyada tek bir kişi biliyordu. Gülşah radyoya sarıldı ve sordu: Baba, sen misin?
+
+## 13. Bölüm: Üç Bardak
+**Eşya:** Üç çay bardağı
+
+> Bu bardak, otuz yıldır hiç soğumadı. On üçüncü kutudan üç çay bardağı çıktı. Birinde Kuzey yazıyordu. Birinde Gülşah. Üçüncüsünün üstündeki isim silinmişti. Ve içindeki çay, hâlâ sıcaktı. Kuzey Usta silik harfleri büyüteçle inceledi. Harfler tek tek geri geldi. Demir Usta. Kuzey Usta başını kaldırdı. Bu dükkânı kuran adam. Kendi babası. Otuz yıldır onun önlüğünü giyiyordu. Ama yüzünü, bir türlü hatırlayamıyordu.
+
+## 14. Bölüm: Aynada Yok
+**Eşya:** Kırık ayna
+
+> Bu aynada, bu kez Gülşah yok. On dördüncü gece, kutu boş geldi. Gülşah aynaya baktı ve dondu. Kuzey oradaydı. Kendisi yoktu. Sonra elleri solmaya başladı. Kutunun dibinde bir yazı vardı: Saat birini geri verirse, yerine birini ister. Kuzey Usta her şeyi anladı. Gülşah kurtulduğu için, saat onu geri çağırıyordu. Babası da bu yüzden kaybolmuştu. Otuz yıl önce, Gülşah'ı aramak için saatin içine girmişti.
+
+## 15. Bölüm: Kapının Öbür Yanı
+**Eşya:** Paslı anahtar
+
+> Bu kapı, dün gece burada değildi. Rafların arkası yıllardır düz duvardı. Ama on beşinci gece, kapı geri geldi. Kutudan çıkan anahtar da tam uydu. Gülşah iyice solmuştu. Kuzey Usta elini sıkıca tuttu. Beni bırakma, dedi Gülşah. Bırakmam. Kapıyı açtılar. İçeride ne geçmiş vardı, ne bugün. Bütün saatler durmuştu. Yerde ise, taze ayak izleri vardı. İzler, büyük saatin altına kadar gidiyordu. Ve orada, biri ayakta duruyordu.
+
+## 16. Bölüm: Demir Usta
+**Eşya:** Duran büyük saat
+
+> Bu adam, otuz yıldır bir saati tutuyor. Demir Usta'nın bir eli hep yelkovandaydı. Hiç yaşlanmamıştı. Baba, dedi Gülşah. Demir Usta gülümsedi ama elini çekmedi. Bırakırsam zaman kapanır, dedi. İçeride kalan, bir daha çıkamaz. Kutuları o göndermişti. Her gece, tek eliyle bir kutu. Kuzey Usta sordu: Seni neden unuttuk? Demir Usta başını eğdi. Saat, içine gireni unutturur. Ve yelkovan, parmaklarının arasından kaymaya başladı.
+
+## 17. Bölüm: Son Saniye
+**Eşya:** Kırmızı ibre
+
+> Bu gece bitmezse, üçü de yok olacak. Yelkovan kaydı. Kapı kapanmaya başladı. Kuzey Usta koştu ve yelkovanı tuttu. Siz çıkın, dedi. Ben kalırım. Demir Usta, olmaz, dedi. Birimiz hep eksik kalırız. Gülşah'ın aklına ilk kutu geldi. Cebinden kırmızı ibreyi çıkardı. Saat iki ibreyle durmuştu. Çünkü üçüncüsü hiç takılmamıştı. Akrep, Demir Usta. Yelkovan, Kuzey. Saniye, Gülşah. Gülşah saate tırmandı. Kapıda tek bir parmak aralık kalmıştı. Uzandı.
+
+## 18. Bölüm: Kimse Eksik Değil
+**Eşya:** Boş kapı
+
+> Bu gece, kapı çalmadı. Gülşah ibreyi yerine taktı. Tık. Saat, otuz yıl sonra ilk kez kendi kendine yürüdü. Artık onu kimsenin tutması gerekmiyordu. Üçü el ele, kapıdan geçti. Arkalarında kapı değil, düz bir duvar kaldı. Sabah tabela değişmişti: Demir ve Çocukları. Gece yarısı üçü birden kapıya baktı. Kimse çalmadı. Kutu da yoktu. Çünkü artık unutulan kimse kalmamıştı. Üç bardak çay koydular. Bu kez, üçü de sıcaktı.

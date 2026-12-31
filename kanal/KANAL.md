@@ -42,7 +42,7 @@ gizemli tamirhane, kuzey usta, animasyon dizi, türkçe animasyon, gizem hikayel
 ```
 Gece yarısı kapı çalar. Yerde bir kutu, içinde bozuk bir saat ve bir not: "Dokuz günün var."
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -57,7 +57,7 @@ Gece yarısı kapı çalar. Yerde bir kutu, içinde bozuk bir saat ve bir not: "
 ```
 Otuz yıl önceki bir maçı yayınlayan radyo... ve Kuzey Usta'nın adını bilen bir ses.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -72,7 +72,7 @@ Otuz yıl önceki bir maçı yayınlayan radyo... ve Kuzey Usta'nın adını bil
 ```
 Bir tekerleği eksik. Ve o tekerlek otuz yıldır Kuzey Usta'nın çekmecesinde.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -87,7 +87,7 @@ Bir tekerleği eksik. Ve o tekerlek otuz yıldır Kuzey Usta'nın çekmecesinde.
 ```
 Kuzey Usta yalnızdı. Fotoğraf öyle demiyordu.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -102,7 +102,7 @@ Kuzey Usta yalnızdı. Fotoğraf öyle demiyordu.
 ```
 "Kimsin?" diye yazdı. Tuşlar kendi kendine bastı.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -117,7 +117,7 @@ Kuzey Usta yalnızdı. Fotoğraf öyle demiyordu.
 ```
 Yedi parça cam birleşti. Aynadaki tamirhane doğruydu, yıl yanlıştı.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -132,7 +132,7 @@ Yedi parça cam birleşti. Aynadaki tamirhane doğruydu, yıl yanlıştı.
 ```
 Otuz yıldır rafların arkasında duran kapı. Altından ışık sızıyor.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -147,7 +147,7 @@ Otuz yıldır rafların arkasında duran kapı. Altından ışık sızıyor.
 ```
 Kuzey Usta her şeyi hatırladı. Ama kapı kapanıyor.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
@@ -156,19 +156,154 @@ Kuzey Usta her şeyi hatırladı. Ama kapı kapanıyor.
 **Sabit yorum:** Finalde ne olacak? Son tahminler 👇
 
 ### 9. Bölüm
-**Başlık:** Dokuzuncu Gün: Büyük Final ⏳ | Bölüm 9
+**Başlık:** Dokuzuncu Gün: Sezon Finali ⏳ | Bölüm 9
 
 **Açıklama:**
 ```
 İlk gece gelen saat aslında bozuk değildi.
 
-🔧 Gizemli Tamirhane, 9 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
 
 Çizim kiti: Burak Özer (@burakozerweb)
 
 #shorts #animasyon #final
 ```
-**Sabit yorum:** 2. sezon gelsin mi? 👇
+**Sabit yorum:** Sence kutular bitti mi? 👇
+
+### 10. Bölüm
+**Başlık:** Bu Saatin Eksik Parçası 30 Yıl Sonra Geldi ⏱️ | Bölüm 10
+
+**Açıklama:**
+```
+İki kişi hatırlandı. Peki unutulan üçüncü kim?
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #saat
+```
+**Sabit yorum:** Üçüncü kişi sence kim? 👇
+
+### 11. Bölüm
+**Başlık:** Fotoğrafta İki Kişi Var Ama Üç Gölge 👤 | Bölüm 11
+
+**Açıklama:**
+```
+Kuzey ile Gülşah'ın arasında, kimsenin görmediği biri duruyor.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #fotoğraf
+```
+**Sabit yorum:** Gölgeyi ilk bakışta fark ettin mi? 👇
+
+### 12. Bölüm
+**Başlık:** Bu Radyo Her Gece Geriye Sayıyor 📻 | Bölüm 12
+
+**Açıklama:**
+```
+Radyodaki yorgun ses, dünyada tek kişinin bildiği bir ninni mırıldanıyor.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #radyo
+```
+**Sabit yorum:** Sıfıra gelince ne olacak? 👇
+
+### 13. Bölüm
+**Başlık:** Bu Çay 30 Yıldır Soğumadı ☕ | Bölüm 13
+
+**Açıklama:**
+```
+Üçüncü bardağın üstündeki isim silinmiş. Harfler geri geliyor.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #çay
+```
+**Sabit yorum:** Sen olsan o çayı içer miydin? 👇
+
+### 14. Bölüm
+**Başlık:** Gülşah Artık Aynada Görünmüyor 🪞 | Bölüm 14
+
+**Açıklama:**
+```
+Saat birini geri verirse, yerine birini ister.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #ayna
+```
+**Sabit yorum:** Kuzey Usta ne yapmalı? 👇
+
+### 15. Bölüm
+**Başlık:** Bu Kapı Dün Gece Burada Değildi 🚪 | Bölüm 15
+
+**Açıklama:**
+```
+İçeride ne geçmiş var ne bugün. Ama taze ayak izleri var.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #kapı
+```
+**Sabit yorum:** O kapıdan sen geçer miydin? 👇
+
+### 16. Bölüm
+**Başlık:** 30 Yıldır Tek Eliyle Zamanı Tutuyor ✋ | Bölüm 16
+
+**Açıklama:**
+```
+Kutuları gönderen sonunda ortaya çıktı.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #zaman
+```
+**Sabit yorum:** Kutuları onun gönderdiğini tahmin etmiş miydin? 👇
+
+### 17. Bölüm
+**Başlık:** Kapı Kapanmadan Son Bir Saniye ⏳ | Bölüm 17
+
+**Açıklama:**
+```
+Biri içeride kalmak zorunda. Yoksa üçü de yok olacak.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #gerilim
+```
+**Sabit yorum:** Finalde kim kalacak? Son tahminler 👇
+
+### 18. Bölüm
+**Başlık:** Gece Yarısı Oldu, Kapı Çalmadı 🚪 FİNAL | Bölüm 18
+
+**Açıklama:**
+```
+On sekiz gecenin sonu. Bu kez kutu da yok.
+
+🔧 Gizemli Tamirhane, 18 bölümlük animasyon dizisi. Tüm bölümler sırayla oynatma listesinde.
+
+Çizim kiti: Burak Özer (@burakozerweb)
+
+#shorts #animasyon #final
+```
+**Sabit yorum:** Hangi eşya senin favorindi? 👇
 
 ## Etiketler (her bölümde aynı)
 ```
@@ -176,7 +311,28 @@ gizemli tamirhane, kuzey usta, gülşah, animasyon, türkçe animasyon, gizem, k
 ```
 
 ## Yayın planı
-Dokuz gün boyunca her akşam aynı saatte bir bölüm. Hikâyedeki "dokuz günün var" notuyla da örtüşür. Her yeni bölümde bir önceki bölümün sabit yorumuna yenisinin bağlantısını ekle.
+Her akşam 20.00'de (Türkiye saati) bir bölüm, YouTube otomatik yayınlar.
+
+| Bölüm | Tarih |
+|---|---|
+| 1 | 1 Ocak 2027 |
+| 2 | 2 Ocak 2027 |
+| 3 | 3 Ocak 2027 |
+| 4 | 4 Ocak 2027 |
+| 5 | 5 Ocak 2027 |
+| 6 | 6 Ocak 2027 |
+| 7 | 7 Ocak 2027 |
+| 8 | 8 Ocak 2027 |
+| 9 | 9 Ocak 2027 |
+| 10 | 10 Ocak 2027 |
+| 11 | 11 Ocak 2027 |
+| 12 | 12 Ocak 2027 |
+| 13 | 13 Ocak 2027 |
+| 14 | 14 Ocak 2027 |
+| 15 | 15 Ocak 2027 |
+| 16 | 16 Ocak 2027 |
+| 17 | 17 Ocak 2027 |
+| 18 | 18 Ocak 2027 |
 
 ## Kurulum
 1. YouTube Studio > Özelleştirme: ad, kullanıcı adı, açıklama, banner, profil resmi ve filigranı ekle.

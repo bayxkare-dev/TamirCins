@@ -1,0 +1,183 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 35.07,
+ "music": {
+  "style": "epic",
+  "start": 0,
+  "stop": 32.03,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 1.367,
+   "kind": "tick",
+   "gain_db": 0
+  },
+  {
+   "t": 2.467,
+   "kind": "whoosh",
+   "gain_db": -3
+  },
+  {
+   "t": 3.633,
+   "kind": "click",
+   "gain_db": 3
+  },
+  {
+   "t": 3.7,
+   "kind": "magic",
+   "gain_db": 0
+  },
+  {
+   "t": 4.167,
+   "kind": "tick",
+   "gain_db": 5
+  },
+  {
+   "t": 4.633,
+   "kind": "tick",
+   "gain_db": 3
+  },
+  {
+   "t": 5.133,
+   "kind": "tick",
+   "gain_db": 3
+  },
+  {
+   "t": 5.633,
+   "kind": "tick",
+   "gain_db": 3
+  },
+  {
+   "t": 6.133,
+   "kind": "tick",
+   "gain_db": 3
+  },
+  {
+   "t": 6.633,
+   "kind": "tick",
+   "gain_db": 3
+  },
+  {
+   "t": 7.133,
+   "kind": "tick",
+   "gain_db": 3
+  },
+  {
+   "t": 7.667,
+   "kind": "bell",
+   "gain_db": -1
+  },
+  {
+   "t": 7.733,
+   "kind": "success",
+   "gain_db": -3
+  },
+  {
+   "t": 9,
+   "kind": "swish",
+   "gain_db": -4
+  },
+  {
+   "t": 10,
+   "kind": "success",
+   "gain_db": -6
+  },
+  {
+   "t": 11.133,
+   "kind": "footsteps",
+   "gain_db": -2
+  },
+  {
+   "t": 11.867,
+   "kind": "footsteps",
+   "gain_db": -2
+  },
+  {
+   "t": 12.667,
+   "kind": "magic",
+   "gain_db": -1
+  },
+  {
+   "t": 13.333,
+   "kind": "thud",
+   "gain_db": 1
+  },
+  {
+   "t": 14.733,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 15.9,
+   "kind": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 18.167,
+   "kind": "stamp",
+   "gain_db": 1
+  },
+  {
+   "t": 18.267,
+   "kind": "success",
+   "gain_db": -2
+  },
+  {
+   "t": 20.267,
+   "kind": "bell",
+   "gain_db": -2
+  },
+  {
+   "t": 21.133,
+   "kind": "swish",
+   "gain_db": -3
+  },
+  {
+   "t": 22.067,
+   "kind": "tick",
+   "gain_db": 1
+  },
+  {
+   "t": 22.533,
+   "kind": "tick",
+   "gain_db": 1
+  },
+  {
+   "t": 23,
+   "kind": "door",
+   "gain_db": -3
+  },
+  {
+   "t": 24.533,
+   "kind": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 25.633,
+   "kind": "success",
+   "gain_db": -6
+  },
+  {
+   "t": 27.967,
+   "kind": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 28.433,
+   "kind": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 28.9,
+   "kind": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 31.167,
+   "kind": "success",
+   "gain_db": -3
+  }
+ ]
+}

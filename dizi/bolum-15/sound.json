@@ -1,0 +1,138 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 34.33,
+ "music": {
+  "style": "tense",
+  "start": 0,
+  "stop": 32.3,
+  "sting": true,
+  "level_db": -15
+ },
+ "sfx": [
+  {
+   "t": 0.067,
+   "kind": "magic",
+   "gain_db": -3
+  },
+  {
+   "t": 1.567,
+   "kind": "impact",
+   "gain_db": -5
+  },
+  {
+   "t": 2.933,
+   "kind": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t": 4.667,
+   "kind": "thud",
+   "gain_db": -4
+  },
+  {
+   "t": 5.733,
+   "kind": "riser",
+   "gain_db": -5
+  },
+  {
+   "t": 6.767,
+   "kind": "impact",
+   "gain_db": 0
+  },
+  {
+   "t": 6.8,
+   "kind": "magic",
+   "gain_db": -1
+  },
+  {
+   "t": 8.867,
+   "kind": "click",
+   "gain_db": 0
+  },
+  {
+   "t": 10,
+   "kind": "click",
+   "gain_db": 3
+  },
+  {
+   "t": 10.067,
+   "kind": "success",
+   "gain_db": -6
+  },
+  {
+   "t": 11.067,
+   "kind": "magic",
+   "gain_db": -5
+  },
+  {
+   "t": 13.233,
+   "kind": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 16.6,
+   "kind": "success",
+   "gain_db": -7
+  },
+  {
+   "t": 17.533,
+   "kind": "door",
+   "gain_db": 1
+  },
+  {
+   "t": 17.933,
+   "kind": "magic",
+   "gain_db": -1
+  },
+  {
+   "t": 19.467,
+   "kind": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t": 21.333,
+   "kind": "tick",
+   "gain_db": -2
+  },
+  {
+   "t": 22.067,
+   "kind": "tick",
+   "gain_db": -5
+  },
+  {
+   "t": 22.867,
+   "kind": "impact",
+   "gain_db": -4
+  },
+  {
+   "t": 25.233,
+   "kind": "footsteps",
+   "gain_db": 0
+  },
+  {
+   "t": 25.867,
+   "kind": "footsteps",
+   "gain_db": 0
+  },
+  {
+   "t": 27.333,
+   "kind": "footsteps",
+   "gain_db": -3
+  },
+  {
+   "t": 28.867,
+   "kind": "riser",
+   "gain_db": -4
+  },
+  {
+   "t": 30.633,
+   "kind": "impact",
+   "gain_db": 0
+  },
+  {
+   "t": 32.267,
+   "kind": "impact",
+   "gain_db": 1
+  }
+ ]
+}
