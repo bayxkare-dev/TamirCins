@@ -38,7 +38,8 @@ import time
 import urllib.request
 from pathlib import Path
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly",
+          "https://www.googleapis.com/auth/youtube.force-ssl"]  # force-ssl: yorum okuma/cevap
 TOKEN_DEFAULT = Path.home() / ".config" / "tamircins" / "youtube_token.json"
 CHANNEL_ID = "UCuKVn1aDPosVUA11EufWMHw"          # @TamirCins: uploads to any other channel are refused
 # This session uploads ONLY to TamirCins (CLAUDE.md: other channels upload from their own windows).
