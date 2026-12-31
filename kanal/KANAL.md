@@ -311,28 +311,28 @@ gizemli tamirhane, kuzey usta, gülşah, animasyon, türkçe animasyon, gizem, k
 ```
 
 ## Yayın planı
-Her akşam 20.00'de (Türkiye saati) bir bölüm, YouTube otomatik yayınlar.
+Üç günde bitecek şekilde günde 6 bölüm (Türkiye saati), YouTube otomatik yayınlar.
 
 | Bölüm | Tarih |
 |---|---|
-| 1 | 1 Ocak 2027 |
-| 2 | 2 Ocak 2027 |
-| 3 | 3 Ocak 2027 |
-| 4 | 4 Ocak 2027 |
-| 5 | 5 Ocak 2027 |
-| 6 | 6 Ocak 2027 |
-| 7 | 7 Ocak 2027 |
-| 8 | 8 Ocak 2027 |
-| 9 | 9 Ocak 2027 |
-| 10 | 10 Ocak 2027 |
-| 11 | 11 Ocak 2027 |
-| 12 | 12 Ocak 2027 |
-| 13 | 13 Ocak 2027 |
-| 14 | 14 Ocak 2027 |
-| 15 | 15 Ocak 2027 |
-| 16 | 16 Ocak 2027 |
-| 17 | 17 Ocak 2027 |
-| 18 | 18 Ocak 2027 |
+| 1 | 1 Ocak Cuma 10.00 |
+| 2 | 1 Ocak Cuma 12.00 |
+| 3 | 1 Ocak Cuma 14.00 |
+| 4 | 1 Ocak Cuma 16.00 |
+| 5 | 1 Ocak Cuma 18.00 |
+| 6 | 1 Ocak Cuma 20.00 |
+| 7 | 2 Ocak Cumartesi 10.00 |
+| 8 | 2 Ocak Cumartesi 12.00 |
+| 9 | 2 Ocak Cumartesi 14.00 |
+| 10 | 2 Ocak Cumartesi 16.00 |
+| 11 | 2 Ocak Cumartesi 18.00 |
+| 12 | 2 Ocak Cumartesi 20.00 |
+| 13 | 3 Ocak Pazar 10.00 |
+| 14 | 3 Ocak Pazar 12.00 |
+| 15 | 3 Ocak Pazar 14.00 |
+| 16 | 3 Ocak Pazar 16.00 |
+| 17 | 3 Ocak Pazar 18.00 |
+| 18 | 3 Ocak Pazar 20.00 |
 
 ## Kurulum
 1. YouTube Studio > Özelleştirme: ad, kullanıcı adı, açıklama, banner, profil resmi ve filigranı ekle.

@@ -1,4 +1,4 @@
-"""2. sezonu gizli yükler, listeye ekler; 'zamanla' ile 18 bölümü günde bir 20.00'ye (TSİ) ayarlar."""
+"""2. sezonu gizli yükler, listeye ekler; 'zamanla' ile 18 bölümü günde 6 (TSİ 10,12,14,16,18,20) ayarlar."""
 import yt,json,re,sys,datetime as d
 assert yt.benim()['id']==yt.KANAL
 R='/home/user/TamirCins/'; D=R+'kanal/kaynak/yuklenen.json'; Y=json.load(open(D)); M=open(R+'kanal/KANAL.md').read()
@@ -19,9 +19,9 @@ if sys.argv[1]=='yukle':
         Y[str(i)]=json.loads(r)['id']; kaydet(); print(i,Y[str(i)],flush=True)
         yt.api('playlistItems',{'part':'snippet'},{'snippet':{'playlistId':Y['liste'],'resourceId':{'kind':'youtube#video','videoId':Y[str(i)]}}},'POST')
 if sys.argv[1]=='zamanla':
-    t0=d.datetime.fromisoformat(sys.argv[2]+'T17:00:00+00:00'); simdi=d.datetime.now(d.timezone.utc)
+    t0=d.datetime.fromisoformat(sys.argv[2]+'T07:00:00+00:00'); an=lambda i:t0+d.timedelta(days=(i-1)//6,hours=2*((i-1)%6)); simdi=d.datetime.now(d.timezone.utc)
     for i in range(1,19):
-        if t0+d.timedelta(i-1)<simdi+d.timedelta(minutes=30): print(i,'tarihi geçti, dokunulmadı'); continue
+        if an(i)<simdi+d.timedelta(minutes=30): print(i,'tarihi geçti, dokunulmadı'); continue
         if str(i) not in Y: print(i,'henüz yüklü değil, atlandı'); continue
-        z=(t0+d.timedelta(i-1)).strftime('%Y-%m-%dT%H:%M:%SZ')
+        z=an(i).strftime('%Y-%m-%dT%H:%M:%SZ')
         r=yt.api('videos',{'part':'snippet,status'},{'id':Y[str(i)],'snippet':snip(i),'status':{'privacyStatus':'private','publishAt':z,'selfDeclaredMadeForKids':False,'embeddable':True,'publicStatsViewable':True,'license':'youtube'}},'PUT'); print(i,r['status'].get('publishAt'),r['snippet']['title'],flush=True)
