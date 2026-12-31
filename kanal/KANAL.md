@@ -183,3 +183,15 @@ Dokuz gün boyunca her akşam aynı saatte bir bölüm. Hikâyedeki "dokuz gün�
 2. Ayarlar > Kanal: anahtar kelimeleri yapıştır.
 3. Oynatma listesini oluştur, bölümleri sırayla ekle.
 4. "Çocuklara özel" sorusunu kendin değerlendir: "Evet" dersen yorumlar kapanır.
+
+## Yüklenen bölümler (gizli)
+- 1. bölüm: https://youtu.be/jEn9IKQ-e9A
+- 2. bölüm: https://youtu.be/V2eCK5xCA60
+- 3. bölüm: https://youtu.be/1rJiKU5ldLo
+- 4. bölüm: https://youtu.be/Gx9ONAAufaA
+- 5. bölüm: https://youtu.be/o4bGrH-jTug
+- 6. bölüm: https://youtu.be/35fK474TPBs
+- 7. bölüm: https://youtu.be/ty-EFlF7_xw
+- 8. bölüm: https://youtu.be/Qz5LjrTNMCM
+- 9. bölüm: https://youtu.be/my2hemRJchY
+- Oynatma listesi: https://www.youtube.com/playlist?list=PLfPFyeZe9CbU
