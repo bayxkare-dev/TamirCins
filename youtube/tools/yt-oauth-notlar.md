@@ -30,3 +30,4 @@ Durum (28 Aralık 2026): kurulum yarım, ertelendi. Günlük yüklemeler Windsor
 - Kanal Gizemli Tamirhane (UCyrknrGjfOJvUJS3DSeJmVg), hesap bayxkare5. İstemci "Gizemli Tamirhane yükleme"; değerler GT_YT_* adlarında. İzinler youtube.upload + youtube.readonly + youtube.force-ssl. Token testi başarılı (yalnızca okuma).
 - Ders: bu ortamın değişken kutusu üç kanal penceresinde ortak. Yeni kanal eklerken mevcut satırların ADINI değiştirme, altına yeni satır aç (ilk denemede Trafik Hoca'nın YT_* satırları GT_YT_ olmuştu, düzeltildi).
 - Güncel özet: TamirCins = TC_YT_*, Mystery Pulse = MP_YT_*, Trafik Hoca = YT_*, Gizemli Tamirhane = GT_YT_*.
+- 2026-12-31 13:40 TSİ: TC_YT_REFRESH_TOKEN youtube.force-ssl ile yenilendi (kullanıcı). Test: kanal TamirCins, commentThreads HTTP 200. Yorum kontrolü artık Windsor'sız (yt_upload.py comments/reply). Not: çalışan oturum eski token'ı tutar; yeni oturumda geçerli.
