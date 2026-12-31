@@ -35,3 +35,8 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Fren hidroliği koyulaştı mı? 3 işaret → Bölüm 60 (çizgi film, Kerem atölyeye gelir)
 - [ ] Scooter variatör ve kayış aşınması (PCX, NMAX, Activa): 3 işaret
 - [x] Soğuk sabah motor zor çalışıyor: 3 sebep → Bölüm 61 (çizgi film)
+- [x] Motordan benzin kokusu geliyor: 3 sebep → Bölüm 62 (çizgi film, yakıt güvenliği)
+- [x] Hız göstergesi çalışmıyor: 3 sebep → Bölüm 63 (çizgi film)
+- [ ] Far zayıf yanıyor: 3 sebep (elektrik güvenlik notu)
+- [ ] Vites zor geçiyor: 3 sebep (yağ ve ayar kılavuzda)
+- [ ] Motor titreşimi arttı: 3 sebep
