@@ -34,3 +34,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 
 ## Yayın
 - 2026-12-31 22:17 TSİ: https://youtube.com/shorts/N_HsoNHExb4 gizli yüklendi, zamanlı yayın 12:00 TSİ (publishAt 2027-01-01T09:00Z); açıklama birebir aynı
+- 2027-01-01 12:05 TSİ kontrol: yayında (public)
