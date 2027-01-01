@@ -8,11 +8,11 @@ Sırayla yapılır. Biten `[x]` olur. Aynı gün içinde iki benzer tür yan yan
 - [x] refleks: yeşilde durdur, süreni gör
 - [ ] renk-tuzagi (ekran, zamanlı): Stroop. Yazıyı değil rengi söyle, süre işler
 - [ ] hayalet-renk (ekran): ters renkli canavara 15 sn bak, boş ekranda doğru rengiyle belirir (ardıl görüntü)
-- [ ] mirildanma (vücut): burnunu kapatıp mırıldanamazsın, hava çıkacak yer bulamaz. Birkaç saniye, zorlamadan
+- [x] mirildanma (vücut): burnunu kapatıp mırıldanamazsın, hava çıkacak yer bulamaz. Birkaç saniye, zorlamadan
 - [ ] on-saniye (ekran, zamanlı): içinden say, tam 10. saniyede durdur
 - [ ] ucan-parmak (vücut): iki işaret parmağını burun hizasında birleştir, uzağa bak, arada uçan parmak belirir
 - [ ] ayni-renk (ekran): gölgedeki iki kare aynı renk, çevresi silinince görülür
-- [ ] ayak-ve-alti (vücut): otururken sağ ayağını saat yönünde çevir, elinle 6 çiz, ayağın yön değiştirir
+- [x] ayak-ve-alti (vücut): otururken sağ ayağını saat yönünde çevir, elinle 6 çiz, ayağın yön değiştirir
 - [ ] eriyen-oda (ekran): dönen spirale 20 sn bak, sonra sabit resim büyür ya da küçülür (hareket ardıl etkisi)
 - [ ] avucta-delik (vücut, kâğıt rulo): bir gözle rulodan bak, öteki elinde delik görünür
 - [ ] kaybolan-halka (ekran): ortadaki noktaya bak, soluk renkler silinir (Troxler solması)

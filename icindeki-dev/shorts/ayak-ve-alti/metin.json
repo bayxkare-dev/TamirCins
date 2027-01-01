@@ -1,0 +1,88 @@
+[
+ {
+  "yazi": "Ayağın birazdan seni dinlemeyecek!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Otur ve sağ ayağını kaldır.",
+  "ara": 0.15,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Saat yönünde çevir. Sakın durma!",
+  "ara": 1.6,
+  "grup": [
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Şimdi sağ elinle havaya altı çiz!",
+  "ara": 4.4,
+  "grup": [
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Ayağın ters döndü, değil mi?",
+  "ara": 0.3,
+  "grup": [
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Çünkü aynı taraftaki el ve ayak, aynı yöne dönmek ister.",
+  "ara": 0.15,
+  "grup": [
+   3,
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Altı çizerken elin sola döner, ayağın da ona uyar.",
+  "ara": 0.3,
+  "grup": [
+   2,
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Bir de sol elinle dene, daha kolay gelecek!",
+  "ara": 1.8,
+  "grup": [
+   2,
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Abone ol, dev her gün büyüsün!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Kaçıncı denemede başardın? Yorumlara yaz!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   2
+  ]
+ }
+]

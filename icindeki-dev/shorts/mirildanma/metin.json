@@ -1,0 +1,83 @@
+[
+ {
+  "yazi": "Birazdan sesin kesilecek!",
+  "ara": 0.2,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Ağzını kapat ve mırıldan.",
+  "ara": 2.4,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Şimdi burnunu kapat!",
+  "ara": 2.6,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Sesin gitti, değil mi?",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Çünkü ağzın kapalıyken hava burnundan çıkar.",
+  "ara": 0.15,
+  "grup": [
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Burnunu kapatınca hava sıkışır, ses tellerin titreyemez.",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Burnunu bırak. Sesin geri geldi!",
+  "ara": 0.9,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Yanındakine de yaptır, yüzünü izle!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Abone ol, her gün yeni bir güç öğren!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Sesin kesildi mi? Evet ya da hayır yaz!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   3,
+   2
+  ]
+ }
+]

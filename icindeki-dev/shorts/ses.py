@@ -2,6 +2,7 @@
 import difflib,json,os,re,subprocess,sys,numpy as np,soundfile as sf,supertonic
 from faster_whisper import WhisperModel
 D=sys.argv[1];R=44100;M=json.load(open(D+'/metin.json'))
+for c in M: assert sum(c['grup'])==len(c['yazi'].split()),c  # altyazı grupları kelime sayısına eşit olmalı
 T=supertonic.TTS(auto_download=True);st=T.get_voice_style(os.environ.get('SES','M2'));W=WhisperModel('small',compute_type='int8',cpu_threads=4)
 n=lambda x:re.sub(r"[^a-zçğıöşü0-9]","",x.replace('İ','i').replace('I','ı').lower().replace('â','a').replace('ss','s'))
 def kirp(a):
