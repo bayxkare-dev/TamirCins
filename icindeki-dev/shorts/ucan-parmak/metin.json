@@ -1,0 +1,82 @@
+[
+ {
+  "yazi": "Havada uçan bir parmak göreceksin!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "İki işaret parmağını burnunun hizasında uç uca getir.",
+  "ara": 0.2,
+  "grup": [
+   3,
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Parmaklarına değil, arkadaki duvara bak!",
+  "ara": 4.0,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Ortada minik bir parmak belirdi!",
+  "ara": 0.3,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Şimdi parmaklarını biraz ayır, havada uçuyor!",
+  "ara": 2.4,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Çünkü uzağa bakınca iki gözün farklı görüntü yollar.",
+  "ara": 0.15,
+  "grup": [
+   3,
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Beynin onları üst üste bindirince, ortada iki uçlu parmak oluşur.",
+  "ara": 0.3,
+  "grup": [
+   2,
+   3,
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Bunu gördüysen, yarınki yanılsamaya da hazırsın. Abone ol!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Uçtu mu, uçmadı mı? Yorumlara yaz!",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ }
+]

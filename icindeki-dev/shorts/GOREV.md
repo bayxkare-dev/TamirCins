@@ -6,7 +6,7 @@ Saatler (Türkiye): **08:30, 12:30, 16:00, 19:00**. Bunlar başlangıç tahminid
 ## Adımlar
 1. `git fetch origin claude/epic-tesla-wdn85u && git checkout -B claude/epic-tesla-wdn85u FETCH_HEAD`, sonra `cd icindeki-dev/shorts`.
 2. Kurulum: `pip install -q supertonic faster-whisper soundfile pillow numpy`. Modeller ilk çalışmada iner. Playwright ve ffmpeg hazır gelir, `playwright install` çalıştırma.
-3. `python3 takvim.py`: yarının boş saatlerini verir. Boş saat yoksa dur. Yalnızca boş saatler kadar video üret.
+3. `python3 takvim.py`: yarından başlayarak ilk boş günü ve saatlerini verir. Yalnızca o günün boş saatleri için üret, daha ileriye gitme. Böylece hep bir gün yedek olur.
 4. `KONULAR.md`'den sıradaki konuları al. Açıklamadaki bilgiyi web'de güvenilir bir kaynaktan doğrula. Doğrulanamayan iddiayı yazma, sayı uydurma.
 5. Her konu için `KLASOR/` aç: `metin.json`, `sahne.js`, `efektler.py`, `bilgi.json`. Örnek: `kor-nokta` (ekran yanılsaması), `refleks` (zamanlı test), `kilitli-parmak` (vücut). Ortak çizimler `../cizim.js` ve `ortak.js` içinde, oraya eklenen şey öteki videoları bozmamalı.
 6. `./uret.sh KLASOR` (zamanlı testlerde `FPS=60`). Kare özetini aç ve bak. Ses üretimi işlemciyi doldurur: iki `ses.py` aynı anda çalışmasın, biri render alırken öteki ses üretebilir.

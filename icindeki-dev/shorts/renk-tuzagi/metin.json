@@ -1,0 +1,77 @@
+[
+ {
+  "yazi": "Beynin bu testte takılacak!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Yazıyı okuma, rengini yüksek sesle söyle!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Önce kolay tur.",
+  "ara": 5.0,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Kolaydı. Şimdi tuzak geliyor!",
+  "ara": 7.3,
+  "grup": [
+   1,
+   3
+  ]
+ },
+ {
+  "yazi": "Kaç kere takıldın?",
+  "ara": 0.3,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Okumak o kadar otomatik ki, beynin kelimeyi renkten önce yakalar.",
+  "ara": 0.15,
+  "grup": [
+   3,
+   2,
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Sonra iki cevap kafanda kavga eder!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Hatasız geçtiysen gerçek devsin. Abone ol, yarın yenisi var!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2,
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Kaç hata yaptın? Yorumlara yaz!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   2
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+// Ardıl görüntü. Canavar tam ters renkte (invert) gösterilir, ekran boşalınca göz kendi pembesini ekler. Bakma ekranında hiçbir şey kıpırdamaz.
+const X=490,YY=760,GZ='#f4f4f4',nokta=(c='#111')=>`<circle cx="${X}" cy="${YY}" r="15" fill="${c}" stroke="#fff" stroke-width="7"/>`;
+const ters=s=>`<g style="filter:invert(1)">${s}</g>`,hucre=(x,y,c,uyku,t,k)=>g(x,y+(uyku?0:-Math.abs(Math.sin(t*7))*26),k,`<path d="M-90 150V-20q0-110 90-110t90 110v170Z" fill="${c}" stroke="${I}" stroke-width="15" stroke-linejoin="round"/>${uyku?`<path d="M-56-8q20 20 40 0M16-8q20 20 40 0" fill="none" stroke="${I}" stroke-width="12" stroke-linecap="round"/><ellipse cy="52" rx="16" ry="20" fill="${I}"/>`:`${eye(-36,-8,27)}${eye(36,-8,27)}<path d="M-32 48q32 40 64 0Z" fill="${I}"/>`}`);
+const zzz=(x,y,t)=>[0,1,2].map(i=>{const u=(t*.6+i/3)%1;return`<g opacity="${Math.sin(u*Math.PI)}">${yazi(x+u*70,y-u*190,70+u*40,'z',W)}</g>`}).join('');
+function kare(t){const a=i=>Z[i][0],b=i=>Z[i][1];let s='';
+ if(t<a(1)-.1)s=isin(t,'#111a3a','#1b2752')+g(X,700,1,`<rect x="-300" y="-430" width="600" height="860" rx="70" fill="${GZ}" stroke="${I}" stroke-width="22"/>`)+yazi(X,790,420,'?',['#ff3d6e','#ffc61a','#1fc7a8'][Math.floor(t*2.5)%3],1+.05*Math.sin(t*9));
+ else if(t<a(2)){const kl=a(2)-t,bas=t>b(1)+.13;s=`<rect width="1080" height="1920" fill="${GZ}"/>`+ters(canavar(X,YY+20,2.1))+nokta()+(bas?`<text x="${X}" y="1480" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="120" fill="#777">${Math.ceil(kl)}</text>`:'')}
+ else if(t<a(3)-.05)s=`<rect width="1080" height="1920" fill="${GZ}"/>`+nokta();
+ else if(t<a(4)-.1)s=isin(t,'#ffb02e','#ffc25c')+g(265,740,back(t,a(3)),`<rect x="-200" y="-290" width="400" height="580" rx="50" fill="${GZ}" stroke="${I}" stroke-width="18"/><circle r="10" fill="#111"/>`)+g(715,740,back(t,a(3)+.25),`<rect x="-200" y="-290" width="400" height="580" rx="50" fill="${GZ}" stroke="${I}" stroke-width="18"/>`+canavar(0,0,.85,Math.sin(t*6)*5))+yazi(265,370,92,'EKRAN',W,back(t,a(3)))+yazi(715,370,92,'SENİN GÖZÜN',W,.82*back(t,a(3)+.25));
+ else if(t<a(6)-.1){const u=t>a(4)+1.2,f=t>a(5);s=isin(t,f?'#a3163c':'#0f6f63',f?'#b92249':'#148174')+(f?canavar(X,420,1.15*back(t,a(5)+.1),Math.sin(t*7)*5):ters(canavar(X,420,1.15)))+hucre(200,1010,'#ff4b5f',false,f?t:0,1)+hucre(490,1010,'#35c46a',f||u,t,1)+hucre(780,1010,'#4a8dff',f||u,t,1)+(u||f?zzz(560,860,t)+zzz(850,860,t+.4):'')}
+ else if(t<a(7)-.1){const w=b(6)-1.05;s=t<w?isin(t,'#111a3a','#1b2752')+man(X,1270,2.25,'hip','wow')+konfeti(t-a(6),X,640):abone(t,w,'#ffb02e','#ffc25c','up',.3)}
+ else s=secenek(t,a(7),'#111a3a','#1b2752','Hangi renk?',[['PEMBE','#ff3d6e'],['BAŞKA','#1fa890']]);
+ return svg(s,t)}

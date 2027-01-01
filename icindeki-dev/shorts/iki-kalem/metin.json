@@ -1,0 +1,88 @@
+[
+ {
+  "yazi": "Bir kalemi iki kalem sanacaksın!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Orta parmağını işaret parmağının üstüne çaprazla.",
+  "ara": 0.25,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Kalemi iki parmak ucunun arasında gezdir.",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Şimdi gözlerini kapat!",
+  "ara": 4.6,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Aç! Kaç kalem hissettin?",
+  "ara": 0.4,
+  "grup": [
+   1,
+   3
+  ]
+ },
+ {
+  "yazi": "Tek kalem var, ama çoğu kişi iki tane hisseder.",
+  "ara": 0.2,
+  "grup": [
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Çünkü normalde parmakların dış kenarlarına aynı anda iki ayrı şey değer.",
+  "ara": 0.15,
+  "grup": [
+   2,
+   3,
+   2,
+   4
+  ]
+ },
+ {
+  "yazi": "Beynin çaprazladığını hesaba katmaz!",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Vücudunun sırları bitmedi. Abone ol, yarın birini daha çözelim!",
+  "ara": 0.2,
+  "grup": [
+   3,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Kaç kalem hissettin? Yorumlara yaz!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   2
+  ]
+ }
+]

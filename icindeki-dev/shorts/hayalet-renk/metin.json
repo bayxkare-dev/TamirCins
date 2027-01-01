@@ -1,0 +1,70 @@
+[
+ {
+  "yazi": "Ekranda olmayan bir rengi göreceksin!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Canavarın ortasındaki noktaya bak. Gözünü hiç ayırma!",
+  "ara": 8.3,
+  "grup": [
+   2,
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Gözünü kırp, renkler geliyor!",
+  "ara": 3.5,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Pembe canavarı gördün mü? Ekran bomboştu!",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Çünkü göz hücrelerin uzun süre baktığın renge alıştı.",
+  "ara": 0.15,
+  "grup": [
+   3,
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Renk gidince tam tersini gördün.",
+  "ara": 0.3,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Bugün gözünü kandırdık, yarın başka yerini. Abone ol!",
+  "ara": 0.2,
+  "grup": [
+   3,
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Hangi rengi gördün? Yorumlara yaz!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   2
+  ]
+ }
+]
