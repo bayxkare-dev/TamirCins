@@ -37,6 +37,9 @@ kışın ısıtma, motor sesi, yağmur, zincir yağlama, kask, kayış, gidon, h
 - [x] Soğuk sabah motor zor çalışıyor: 3 sebep → Bölüm 61 (çizgi film)
 - [x] Motordan benzin kokusu geliyor: 3 sebep → Bölüm 62 (çizgi film, yakıt güvenliği)
 - [x] Hız göstergesi çalışmıyor: 3 sebep → Bölüm 63 (çizgi film)
-- [ ] Far zayıf yanıyor: 3 sebep (elektrik güvenlik notu)
-- [ ] Vites zor geçiyor: 3 sebep (yağ ve ayar kılavuzda)
+- [x] Far zayıf yanıyor: 3 sebep → Bölüm 64 (çizgi film)
+- [x] Vites zor geçiyor: 3 sebep → Bölüm 65 (çizgi film)
 - [ ] Motor titreşimi arttı: 3 sebep
+- [ ] Fren hidroliği kararmış: 3 işaret (fren güvenlik notu)
+- [ ] Zincir çabuk gevşiyor: 3 sebep
+- [ ] Korna ötmüyor: 3 sebep (elektrik güvenlik notu)
