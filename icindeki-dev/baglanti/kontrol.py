@@ -99,25 +99,33 @@ def yt_yorumlar(adet, durum="published"):
         print("Yorum yok.")
 
 
-def biz_cevapladik(konu, kanal):
-    """Bu yorumun altında kanalın kendi cevabı var mı?"""
+def konusma(konu):
+    """Yorumun altındaki cevaplar, eskiden yeniye: (bizden mi, yazan, metin)"""
+    kanal = yt_kanal()["id"]
     r = yt("GET", "comments", {"part": "snippet", "parentId": konu, "maxResults": 100, "textFormat": "plainText"})
-    return any(c["snippet"].get("authorChannelId", {}).get("value") == kanal for c in r.get("items", []))
+    l = sorted((c["snippet"] for c in r.get("items", [])), key=lambda c: c["publishedAt"])
+    return [(c.get("authorChannelId", {}).get("value") == kanal, c["authorDisplayName"], c["textDisplay"]) for c in l]
+
+
+def sira_bizde(cevaplar):
+    """Son söz bizde değilse cevap sırası bizdedir. Aynı konuşmada en fazla 5 cevap yazılır."""
+    return not (cevaplar and cevaplar[-1][0]) and sum(c[0] for c in cevaplar) < 5
 
 
 def yt_yeni(adet):
-    """Kanalın henüz cevaplamadığı, başkasının yazdığı yorumlar"""
+    """Cevap bekleyen yorumlar ve cevaplarımıza yazılan karşılıklar"""
     kanal, var = yt_kanal()["id"], False
     d = yt("GET", "commentThreads", {"part": "snippet", "allThreadsRelatedToChannelId": kanal, "maxResults": adet,
                                      "order": "time", "textFormat": "plainText"})
     for x in d.get("items", []):
         s = x["snippet"]["topLevelComment"]["snippet"]
-        if s.get("authorChannelId", {}).get("value") == kanal:
-            continue
-        if biz_cevapladik(x["id"], kanal):
+        c = konusma(x["id"])
+        if not sira_bizde(c) or (not c and s.get("authorChannelId", {}).get("value") == kanal):
             continue
         var = True
         print(f"{x['id']} | {s['publishedAt'][:16]} | {s['authorDisplayName']} | video {s.get('videoId', '-')}\n    {s['textDisplay']}")
+        for biz, ad, metin in c:
+            print(f"      ↳ {'BİZ' if biz else ad}: {metin}")
     if not var:
         print("Cevaplanmamış yorum yok.")
 
@@ -177,7 +185,7 @@ def main(a):
     elif k == "yt-bekleyen":
         yt_yorumlar(int(r[0]) if r else 20, "heldForReview")
     elif k == "yt-cevap":
-        if biz_cevapladik(a[1], yt_kanal()["id"]):
+        if not sira_bizde(konusma(a[1])):
             raise Hata("Bu yoruma zaten cevap verilmiş.")
         yt("POST", "comments", {"part": "snippet"}, {"snippet": {"parentId": r[0], "textOriginal": r[1]}})
         print("Cevap gönderildi.")
