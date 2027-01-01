@@ -32,8 +32,8 @@ Bitince dört değerin olacak. **Bunları sohbete yazma**, yalnız ortam ayarlar
 
 ## 3. Instagram bağlantısı
 Meta panelindeki düğme adları zaman zaman değişir. Birebir aynısı yoksa en yakın olanı seç.
-1. https://developers.facebook.com/apps adresinde **Create app** de. Kullanım amacı olarak Instagram'daki mesaj ve içerik yönetimini seç.
-2. Uygulamada **Instagram > API setup with Instagram login** bölümüne gir.
+1. Instagram hesabı **herkese açık** ve **profesyonel** (İçerik üreticisi) olmalı.
+2. https://developers.facebook.com/apps adresinde **Create App** de. Kullanım amacı: **Other**, uygulama türü: **Business**. İşletme hesabı bağlama adımını atlayabilirsin. Uygulama panelinde **Instagram** ürününü bulup **Set up** de, sonra soldan **Instagram > API setup with Instagram login** bölümüne gir ("business login" de yazabilir).
 3. İzinlerde şunlar olsun:
    - `instagram_business_basic`
    - `instagram_business_manage_comments` (yorum kontrolü)
@@ -52,8 +52,8 @@ Yalnız kendi hesabını yönettiğin için standart erişim yeterli. Anahtar 60
    DEV_YT_REFRESH_TOKEN=...
    DEV_IG_ACCESS_TOKEN=...
    ```
-3. Kaydet ve **yeni oturum aç**. Değişkenler açık oturuma gelmez.
-4. Yeni oturumda "İçindeki Dev bağlantısını kontrol et" yaz.
+3. Kaydet. Değişkenler açık oturuma gelmezse **yeni oturum aç**.
+4. Sonra "İçindeki Dev bağlantısını kontrol et" yaz.
 
 Bu değerleri ortamı kullanan herkes ve ortamdaki komutlar okuyabilir. Ortamı başkasıyla paylaşma.
 
