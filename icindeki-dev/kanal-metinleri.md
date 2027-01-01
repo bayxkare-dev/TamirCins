@@ -102,3 +102,10 @@ YouTube Studio > Özelleştirme
 **Dosya:** `shorts/kor-nokta/kor-nokta.mp4` (27 saniye, dikey). Başlık, açıklama ve etiketler: `shorts/kor-nokta/bilgi.json`
 **Başlık:** Bu Canavarı Gözünle Yok Et! #shorts
 **Sabit yorum:** Canavar kaç santimde kayboldu? Yaz, en uzağı bulalım.
+
+---
+
+## 3. Short: Refleks Testi
+**Dosya:** `shorts/refleks/refleks.mp4` (28 saniye, dikey, 60 kare). Başlık, açıklama ve etiketler: `shorts/refleks/bilgi.json`
+**Başlık:** Refleksin Kaç? Yeşilde Durdur! #shorts
+**Sabit yorum:** Kaç milisaniyede durdurdun? Üç kez dene, en iyi puanını yaz.

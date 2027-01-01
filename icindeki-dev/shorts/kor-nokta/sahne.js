@@ -1,11 +1,7 @@
 // Kör Nokta. Artı ile canavar arası 760 px: 6,5 cm genişlikte ekranda 4,6 cm, yani kör noktaya yaklaşık 17 cm'de denk gelir.
 // Deneme sırasında zemin düz ve canavar hareketsiz kalmalı, yoksa etki bozulur.
 const AX=150,CX=910,TY=760,MOR='#5b2378',X=490;
-const canavar=(x,y,s,r=0)=>g(x,y,s,`<g transform="translate(-200 -145)">${ghost(0,0,1)}</g>`,r);
 const arti=(x,y,s=1)=>g(x,y,s,`<path d="M-38 0H38M0-38V38" stroke="${I}" stroke-width="22" stroke-linecap="round"/>`);
-const beyin=(x,y,s,t,sinsi)=>g(x,y+Math.sin(t*4)*8,s,`<path d="M-150 20c-50-40-20-120 40-110 10-60 90-70 110-30 40-40 120-10 110 40 60 0 80 80 30 110 0 60-70 80-110 50-40 40-110 20-120-10-50 10-90-20-60-50Z" fill="#ff8fb0" stroke="${I}" stroke-width="14" stroke-linejoin="round"/><path d="M0-115q-26 46 0 84M-96-40q40 6 46 40M104-40q-40 6-46 40" fill="none" stroke="#d9567f" stroke-width="12" stroke-linecap="round"/>${eye(-44,18,30)}${eye(44,18,30)}${sinsi?`<path d="M-76-26l56 10M76-26l-56 10" stroke="${I}" stroke-width="12" stroke-linecap="round"/><path d="M-30 74q34 24 62-10" fill="none" stroke="${I}" stroke-width="12" stroke-linecap="round"/>`:`<path d="M-28 66q28 30 56 0Z" fill="#7c2036"/>`}`);
-const konfeti=(t,x,y)=>t<0||t>1.4?'':Array.from({length:26},(_,i)=>{const a=i*2.4,v=420+(i*97)%380,r=t*v;return`<rect x="-14" y="-9" width="28" height="18" rx="4" fill="${[Y,W,T,B][i%4]}" transform="translate(${x+Math.cos(a)*r} ${y+Math.sin(a)*r+t*t*520}) rotate(${t*500+i*40})" opacity="${cl(1.4-t)}"/>`}).join('');
-const goz=(x,y,kapali,k)=>k<=0?'':g(x,y,k,kapali?`<path d="M-90 0q90 70 180 0" fill="none" stroke="${I}" stroke-width="20" stroke-linecap="round"/><path d="M-62 30l-18 30M0 46v36M62 30l18 30" stroke="${I}" stroke-width="16" stroke-linecap="round"/>`:`<path d="M-100 0q100-100 200 0-100 100-200 0Z" fill="${W}" stroke="${I}" stroke-width="16" stroke-linejoin="round"/><circle cx="-34" r="34" fill="${T}"/><circle cx="-34" r="17" fill="${I}"/>`);
 function kare(t){const a=i=>Z[i][0],b=i=>Z[i][1];let s='';
  if(t<a(1)-.1){const y=p(t,a(1)-.45,a(1)-.1); // kanca: canavar sahnede, göz ışını üstünde
   s=isin(t,MOR,'#6d2f8d')+canavar(X,680+Math.sin(t*5)*14,mix(1.75,.42,y),Math.sin(t*7)*4)+(y<.05?g(X,680,1+.05*Math.sin(t*10),`<circle r="390" fill="none" stroke="${Y}" stroke-width="22" stroke-dasharray="120 84" transform="rotate(${t*60})"/>`):'')}

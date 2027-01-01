@@ -1,0 +1,84 @@
+[
+ {
+  "yazi": "Bu video refleksini ölçüyor!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Ekran yeşil olunca videoyu durdur.",
+  "ara": 0.25,
+  "grup": [
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Hazır ol!",
+  "ara": 4.1,
+  "grup": [
+   2
+  ]
+ },
+ {
+  "yazi": "Ekrandaki sayı senin puanın.",
+  "ara": 0.35,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Bir daha! Ama dikkat, tuzak var.",
+  "ara": 5.4,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Maviye bastıysan canavar kazandı!",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Gözün görür, beynin karar verir, elin basar.",
+  "ara": 0.2,
+  "grup": [
+   2,
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Bu yol yaklaşık çeyrek saniye sürer.",
+  "ara": 0.3,
+  "grup": [
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Abone ol, sıradaki güç seni bekliyor!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Kaç yaptın? Yorumlara yaz!",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2
+  ]
+ }
+]
