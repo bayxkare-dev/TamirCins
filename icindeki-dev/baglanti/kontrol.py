@@ -4,6 +4,7 @@
   python3 kontrol.py durum
   python3 kontrol.py yt-yorumlar [adet]          python3 kontrol.py ig-yorumlar [gönderi sayısı]
   python3 kontrol.py yt-bekleyen [adet]
+  python3 kontrol.py yt-yeni [adet]   (yalnız cevaplanmamış yorumlar)
   python3 kontrol.py yt-cevap  YORUM_ID "metin"  python3 kontrol.py ig-cevap  YORUM_ID "metin"
   python3 kontrol.py yt-beklet YORUM_ID          python3 kontrol.py ig-gizle  YORUM_ID
   python3 kontrol.py yt-onayla YORUM_ID          python3 kontrol.py ig-goster YORUM_ID
@@ -98,6 +99,29 @@ def yt_yorumlar(adet, durum="published"):
         print("Yorum yok.")
 
 
+def biz_cevapladik(konu, kanal):
+    """Bu yorumun altında kanalın kendi cevabı var mı?"""
+    r = yt("GET", "comments", {"part": "snippet", "parentId": konu, "maxResults": 100, "textFormat": "plainText"})
+    return any(c["snippet"].get("authorChannelId", {}).get("value") == kanal for c in r.get("items", []))
+
+
+def yt_yeni(adet):
+    """Kanalın henüz cevaplamadığı, başkasının yazdığı yorumlar"""
+    kanal, var = yt_kanal()["id"], False
+    d = yt("GET", "commentThreads", {"part": "snippet", "allThreadsRelatedToChannelId": kanal, "maxResults": adet,
+                                     "order": "time", "textFormat": "plainText"})
+    for x in d.get("items", []):
+        s = x["snippet"]["topLevelComment"]["snippet"]
+        if s.get("authorChannelId", {}).get("value") == kanal:
+            continue
+        if x["snippet"]["totalReplyCount"] and biz_cevapladik(x["id"], kanal):
+            continue
+        var = True
+        print(f"{x['id']} | {s['publishedAt'][:16]} | {s['authorDisplayName']} | video {s.get('videoId', '-')}\n    {s['textDisplay']}")
+    if not var:
+        print("Cevaplanmamış yorum yok.")
+
+
 def ig_yorumlar(adet):
     gonderiler = ig("GET", "me/media", {"fields": "id,caption,permalink,comments_count", "limit": adet}).get("data", [])
     for g in gonderiler:
@@ -146,11 +170,15 @@ def main(a):
         raise Hata(f"{k} için {gereken} değer gerekiyor. Yardım: python3 kontrol.py")
     if k == "durum":
         return 0 if durum() else 1
+    elif k == "yt-yeni":
+        yt_yeni(int(a[1]) if len(a) > 1 else 50)
     elif k == "yt-yorumlar":
         yt_yorumlar(int(r[0]) if r else 20)
     elif k == "yt-bekleyen":
         yt_yorumlar(int(r[0]) if r else 20, "heldForReview")
     elif k == "yt-cevap":
+        if biz_cevapladik(a[1], yt_kanal()["id"]):
+            raise Hata("Bu yoruma zaten cevap verilmiş.")
         yt("POST", "comments", {"part": "snippet"}, {"snippet": {"parentId": r[0], "textOriginal": r[1]}})
         print("Cevap gönderildi.")
     elif k in moderasyon:

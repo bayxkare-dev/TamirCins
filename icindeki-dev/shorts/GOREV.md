@@ -17,7 +17,7 @@ Saatler (Türkiye): **08:30, 12:30, 16:00, 19:00**. Bunlar başlangıç tahminid
 - **İlk saniye:** izleyicinin kendisine meydan okuma ya da söz. Selam ve giriş yok.
 - **Deneme:** en geç 10. saniyede izleyici bir şey yapıyor olmalı. Denemeye yeterli süre ver.
 - **Ödül:** sonucu kendisi yaşar, "YENDİN!", puan ya da konfeti gelir. Sonra tek cümlelik "neden" ve küçük bir şaşkınlık.
-- **Abone olma sebebi:** karakterin büyümesine ya da sıradaki güce bağlı tek cümle. Her videoda başka sözle.
+- **Abone olma sebebi:** tek cümle, her videoda başka sözle ve ödülün hemen ardından. İzleyicinin az önce yaptığına ve yarınki denemeye bağlansın: "Bunu yaptın, yarınkini yapabilecek misin? Abone ol." İlk Shorts 1.331 izlenmede 1 abone getirdi, en zayıf yer burası.
 - **Yorum sorusu:** sayıyla ya da tek kelimeyle cevaplanabilir.
 - 22-32 saniye, 1080x1920, altyazı en fazla iki satır. Sağ kenar ve alt 400 piksel boş kalsın.
 - Her video **gerçekten farklı** olsun: deney, sahne, renk sırası ve giriş cümlesi değişsin. Aynı şablona yeni isim takmak yok. YouTube seri üretim görünen içeriğe para kazanmayı kapatabilir.
