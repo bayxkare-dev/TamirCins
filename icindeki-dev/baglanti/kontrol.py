@@ -4,6 +4,7 @@
   python3 kontrol.py durum
   python3 kontrol.py yt-yorumlar [adet]          python3 kontrol.py ig-yorumlar [gönderi sayısı]
   python3 kontrol.py yt-bekleyen [adet]
+  python3 kontrol.py yt-soru          (yayına giren videolara sabitlenecek soruyu yazar)
   python3 kontrol.py yt-yeni [adet]   (yalnız cevaplanmamış yorumlar)
   python3 kontrol.py yt-cevap  YORUM_ID "metin"  python3 kontrol.py ig-cevap  YORUM_ID "metin"
   python3 kontrol.py yt-beklet YORUM_ID          python3 kontrol.py ig-gizle  YORUM_ID
@@ -130,6 +131,31 @@ def yt_yeni(adet):
         print("Cevaplanmamış yorum yok.")
 
 
+def yt_soru():
+    """Yayındaki her Shorts'un altına, yoksa, bilgi.json içindeki sabit yorumu yazar"""
+    import glob
+    import ayarla
+    kanal, yazildi = yt_kanal()["id"], False
+    vid = ayarla.videolar()
+    for yol in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "shorts", "*", "bilgi.json"))):
+        with open(yol, encoding="utf-8") as f:
+            b = json.load(f)
+        v = vid.get(b["baslik"])
+        if not v or not b.get("sabit_yorum"):
+            continue
+        d = yt("GET", "videos", {"part": "status", "id": v}).get("items", [])
+        if not d or d[0]["status"]["privacyStatus"] != "public":
+            continue
+        t = yt("GET", "commentThreads", {"part": "snippet", "videoId": v, "maxResults": 100, "order": "time"}).get("items", [])
+        if any(x["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == kanal for x in t):
+            continue
+        yt("POST", "commentThreads", {"part": "snippet"}, {"snippet": {"videoId": v, "topLevelComment": {"snippet": {"textOriginal": b["sabit_yorum"]}}}})
+        yazildi = True
+        print(f"SORU YAZILDI, sabitlenecek: https://youtube.com/shorts/{v}  {b['sabit_yorum']}")
+    if not yazildi:
+        print("Yazılacak soru yok.")
+
+
 def ig_yorumlar(adet):
     gonderiler = ig("GET", "me/media", {"fields": "id,caption,permalink,comments_count", "limit": adet}).get("data", [])
     for g in gonderiler:
@@ -178,6 +204,8 @@ def main(a):
         raise Hata(f"{k} için {gereken} değer gerekiyor. Yardım: python3 kontrol.py")
     if k == "durum":
         return 0 if durum() else 1
+    elif k == "yt-soru":
+        yt_soru()
     elif k == "yt-yeni":
         yt_yeni(int(a[1]) if len(a) > 1 else 50)
     elif k == "yt-yorumlar":
