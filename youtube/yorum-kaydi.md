@@ -77,3 +77,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2027-01-01 09:20 · YT · Ugw1lgDTclOzGz6RodZ4AaABAg (@Mavumoto, Bölüm 60, debriyaj teli) → cevaplandı (belirtiler, boşluk kılavuzda)
 - 2027-01-01 09:20 · YT · UgzbYIdexruo_Jtx4D54AaABAg (@Mavumoto, Bölüm 61, soru sorabilir miyiz) → cevaplandı (model + belirti yaz)
 - 2027-01-01 09:20 · IG/TT · okunamadı (Windsor okumaları ücretsiz plan hesap sınırı yüzünden duruyor; plan/ödeme kullanıcının işi)
+- 2027-01-01 13:20 · YT · yeni yorum yok · IG/TT: okunamadı (Windsor plan sınırı)
