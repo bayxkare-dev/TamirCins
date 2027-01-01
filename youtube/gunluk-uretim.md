@@ -48,6 +48,16 @@ Veri: izlenme iyi (Shorts ~1.000–1.400, Reels ~1.200–3.000) ama takipçiye d
       Model adı başlıkta, açıklamanın ilk cümlesinde ve etiketlerde geçer; yalnızca bilgi o model için gerçekten geçerliyse
       ve genel ifadeyle ("PCX, NMAX gibi scooterlarda"). Modele özgü uydurma değer yok, kılavuza yönlendir.
 
+9. Abone olma nedeni (kanal sahibi 2027-01-01: "insanları kanala bağlamaya ve abone olmalarına nedenler ver videolarda"):
+   Kapanış cümlesinden hemen ÖNCE tek kısa cümle, videodan videoya değişir (aynısı art arda kullanılmaz). Örnekler:
+   - "Her gün ustaya gitmeden kendin bakabileceğin bir ipucu burada."
+   - "Burada her gün, motorunu yolda bırakmayacak bir kontrol öğreniyorsun."
+   - "Küçük arızayı büyümeden yakalamak için her gün bir ipucu paylaşıyoruz."
+   - "Motorunu sen tanı, ustada boşuna para verme; her gün yeni bir ipucu var."
+   - "Scooter ya da motosiklet, fark etmez; her gün işine yarayacak bir bakım ipucu."
+   CTA ekranında "TAKİP ET" etiketinin altında kısa yazı: "HER GÜN 1 İPUCU" (ya da "USTAYA GİTMEDEN ÖĞREN").
+   Sonraki videonun konusu söylenmez; sayı/para vaadi uydurulmaz. Süre sınırı (25-35 sn) korunur.
+
 ## Çizgi film tarzı kuralları (kanal sahibi 2026-12-30)
 Kanal sahibi Bölüm 57 için: "kurgu ve metin, başlangıç, sonuç çok güzel ama bulanık görünen yerler var ve arkadaki müzik çok komik".
 - Yeni çizgi film projesi reel/stop-isinca-cizgi'den kopyalanır (engine/ ve tools/ düzeltilmiş hâlleriyle), kit şablonundan değil.

@@ -10,11 +10,13 @@ Animasyonlu motosiklet ve scooter tamir içerikleri: YouTube Shorts @TamirCins, 
 - Fren, lastik, yakıt ve elektrik konularında mutlaka güvenlik notu ekle.
 - Bir sonraki videonun konusunu hiçbir yerde (video, açıklama, yorum) söyleme.
 - Her video maskotlu CTA ile biter: beğen + abone ol + zil. Kapanış cümlesi: "Sonraki videoları kaçırmamak için takip et, bildirimleri aç ve beğenmeyi unutma."
+- Her videoda izleyiciye kanala abone olması için bir NEDEN verilir (kullanıcı 2027-01-01: "insanları kanala bağlamaya ve abone olmalarına nedenler ver videolarda"): kapanış cümlesinden hemen önce tek kısa cümle (ör. "Her gün ustaya gitmeden kendin bakabileceğin bir ipucu burada.") + CTA ekranında kısa yazı (ör. "HER GÜN 1 İPUCU"). Cümle videodan videoya değişir (liste youtube/gunluk-uretim.md madde 9); sonraki videonun konusunu söylemez, uydurma vaat vermez.
 - Önceki videonun seslendirmesini yeni videoda tekrar kullanma.
 
 ### Üretim ve yayın
 - Her gün 2 video üret ve yayınla (YouTube Shorts + Instagram Reels); bunun için kullanıcıya sorma.
-- Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve hazır olunca hemen gizli + zamanlı yükle (`yt_upload.py upload --publish-at`, 12:00 / 19:30 TSİ; kullanıcı komutu 2026-12-31: "akşam hazırladığın videoları youtubeye planlı yükle zamanı gelince yayına alsın"). Yayın saatinde yalnızca public olduğu kontrol edilir. Hazırlanan videolar kullanıcıya gönderilmez (kullanıcı 2026-12-31: "Bana yollamana gerek yok"); yalnızca kısa yazılı özet verilir.
+- Ertesi günün YouTube videolarını bir önceki gece kendin seç, hazırla ve hazır olunca hemen gizli + zamanlı yükle (`yt_upload.py upload --publish-at`, 12:00 / 19:30 TSİ; kullanıcı komutu 2026-12-31: "akşam hazırladığın videoları youtubeye planlı yükle zamanı gelince yayına alsın"). Yayın saatinde yalnızca public olduğu kontrol edilir. Hazırlanan videolar kullanıcıya gönderilmez (kullanıcı 2026-12-31: "Bana yollamana gerek yok").
+- RAPOR YOK (kullanıcı 2027-01-01: "Raporlama yapma artık"): yükleme, Reels, yorum, ölçüm ve kontrol görevleri sonuçlarını kullanıcıya yazmaz; işi yapar, dosyalara kaydeder, commit + push eder. Kullanıcıya YALNIZCA şunlar yazılır: hata/başarısız yükleme, zamanında public olmayan video, "kanal sahibine bildirilir" grubundaki yorumlar, kullanıcı onayı gereken konular (ör. YouTube saat önerisi, plan/ödeme).
 - SABİT YouTube saatleri (kullanıcı komutu 2026-12-29): her gün 12:00 ve 19:30 TSİ. Bu saatler kullanıcı onayı olmadan DEĞİŞTİRİLMEZ; haftalık incelemede değişiklik gerekirse yalnızca öneri olarak kullanıcıya sorulur.
 - Instagram Reels 12:30 ve 20:30 TSİ'de paylaşılır (akşam paylaşımları belirgin şekilde daha fazla etkileşim alıyor).
 - Yüklemeleri kullanıcı onayı beklemeden yap.
