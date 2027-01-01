@@ -114,7 +114,7 @@ def yt_yeni(adet):
         s = x["snippet"]["topLevelComment"]["snippet"]
         if s.get("authorChannelId", {}).get("value") == kanal:
             continue
-        if x["snippet"]["totalReplyCount"] and biz_cevapladik(x["id"], kanal):
+        if biz_cevapladik(x["id"], kanal):
             continue
         var = True
         print(f"{x['id']} | {s['publishedAt'][:16]} | {s['authorDisplayName']} | video {s.get('videoId', '-')}\n    {s['textDisplay']}")
