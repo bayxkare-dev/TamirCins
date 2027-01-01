@@ -35,3 +35,4 @@ Bu yüzden başarı ölçütü: 3. gün izlenmesi 1.000'i açıkça geçen tarz 
 - Az veriye dayanıyor; 1 Ocak karşılaştırmasıyla teyit edilecek.
 - 60 (çizgi film, fren hidroliği, igMDsnhA-yA): 3. saat 720 izlenme, 15 beğeni, 0 yorum (API, 15:00). Karşılaştırma: 57 ~1.000, 59 419, 58 ~104 (58 şu an toplam 328). Çizgi film yine önde.
 - 61 (çizgi film, soğukta zor çalışma, IuXF90SWc8U): 3. saat 702 izlenme, 9 beğeni, 0 yorum (API, 22:30). Karşılaştırma: 60 720, 57 ~1.000, 59 419, 58 ~104. Akşam yayını da öğleyle aynı düzeyde; çizgi film kararı sürüyor.
+- 62 (çizgi film, benzin kokusu, N_HsoNHExb4): 3. saat 736 izlenme, 11 beğeni, 0 yorum (API, 15:05). Karşılaştırma: 61 702, 60 720.
