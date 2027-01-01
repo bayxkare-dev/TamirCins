@@ -72,3 +72,8 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2026-12-31 13:20 · IG/TT · yeni yorum yok (TT tamerkaradagli80 'Vurdur çalışır' zaten cevaplı) · YT: okunamadı (Windsor okumaları ücretsiz plan hesap sınırı yüzünden durdu; TC_YT_ token'ında yorum izni force-ssl yok)
 - 2026-12-31 13:40 · YT · TC_YT force-ssl testiyle okundu: son 18 yorumda cevap bekleyen izleyici yorumu yok
 - 2026-12-31 21:20 · YT · yeni yorum yok (yt_upload.py comments; betik SCOPES'a force-ssl eklendi, artık bu oturumda da okunuyor) · IG/TT: okunamadı (Windsor okumaları ücretsiz plan hesap sınırı yüzünden duruyor)
+- 2027-01-01 09:20 · YT · UgwHMWqjE-6LnksyZ214AaABAg (@Mavumoto, Bölüm 59, yan ayak müşürü) → cevaplandı (soket temizliği, kontak kapalı)
+- 2027-01-01 09:20 · YT · UgyjyGReD00a-u-VzGJ4AaABAg (@Mavumoto, Bölüm 58, yolda uyarıyorum) → cevaplandı (temizlik/yağlama, kılavuz)
+- 2027-01-01 09:20 · YT · Ugw1lgDTclOzGz6RodZ4AaABAg (@Mavumoto, Bölüm 60, debriyaj teli) → cevaplandı (belirtiler, boşluk kılavuzda)
+- 2027-01-01 09:20 · YT · UgzbYIdexruo_Jtx4D54AaABAg (@Mavumoto, Bölüm 61, soru sorabilir miyiz) → cevaplandı (model + belirti yaz)
+- 2027-01-01 09:20 · IG/TT · okunamadı (Windsor okumaları ücretsiz plan hesap sınırı yüzünden duruyor; plan/ödeme kullanıcının işi)
