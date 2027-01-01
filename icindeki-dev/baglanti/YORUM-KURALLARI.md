@@ -14,6 +14,6 @@ Kanal sahibi, 1 Ocak 2027: "Yorumlara otomatik cevap ver bana sorma". Yalnızca 
 - kişisel bilgi isteyen ya da paylaşan
 - kendine zarar verme belirtisi
 
-**Sessizce geç:** hakaret, reklam, bağlantı, siyaset, anlamsız yorum. Silme, gizleme ve engelleme yapma.
+**Sessizce geç:** kanal sahibinin öteki kanalları (@TamirCins gibi; kendi kendine etkileşim görünmesin), hakaret, reklam, bağlantı, siyaset, anlamsız yorum. Silme, gizleme ve engelleme yapma.
 
 Yapacak iş yoksa kullanıcıya bir şey yazma. Cevap yazıldıysa en fazla bir iki satır özet yeter.
