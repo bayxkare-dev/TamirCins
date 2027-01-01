@@ -37,3 +37,4 @@ Motorunun modelini yorumlara yaz, cevaplayalım 👇
 
 ## Yayın
 - 2026-12-31: https://youtu.be/KtNOtSfHgJ4 gizli yüklendi, zamanlı yayın 1 Ocak 2027 21:00 TSİ (publishAt 18:00Z); açıklama birebir aynı. Prömiyer ayarı API ile yapılamıyor: kullanıcı Studio'dan (masaüstü sitesi) "Prömiyer olarak ayarla" işaretleyebilir.
+- 2027-01-01 21:05 TSİ kontrol: yayında (public)
