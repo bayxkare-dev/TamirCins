@@ -1,11 +1,4 @@
 // kare(t): 1080x1920 SVG. Cümle zamanları zaman.js içindeki Z'den gelir, ses değişince sahneler kendiliğinden kayar.
-const B='#59b8ff',B2='#74c5ff',cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,a,b)=>{const x=cl((t-a)/(b-a));return x*x*(3-2*x)},back=(t,a,d=.4)=>{const x=cl((t-a)/d);return x<=0?0:1+2.7*(x-1)**3+1.7*(x-1)**2};
-const mix=(a,b,k)=>a+(b-a)*k,g=(x,y,s,c,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${c}</g>`;
-const yazi=(x,y,z,s,c,k=1,r=0)=>g(x,y,k,`<text text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="${z}" fill="${c}" stroke="${I}" stroke-width="26" paint-order="stroke" stroke-linejoin="round">${s}</text>`,r);
-const caption=t=>{const q=GR.find(q=>t>=q.a&&t<q.b);if(!q)return'';const ws=q.w.map(x=>x[0]),n=ws.join(' ').length;let kes=ws.length;
- if(n>15&&ws.length>1){let en=99;for(let i=1;i<ws.length;i++){const m=Math.max(ws.slice(0,i).join(' ').length,ws.slice(i).join(' ').length);if(m<en){en=m;kes=i}}}
- const z=Math.min(112,1560/Math.max(ws.slice(0,kes).join(' ').length,ws.slice(kes).join(' ').length)),sat=(a,b,y)=>a<b?`<text y="${y}" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="${z}" stroke="${I}" stroke-width="28" paint-order="stroke" stroke-linejoin="round" xml:space="preserve">${q.w.slice(a,b).map((x,k)=>{const i=a+k,on=t>=x[1]&&(i==q.w.length-1||t<q.w[i+1][1]);return`<tspan fill="${on?Y:W}">${x[0]}${i<b-1?' ':''}</tspan>`}).join('')}</text>`:'';
- return g(500,1400,mix(.86,1,cl((t-q.a)/.12)),sat(0,kes,0)+sat(kes,ws.length,z*1.05))};
 // Boss: gözlü kilit. 0,0 gövdenin ortası
 const kilit=(t,ac=0)=>`<path d="M-62-70v-50q0-64 62-64t62 64v50" transform="translate(0 ${-ac*30})" fill="none" stroke="${W}" stroke-width="30"/><rect x="-105" y="-82" width="210" height="170" rx="28" fill="${Y}"/><path d="M50-82h27q28 0 28 28v114q0 28-28 28H50Z" fill="#d99a00"/>${eye(-40,-18,30)}${eye(40,-18,30)}<path d="M-78-62l50 16M78-62l-50 16" stroke="${I}" stroke-width="13" stroke-linecap="round"/><path d="M-34 42q34 ${26+Math.sin(t*16)*8} 68 0Z" fill="#7c2036"/>`;
 // Masaya yatan sağ el, üstten. kalk: her parmağın kalkması 0-1 (baş, işaret, orta, yüzük, serçe); kiv: orta parmağın kıvrılması 0-1
@@ -18,10 +11,8 @@ const el=(kalk,kiv,tit=0,ten=0,t=0)=>{const F=[[-165,-300,S,0],[-56,-365,S,1],[5
  return `<g transform="translate(26 30)" opacity=".34"><path d="${pal}" fill="${I}"/></g>${golge(bd,b,104)}${pr.map(x=>x[0]).join('')}<g transform="translate(${-b*10} ${-b*22}) rotate(${b*13} -160 300)">${L(bd,S,104)}<path d="M-356 84q-8-34 20-44 26-4 38 22l8 18q-20 24-44 20Z" fill="#ffd9bd"/></g>${pr.map(x=>x[1]).join('')}
  <path d="${pal}" fill="${S}"/><path d="M120 0h62q30 0 30 30V330q0 90-70 130V1500H60V520Q150 300 120 0Z" fill="${SD}"/><path d="M-165 640H167V1500H-165Z" fill="${T}"/><path d="M60 640H167V1500H60Z" fill="${TD}"/>
  ${ten?`<g opacity="${ten}">${F.map(([x,u,c,i])=>{const v=i==1||i==2;return L(`M${x} ${i==1?-20:u+70}V60Q${x} 300 ${x*.35} 600`,v?W:'#ffe6d3',v?24:13)}).join('')}</g>`:''}`};
-const isin=(t,a,b)=>`<rect width="1080" height="1920" fill="${a}"/><g transform="translate(500 800) rotate(${t*5})">${rays(0,0,b,1700)}</g>`;
 const masa=()=>`<rect width="1080" height="1920" fill="#b9683f"/>${[0,1,2,3].map(i=>`<rect x="${i*290-50}" width="282" height="1920" fill="${i%2?'#c87748':'#c27144'}"/>`).join('')}${[[120,300],[690,180],[930,760],[60,1250],[860,1500],[420,110]].map(([x,y])=>`<path d="M${x} ${y}v210M${x+34} ${y+60}v120" stroke="#a85a34" stroke-width="9" stroke-linecap="round"/>`).join('')}`;
 const tik=(x,y,k)=>k<=0?'':g(x,y,k,`<circle r="62" fill="#2fc96b" stroke="${I}" stroke-width="12"/><path d="M-28 2l20 22 38-44" fill="none" stroke="${W}" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>`);
-const ok=(x,y,t)=>g(x,y+Math.sin(t*9)*16,1,`<path d="M-26-120h52v70h44L0 30-70-50h44Z" fill="${P}" stroke="${I}" stroke-width="14" stroke-linejoin="round" paint-order="stroke"/>`);
 const X=490,YY=770; // elin ekrandaki yeri
 function kare(t){const a=i=>Z[i][0],b=i=>Z[i][1];let s='';
  const tit=Math.sin(t*62)*5;

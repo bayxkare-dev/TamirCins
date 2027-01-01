@@ -95,3 +95,10 @@ YouTube Studio > Özelleştirme
 **Açıklama:** Elini masaya koy, orta parmağını içe kıvır ve yüzük parmağını kaldırmayı dene. Zorlama, sadece dene. Orta ve yüzük parmağının tendonları elin sırtında birbirine bağlı, bu yüzden çoğu kişide kalkmaz. Seslendirme yapay zekâ ile üretilmiştir.
 **Etiketler:** yüzük parmağı, parmak testi, el anatomisi, tendon, evde deney, ilginç bilgiler, içindeki dev
 **Sabit yorum:** Kaldırabildin mi? Sağ el ve sol el için ayrı ayrı yaz.
+
+---
+
+## 2. Short: Kör Nokta
+**Dosya:** `shorts/kor-nokta/kor-nokta.mp4` (27 saniye, dikey). Başlık, açıklama ve etiketler: `shorts/kor-nokta/bilgi.json`
+**Başlık:** Bu Canavarı Gözünle Yok Et! #shorts
+**Sabit yorum:** Canavar kaç santimde kayboldu? Yaz, en uzağı bulalım.

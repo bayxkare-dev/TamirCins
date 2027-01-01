@@ -1,0 +1,100 @@
+[
+ {
+  "yazi": "Bu canavarı gözünle yok edeceksin!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Sol gözünü kapat.",
+  "ara": 0.25,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Sağ gözünle artıya bak. Sakın ayırma!",
+  "ara": 0.25,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Şimdi telefonu yavaşça yüzüne yaklaştır.",
+  "ara": 0.15,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Canavar bir anda kaybolacak!",
+  "ara": 5.2,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Kayboldu mu? Onu yendin!",
+  "ara": 0.3,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Çünkü her gözünde bir kör nokta var.",
+  "ara": 0.15,
+  "grup": [
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Orada hiç görme hücresi yok.",
+  "ara": 0.15,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Beynin de o boşluğu sarıyla boyadı!",
+  "ara": 0.15,
+  "grup": [
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Ve bunu sana hiç söylemedi.",
+  "ara": 0.35,
+  "grup": [
+   3,
+   2
+  ]
+ },
+ {
+  "yazi": "Abone ol, içindeki dev büyüsün!",
+  "ara": 0.2,
+  "grup": [
+   2,
+   3
+  ]
+ },
+ {
+  "yazi": "Kaç santimde kayboldu? Yorumlara yaz!",
+  "ara": 0.3,
+  "grup": [
+   3,
+   2
+  ]
+ }
+]
