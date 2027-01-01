@@ -86,3 +86,12 @@ YouTube Studio > Özelleştirme
 - Seslendirme: yapay ses, Supertonic 3 ile yerelde üretildi (OpenRAIL lisansı). Bu lisans sesin yapay olduğunun belirtilmesini ister, o yüzden video açıklamasındaki satırı silme.
 - Müzik ve efektler: video/muzik.py ile üretildi
 - Yazı tipi: Baloo 2 (SIL Open Font License)
+
+---
+
+## 1. Short: Kilitli Parmak
+**Dosya:** `shorts/kilitli-parmak/kilitli-parmak.mp4` (26,7 saniye, dikey)
+**Başlık:** Bu Parmağını Kaldıramazsın! #shorts
+**Açıklama:** Elini masaya koy, orta parmağını içe kıvır ve yüzük parmağını kaldırmayı dene. Zorlama, sadece dene. Orta ve yüzük parmağının tendonları elin sırtında birbirine bağlı, bu yüzden çoğu kişide kalkmaz. Seslendirme yapay zekâ ile üretilmiştir.
+**Etiketler:** yüzük parmağı, parmak testi, el anatomisi, tendon, evde deney, ilginç bilgiler, içindeki dev
+**Sabit yorum:** Kaldırabildin mi? Sağ el ve sol el için ayrı ayrı yaz.

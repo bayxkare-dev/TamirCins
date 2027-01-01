@@ -1,0 +1,98 @@
+[
+ {
+  "yazi": "Bu parmağını kaldıramazsın!",
+  "ara": 0.25,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Elini masaya koy.",
+  "ara": 0.15,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Orta parmağını içe kıvır.",
+  "ara": 0.55,
+  "grup": [
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Başparmağını kaldır. Kolay.",
+  "ara": 0.15,
+  "grup": [
+   2,
+   1
+  ]
+ },
+ {
+  "yazi": "İşaret parmağını kaldır. Kolay.",
+  "ara": 0.15,
+  "grup": [
+   3,
+   1
+  ]
+ },
+ {
+  "yazi": "Serçe parmağını kaldır. O da kolay.",
+  "ara": 0.3,
+  "grup": [
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Şimdi yüzük parmağını kaldır!",
+  "ara": 2.3,
+  "grup": [
+   1,
+   3
+  ]
+ },
+ {
+  "yazi": "Kalkmıyor, değil mi?",
+  "ara": 0.3,
+  "grup": [
+   3
+  ]
+ },
+ {
+  "yazi": "Çünkü bu iki parmağın tendonları elinin sırtında birbirine bağlı.",
+  "ara": 0.15,
+  "grup": [
+   2,
+   3,
+   2,
+   2
+  ]
+ },
+ {
+  "yazi": "Orta parmak kıvrılınca yüzük parmağı kilitlenir.",
+  "ara": 0.35,
+  "grup": [
+   3,
+   3
+  ]
+ },
+ {
+  "yazi": "Kaldırabildiysen yoruma yaz.",
+  "ara": 0.2,
+  "grup": [
+   1,
+   2
+  ]
+ },
+ {
+  "yazi": "Kaldıramadıysan abone ol, boss sensin!",
+  "ara": 0.25,
+  "grup": [
+   1,
+   2,
+   2
+  ]
+ }
+]
