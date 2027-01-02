@@ -40,6 +40,18 @@ Cihan (sen, 32, lacivert ceket, kaşında yara) · Rüstem Baba (60, gri bıyık
 > Abi, arkandaki adama güvenme.
 > Yavaşça döndün. Yaşlı adam uyanıktı.
 
+## 2. Bölüm (GÜN 2)
+> Kayıp kardeşinin yatağı hâlâ sıcaktı.
+> Oysa Ozan bu hapishanede üç ay önce kaybolmuştu.
+> Onu bulmak için suçsuz yere hapse girdin. Ve ilk gece bir not buldun: Abi, arkandaki adama güvenme.
+> Sabah o adam kardeşinin yatağından kalkıyordu. Yakasına yapıştın. Kardeşin neredeydi?
+> Rüstem: Ben bu yatağı boş bırakırsam, onu sonsuza dek silerler.
+> Yatağın altından bir çift ayakkabı çıkardı. Ozan'ın ayakkabılarıydı.
+> Rüstem: Tahliye olan adam, yalınayak mı gider?
+> Rüstem kardeşini saklamıyordu. Onun yerini koruyordu. O zaman, o notu sana kim yazmıştı?
+> Sayım zili çaldı. Rüstem kolunu hızla kapattı. Ama sen görmüştün.
+> Eski, solmuş bir dövme. Bir isim yazıyordu: Cihan.
+
 ## Sesler (ElevenLabs, eleven_v4)
 Anlatıcı: Uğur - Documentary `5utpdY1dVBv0svO04gAY` · Rüstem Baba: Dede Hasan `V6jwrhELTameIoMZ1qOx` · Hâkim: Hebun Tuna `2euejL8JmD3H1Tx6TKF6` · Ozan: Eren Ercan `xZteiTI5RfzKz4qc7uPH`
 Anlatıcı tek kayıtta okunur, araya `[pause]` konur. Kayıt `bolum-N/ses/<harf>.mp3`, söz zamanları `sozler.json`; `yap.sh ses N` bunları kendisi dizer. Etiketler de kredi sayılır: 1. bölüm 752 kredi.
