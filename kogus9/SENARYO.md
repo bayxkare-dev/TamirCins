@@ -39,3 +39,7 @@ Cihan (sen, 32, lacivert ceket, kaşında yara) · Rüstem Baba (60, gri bıyık
 > Gece, yastığının altında bir kâğıt buldun. Kardeşinin el yazısıydı.
 > Abi, arkandaki adama güvenme.
 > Yavaşça döndün. Yaşlı adam uyanıktı.
+
+## Sesler (ElevenLabs, eleven_v4)
+Anlatıcı: Uğur - Documentary `5utpdY1dVBv0svO04gAY` · Rüstem Baba: Dede Hasan `V6jwrhELTameIoMZ1qOx` · Hâkim: Hebun Tuna `2euejL8JmD3H1Tx6TKF6` · Ozan: Eren Ercan `xZteiTI5RfzKz4qc7uPH`
+Anlatıcı tek kayıtta okunur, araya `[pause]` konur. Kayıt `bolum-N/ses/<harf>.mp3`, söz zamanları `sozler.json`; `yap.sh ses N` bunları kendisi dizer. Etiketler de kredi sayılır: 1. bölüm 752 kredi.

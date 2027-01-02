@@ -1,7 +1,7 @@
 // 1. Bölüm: Gönüllü mahkûm
 B({no:'1',ust:'9. KOĞUŞ · 1. BÖLÜM',gun:1,muzik:'tense',bpm:92,s:[
 [[['A','Hapse girmek için, yalan söyledin.',.3]],k=>({z:[1.28,1.04],ses:[['hapse','impact',2],['yalan','impact',0]],sars:[[k.w('yalan'),16]],kat:[RES('01')],damga:[[k.w('yalan'),'YALAN',400,170]]})],
-[[['A','Hâkim sordu:',.12],['H','Suçu kabul ediyor musun?',.3]],k=>({z:[1,1.14],ses:[['suçu','thud',0]],kat:[RES('02')],ust:(g,f)=>toz(g,f)})],
+[[['A','Hâkim sordu:',.12],['H','Suçu kabul ediyor musun?',.3]],k=>({z:[1,1.14],ses:[['sordu','thud',-7]],kat:[RES('02')],ust:(g,f)=>toz(g,f)})],
 [[['A','Suçsuzdun.',.35],['A','Ediyorum, dedin.',.35]],k=>({z:[1.05,1.3],ses:[['ediyorum','stamp',0]],sars:[[k.w('ediyorum'),14]],kat:[RES('03')]})],
 [[['A','Çünkü kardeşin Ozan, bu hapishaneye girdi.',.3],['A','Ve bir daha çıkmadı.',.4]],k=>({z:[1,1.2],ses:[['hapishaneye','swish',-6],['çıkmadı','impact',1]],par:[k.w('daha')],kat:[RES('04')],ust:(g,f)=>yagmur(g,f)})],
 [[['A','Kayıtlarda, tahliye edildi yazıyordu.',.25],['A','Ama kapı kamerasında, çıktığı hiç görünmüyordu.',.35]],k=>({z:[1.02,1.24],ses:[['tahliye','stamp',0],['hiç','buzz',-8]],kat:[RES('05')],damga:[[k.w('tahliye'),'TAHLİYE EDİLDİ',420,120]],ust:(g,f)=>toz(g,f,.3)})],
