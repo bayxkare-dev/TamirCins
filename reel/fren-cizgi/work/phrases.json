@@ -1,0 +1,114 @@
+[
+ {
+  "text": "Fren kolu süngerimsi mi geliyor?",
+  "s": 0.08,
+  "e": 2.338,
+  "w0": 0,
+  "w1": 4
+ },
+ {
+  "text": "Kerem bunu fark etti ve motoru doğruca ustaya sürdü.",
+  "s": 2.338,
+  "e": 6.1,
+  "w0": 5,
+  "w1": 13
+ },
+ {
+  "text": "Usta üç işarete baktı.",
+  "s": 6.1,
+  "e": 7.794,
+  "w0": 14,
+  "w1": 17
+ },
+ {
+  "text": "Bir:",
+  "s": 7.794,
+  "e": 7.982,
+  "w0": 18,
+  "w1": 18
+ },
+ {
+  "text": "Kol yumuşak ve neredeyse sonuna kadar gidiyor.",
+  "s": 7.982,
+  "e": 11.745,
+  "w0": 19,
+  "w1": 25
+ },
+ {
+  "text": "İki:",
+  "s": 11.745,
+  "e": 12.121,
+  "w0": 26,
+  "w1": 26
+ },
+ {
+  "text": "Hazne camındaki hidrolik koyulaşmış,",
+  "s": 12.121,
+  "e": 14.755,
+  "w0": 27,
+  "w1": 30
+ },
+ {
+  "text": "rengi kararmış.",
+  "s": 14.755,
+  "e": 15.696,
+  "w0": 31,
+  "w1": 32
+ },
+ {
+  "text": "Üç:",
+  "s": 15.696,
+  "e": 15.884,
+  "w0": 33,
+  "w1": 33
+ },
+ {
+  "text": "Fren geç tutuyor,",
+  "s": 15.884,
+  "e": 17.013,
+  "w0": 34,
+  "w1": 36
+ },
+ {
+  "text": "motor daha uzun mesafede duruyor.",
+  "s": 17.013,
+  "e": 19.647,
+  "w0": 37,
+  "w1": 41
+ },
+ {
+  "text": "Hidroliğin değişim aralığı kılavuzda yazar.",
+  "s": 19.647,
+  "e": 23.033,
+  "w0": 42,
+  "w1": 46
+ },
+ {
+  "text": "Fren zayıfsa motoru sürme,",
+  "s": 23.033,
+  "e": 24.914,
+  "w0": 47,
+  "w1": 50
+ },
+ {
+  "text": "hemen ustaya göster.",
+  "s": 24.914,
+  "e": 26.42,
+  "w0": 51,
+  "w1": 53
+ },
+ {
+  "text": "Sonraki videoları kaçırmamak için takip et,",
+  "s": 26.42,
+  "e": 29.618,
+  "w0": 54,
+  "w1": 59
+ },
+ {
+  "text": "bildirimleri aç ve beğenmeyi unutma.",
+  "s": 29.618,
+  "e": 32.44,
+  "w0": 60,
+  "w1": 64
+ }
+]

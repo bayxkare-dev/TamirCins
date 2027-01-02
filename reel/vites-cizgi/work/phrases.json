@@ -1,0 +1,121 @@
+[
+{
+"text": "Vites zor geçiyorsa zorlama,",
+"s": 0.0,
+"e": 2.32,
+"w0": 0,
+"w1": 3
+},
+{
+"text": "vites dişlilerine zarar verebilirsin.",
+"s": 2.36,
+"e": 4.4,
+"w0": 4,
+"w1": 7
+},
+{
+"text": "Kerem trafikte vitesi bir türlü geçiremedi,",
+"s": 4.88,
+"e": 7.76,
+"w0": 8,
+"w1": 13
+},
+{
+"text": "ustaya gitti.",
+"s": 7.88,
+"e": 8.96,
+"w0": 14,
+"w1": 15
+},
+{
+"text": "Usta üç şeye baktı.",
+"s": 9.04,
+"e": 10.8,
+"w0": 16,
+"w1": 19
+},
+{
+"text": "Bir:",
+"s": 10.88,
+"e": 11.52,
+"w0": 20,
+"w1": 20
+},
+{
+"text": "Debriyaj teli gevşemiş,",
+"s": 11.6,
+"e": 13.12,
+"w0": 21,
+"w1": 23
+},
+{
+"text": "debriyaj tam ayırmıyor.",
+"s": 13.2,
+"e": 14.96,
+"w0": 24,
+"w1": 26
+},
+{
+"text": "İki:",
+"s": 15.04,
+"e": 15.76,
+"w0": 27,
+"w1": 27
+},
+{
+"text": "Motor yağı eskimiş ya da seviyesi düşük.",
+"s": 15.92,
+"e": 18.64,
+"w0": 28,
+"w1": 34
+},
+{
+"text": "Üç:",
+"s": 18.72,
+"e": 19.36,
+"w0": 35,
+"w1": 35
+},
+{
+"text": "Vites pedalı ya da bağlantısı gevşemiş.",
+"s": 19.44,
+"e": 22.12,
+"w0": 36,
+"w1": 41
+},
+{
+"text": "Vitese zorla basma;",
+"s": 22.4,
+"e": 24.0,
+"w0": 42,
+"w1": 44
+},
+{
+"text": "yağ tipi ve debriyaj boşluğu kılavuzda yazar.",
+"s": 24.08,
+"e": 26.96,
+"w0": 45,
+"w1": 51
+},
+{
+"text": "Küçük arızayı büyümeden yakalamak için her gün bir ipucu paylaşıyoruz.",
+"s": 27.44,
+"e": 31.88,
+"w0": 52,
+"w1": 61
+},
+{
+"text": "Sonraki videoları kaçırmamak için takip et,",
+"s": 32.08,
+"e": 34.68,
+"w0": 62,
+"w1": 67
+},
+{
+"text": "bildirimleri aç ve beğenmeyi unutma.",
+"s": 34.8,
+"e": 37.44,
+"w0": 68,
+"w1": 72
+}
+]

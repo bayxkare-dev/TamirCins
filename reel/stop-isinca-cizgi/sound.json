@@ -1,0 +1,7 @@
+{"voice": "work/voice.mp3",
+ "music": {"style": "mischief", "bpm": 112, "start": 0, "stop": 37.4, "sting": false, "level_db": -16},
+ "sfx": [{"t": 0.1, "kind": "whoosh"}, {"t": 3.2, "kind": "click"}, {"t": 3.55, "kind": "buzz", "gain_db": -4}, {"t": 3.7, "kind": "thud"},
+         {"t": 7.1, "kind": "swish"}, {"t": 8.9, "kind": "ding", "gain_db": -6}, {"t": 10.1, "kind": "pop"}, {"t": 13.7, "kind": "thud", "gain_db": -3},
+         {"t": 14.6, "kind": "success", "gain_db": -8}, {"t": 16.3, "kind": "pop"}, {"t": 17.6, "kind": "zip", "gain_db": -6}, {"t": 20.7, "kind": "pop"},
+         {"t": 22.3, "kind": "stamp", "gain_db": -3}, {"t": 24.4, "kind": "buzz", "gain_db": -6}, {"t": 25.7, "kind": "thud", "gain_db": -3},
+         {"t": 25.95, "kind": "riser", "gain_db": -8}, {"t": 31.5, "kind": "whoosh"}, {"t": 33.6, "kind": "click"}, {"t": 34.7, "kind": "bell", "gain_db": -4}, {"t": 35.95, "kind": "pop"}]}
