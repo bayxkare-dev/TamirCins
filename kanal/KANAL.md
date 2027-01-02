@@ -357,6 +357,10 @@ Kalan videolar `kuyruk.json` planına göre `python3 kuyruk.py` ile yüklenir (h
 - 12. bölüm: https://youtu.be/_pWE7AYk3vg
 - 13. bölüm: https://youtu.be/hVPPGy9BSH4
 - 14. bölüm: https://youtu.be/MUEG7vd-Ts0
+- 15. bölüm: https://youtu.be/aP4_R5q7l5M
+- 16. bölüm: https://youtu.be/tZYPBLxvrkM
+- 17. bölüm: https://youtu.be/byfqS3DTLl0
+- 18. bölüm: https://youtu.be/AIpSYhM1B8E
 - Oynatma listesi: https://www.youtube.com/playlist?list=PLfPFyeZe9CbU
 
 ## EMANET
