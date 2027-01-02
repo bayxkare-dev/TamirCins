@@ -7,4 +7,6 @@ RUSTEM="a character with a thick grey moustache drawn on the ball, a dark green 
 OZAN="a young character with messy red hair on top of the ball, two freckle dots on each cheek, a yellow hooded jacket"
 ZEKI="a skinny character with a shaved grey stubble scalp on the ball and a mustard yellow sweater"
 VEDAT="a character with slick black hair on top of the ball, a sharp light grey suit, a dark tie and a gold ring"
-def yaz(s,o): json.dump([dict(ad=a,tohum=t,istem=TARZ+m+SON) for a,t,m in s],open(o,'w'),ensure_ascii=False)
+# "!" ile başlayan tarif: karakter yüzü olmayan eşya/mekân sahnesi (yüz kalıbı eklenmez, yoksa fazladan kafa çıkar)
+ESYA="Dark comic book ink illustration, clean bold black outlines, fine cross-hatching, rich painted shading. "
+def yaz(s,o): json.dump([dict(ad=a,tohum=t,istem=(ESYA+m[1:] if m[0]=="!" else TARZ+m)+SON) for a,t,m in s],open(o,'w'),ensure_ascii=False)

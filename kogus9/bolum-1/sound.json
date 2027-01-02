@@ -1,0 +1,164 @@
+{
+ "voice": "work/voice.wav",
+ "duration": 39.7,
+ "music": {
+  "style": "tense",
+  "bpm": 92,
+  "start": 0,
+  "stop": 39.3,
+  "sting": true,
+  "level_db": -17
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "impact",
+   "gain_db": 2
+  },
+  {
+   "t": 0.933,
+   "kind": "impact",
+   "gain_db": 0
+  },
+  {
+   "t": 1.933,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 2.9,
+   "kind": "thud",
+   "gain_db": 0
+  },
+  {
+   "t": 4.167,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 5.467,
+   "kind": "stamp",
+   "gain_db": 0
+  },
+  {
+   "t": 6.533,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 7.967,
+   "kind": "swish",
+   "gain_db": -6
+  },
+  {
+   "t": 10.033,
+   "kind": "impact",
+   "gain_db": 1
+  },
+  {
+   "t": 10.867,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 11.6,
+   "kind": "stamp",
+   "gain_db": 0
+  },
+  {
+   "t": 15.067,
+   "kind": "buzz",
+   "gain_db": -8
+  },
+  {
+   "t": 16.333,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 18.4,
+   "kind": "door",
+   "gain_db": 2
+  },
+  {
+   "t": 18.4,
+   "kind": "impact",
+   "gain_db": 0
+  },
+  {
+   "t": 19.067,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 20.467,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 21.1,
+   "kind": "paper",
+   "gain_db": -3
+  },
+  {
+   "t": 23.7,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 25.933,
+   "kind": "sting",
+   "gain_db": -4
+  },
+  {
+   "t": 27.133,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 27.7,
+   "kind": "impact",
+   "gain_db": 2
+  },
+  {
+   "t": 29.733,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 31.4,
+   "kind": "paper",
+   "gain_db": -2
+  },
+  {
+   "t": 34.067,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 34.167,
+   "kind": "paper",
+   "gain_db": -3
+  },
+  {
+   "t": 35.233,
+   "kind": "impact",
+   "gain_db": 0
+  },
+  {
+   "t": 36.067,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 37.5,
+   "kind": "sting",
+   "gain_db": 0
+  },
+  {
+   "t": 38.1,
+   "kind": "impact",
+   "gain_db": 3
+  }
+ ]
+}

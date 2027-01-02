@@ -5,7 +5,7 @@ B({no:'1',ust:'9. KOĞUŞ · 1. BÖLÜM',gun:1,muzik:'tense',bpm:92,s:[
 [[['A','Suçsuzdun.',.35],['A','Ediyorum, dedin.',.35]],k=>({z:[1.05,1.3],ses:[['ediyorum','stamp',0]],sars:[[k.w('ediyorum'),14]],kat:[RES('03')]})],
 [[['A','Çünkü kardeşin Ozan, bu hapishaneye girdi.',.3],['A','Ve bir daha çıkmadı.',.4]],k=>({z:[1,1.2],ses:[['hapishaneye','swish',-6],['çıkmadı','impact',1]],par:[k.w('daha')],kat:[RES('04')],ust:(g,f)=>yagmur(g,f)})],
 [[['A','Kayıtlarda, tahliye edildi yazıyordu.',.25],['A','Ama kapı kamerasında, çıktığı hiç görünmüyordu.',.35]],k=>({z:[1.02,1.24],ses:[['tahliye','stamp',0],['hiç','buzz',-8]],kat:[RES('05')],damga:[[k.w('tahliye'),'TAHLİYE EDİLDİ',420,120]],ust:(g,f)=>toz(g,f,.3)})],
-[[['A','Dokuzuncu koğuşun kapısı, arkandan kapandı.',.2]],k=>({z:[1.16,1],ses:[['kapandı','door',2],['kapandı','impact',0]],sars:[[k.w('kapandı'),26]],kat:[RES('06')]})],
+[[['A','Dokuzuncu koğuşun kapısı, arkandan kapandı.',.2]],k=>({z:[1.16,1],ses:[['kapandı','door',2],['kapandı','impact',0]],sars:[[k.w('kapandı'),26]],kat:[RES('06'),{d:1,ciz:g=>{g.save();g.globalAlpha=.5;g.translate(668,590);yaz(g,'9',0,0,110,'#c9b98a',{kon:0});g.restore()}}]})],
 [[['A','Herkes sustu.',.55]],k=>({z:[1,1.12],kat:[RES('07')],ust:(g,f)=>toz(g,f)})],
 [[['A','Kardeşinin fotoğrafını gösterdin.',.2],['A','Kimse bakmadı.',.35]],k=>({z:[1,1.16],ses:[['fotoğrafını','paper',-3]],kat:[RES('08')]})],
 [[['A','Sadece yaşlı bir adam gülümsedi:',.2],['R','Hoş geldin, Cihan.',.45]],k=>({z:[1,1.22],ses:[['hoş','sting',-4]],kat:[RES('09')],ust:(g,f)=>toz(g,f)})],

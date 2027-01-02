@@ -25,3 +25,9 @@ rv/bin/python -c "from huggingface_hub import snapshot_download as s; s('black-f
 - "film grain" deme, resim karıncalanıyor. Yazıyı modele yazdırma, kodla ekle.
 - Karakter tutarlılığı: onaylı karakter resmini `referans` olarak ver, kıyafet tarifini her istemde aynen tekrarla.
 - Üretilen her resme bak: fazla parmak, burun, kulak, okunmaz yazı, garip arka plan kişisi varsa tohumu değiştirip yenile.
+
+## Bölüm üretiminden dersler (9. Koğuş, 1. bölüm)
+- Eşya, el ya da mekân sahnesinde karakter kalıbını KULLANMA (`kogus9/ortak.py` içinde tarif `!` ile başlar); yoksa kadraja fazladan yuvarlak kafa girer.
+- Uzaktaki küçük kişiyi düz cümleyle anlat ("seen only from behind, his face not visible").
+- Burun/kulak kalırsa resmin üstüne kodla beyaz boya; yüz düz beyaz olduğu için iz kalmaz.
+- Bölüm kurma: `kogus9/yap.sh ses|kare|film <no>`; resimler önce `$IS/<no>/img` içinde olmalı. Süre: 13 resim ~20 dk, film ~3 dk.
