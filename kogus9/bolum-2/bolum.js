@@ -14,4 +14,5 @@ B({no:'2',ust:'9. KOĞUŞ · 2. BÖLÜM',gun:2,muzik:'mystery',bpm:88,s:[
 [[['A','Sayım zili çaldı.',.15]],k=>({z:[1.2,1.02],ses:[['sayım','bell',-2]],sars:[[k.w('sayım'),18],[k.w('zili'),18]],kat:[RES('11')]})],
 [[['A','Rüstem, kolunu hızla kapattı.',.25],['A','Ama sen görmüştün.',.2]],k=>({z:[1,1.2],ses:[['kapattı','whoosh',-2]],kat:[RES('12')]})],
 [[['A','Eski, solmuş bir dövme.',.3],['A','Bir isim yazıyordu:',.5],['A','Cihan.',.9]],k=>({z:[1,1.35],ses:[['eski','thud',-6],['cihan','impact',3],['cihan','sting',0]],sars:[[k.w('cihan'),24]],par:[k.w('cihan')],kat:[RES('13'),{d:1,key:k.n('cihan'),ciz:(g,[v])=>{if(v)DOVME(g)}}]})],
+[[['D','Üçüncü bölüm için, takipte kalın.',.7]],k=>TAKIP(k,'13','3. BÖLÜM')],
 ]});

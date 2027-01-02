@@ -20,7 +20,7 @@ for no,(sc,h,m,b) in enumerate(L):
     g=w[s:e]; en=np.convolve(np.abs(g),np.ones(441)/441,'same'); a=np.where(en>.004)[0]; s0=max(0,a[0]-1300); g=g[s0:a[-1]+3500].copy(); s+=s0
     if h=='H': g*=1.5 # hâkim müziğin altında kalmasın
     f=220; g[:f]*=np.linspace(0,1,f); g[-f*3:]*=np.linspace(1,0,f*3)
-    T.append(dict(sc=sc,v='M5' if h=='A' else h,m=m,s=pos/sr,e=(pos+len(g))/sr))
+    T.append(dict(sc=sc,v='M5' if h in'AD' else h,m=m,s=pos/sr,e=(pos+len(g))/sr))
     for t,(x,y) in zip(q,z[i:j]): c=lambda v:round(float(np.clip(pos/sr+v-s/sr,pos/sr,(pos+len(g))/sr)),3); W.append(dict(w=t,s=c(x),e=c(y),sc=sc,v=T[-1]['v']))
     out+=[g,np.zeros(int(b*sr),np.float32)]; pos+=len(g)+int(b*sr); print(f"{T[-1]['s']:6.2f} {len(g)/sr:5.2f} {h} {m}")
 a=np.concatenate(out); a=a/np.abs(a).max()*.85

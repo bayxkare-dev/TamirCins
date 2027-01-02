@@ -13,4 +13,5 @@ B({no:'1',ust:'9. KOĞUŞ · 1. BÖLÜM',gun:1,muzik:'tense',bpm:92,s:[
 [[['A','Gece, yastığının altında bir kâğıt buldun.',.2],['A','Kardeşinin el yazısıydı.',.3]],k=>({z:[1,1.2],ses:[['kâğıt','paper',-2]],kat:[RES('11')]})],
 [[['O','Abi, arkandaki adama güvenme.',.5]],k=>({z:[1.02,1.2],ses:[['abi','paper',-3],['güvenme','impact',0]],kat:[RES('12'),{d:1,key:k.n('abi','arkandaki','güvenme'),ciz:(g,[v])=>{g.save();g.translate(540,760);g.rotate(-.04);['Abi,','arkandaki adama','GÜVENME.'].slice(0,v).forEach((t,i)=>yaz(g,t,0,i*125-100,i==2?104:76,i==2?'#a81f1b':'#1c2340',{w:900}));g.restore()}}]})],
 [[['A','Yavaşça döndün.',.35],['A','Yaşlı adam, uyanıktı.',.9]],k=>({z:[1,1.34],ses:[['yaşlı','sting',0],['uyanıktı','impact',3]],sars:[[k.w('uyanıktı'),22]],par:[k.w('uyanıktı')],kat:[RES('13')]})],
+[[['D','İkinci bölüm için, takipte kalın.',.7]],k=>TAKIP(k,'13','2. BÖLÜM')],
 ]});
