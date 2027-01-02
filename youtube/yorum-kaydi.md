@@ -80,3 +80,5 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2027-01-01 13:20 · YT · yeni yorum yok · IG/TT: okunamadı (Windsor plan sınırı)
 - 2027-01-01 21:20 · YT · yeni yorum yok · IG/TT: okunamadı (Windsor plan sınırı)
 - 2027-01-02 09:20 · YT · yeni yorum yok · IG/TT: okunamadı (Windsor plan sınırı)
+- 2027-01-02 · CSE1QGwd8_0 · UgyntgosdKtHfhqjpC14AaABAg (@emirshain8726) · YT · "Yanlış bilgi güvende hissettiğin hızda sürmen en iyisi" · kanalın yanlış bilgi verdiğini söyleyen itiraz → cevaplanmadı, kanal sahibine bildirildi
+- 2027-01-02 13:20 · IG/TT: okunamadı (Windsor plan sınırı)
