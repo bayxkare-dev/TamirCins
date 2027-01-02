@@ -57,5 +57,6 @@ const B=(D)=>{const Z=window.ZAMAN,duz=s=>s.toLocaleLowerCase('tr').replace(/[.,
   (s.damga||[]).forEach(([a,x,y,b,c])=>damga(g,f,a,x,y??430,b||140,c||'#ff5a3a'));
   if(s.sec){const m=1+.03*Math.sin(f/7),a=s.sec[2];g.save();g.translate(0,1520);kart(g,287,0,470,190,s.sec[0],'yorumlara yaz',C.kor,ara(f,a,a+10)*m);kart(g,793,0,470,190,s.sec[1],'yorumlara yaz','#2b7fa3',ara(f,a+8,a+18)*m);g.restore()}
   yaz(g,D.ust,70,190,38,'#ffe9bd',{al:'left',w:800,kon:9});g.fillStyle='rgba(255,255,255,.18)';g.fillRect(70,226,300,6);g.fillStyle=C.amber;g.fillRect(70,226,300*f/SON,6);
+  if(D.gun){g.save();g.translate(930,196);sek(g,kut(-100,-38,200,76,18),'#ff8a1f',{d:0,tar:0,lw:7});yaz(g,'GÜN '+D.gun,0,2,42,'#0b0f14',{kon:0});g.restore()}
   const sn=f/30,A=OB.find((o,k)=>sn>=o[0].s-.04&&sn<(OB[k+1]?.[0].s??99)-.04&&sn<o[o.length-1].e+.35);if(A){g.font='900 84px Baslik';const T=A.map(w=>w.w.toLocaleUpperCase('tr').replace(/[.,:]$/,'')),bs=22,w=T.map(q=>g.measureText(q).width),tw=w.reduce((a,b)=>a+b+bs,-bs),k=Math.min(1,960/tw),q=ara(sn,A[0].s-.04,A[0].s+.1);g.save();g.translate(540,s.alt||(s.sec?1340:1300));g.scale(k*(.9+.1*geri(q)),k*(.9+.1*geri(q)));let x=-tw/2;T.forEach((t,m)=>{const on=sn>=A[m].s-.03&&sn<(A[m+1]?.s??99)-.03;yaz(g,t,x,0,84,on?(A[m].v!=='M5'?'#ff9d6b':C.amber):'#fff',{al:'left',kon:20});x+=w[m]+bs});g.restore()}
  }};

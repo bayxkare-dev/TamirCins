@@ -3,7 +3,7 @@ import json,wave,sys,subprocess,numpy as np
 from supertonic import TTS
 B,O=sys.argv[1:3]
 js="global.window={};global.B=d=>console.log(JSON.stringify(d.s.flatMap(([l],i)=>l.map(x=>[i,...x]))));(0,eval)(require('fs').readFileSync(process.argv[1]+'/bolum.js','utf8'))"
-L=json.loads(subprocess.check_output(['node','-e',js,B])); SES={'A':'M5','K':'F1','N':'F2'}
+L=json.loads(subprocess.check_output(['node','-e',js,B])); SES={'A':'M5','K':'F1','N':'F2','R':'M1','H':'M3','O':'M2','V':'M4'}
 t=TTS(auto_download=True); sty={v:t.get_voice_style(voice_name=v) for v in{SES[x[1]] for x in L}}
 out=[];T=[];pos=0;sr=t.sample_rate if hasattr(t,'sample_rate') else 44100
 for sc,h,m,b in L:
