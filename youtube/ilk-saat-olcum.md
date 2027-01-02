@@ -38,3 +38,4 @@ Bu yüzden başarı ölçütü: 3. gün izlenmesi 1.000'i açıkça geçen tarz 
 - 62 (çizgi film, benzin kokusu, N_HsoNHExb4): 3. saat 736 izlenme, 11 beğeni, 0 yorum (API, 15:05). Karşılaştırma: 61 702, 60 720.
 - 1 Ocak 15:45 toplam (API): 59 gerçek görüntü 1.111 izlenme/12 beğeni (~48 sa), 57 çizgi 1.062/9 (~50 sa), 58 3D 685/12 (~44 sa), 60 çizgi 1.138/15 (~28 sa), 61 çizgi 1.107/8 (~20 sa). Gerçek görüntü (59) 48 saatte çizgi filmle aynı düzeyde ama 60/61 aynı toplama çok daha kısa sürede ulaştı → çizgi film kararı sürüyor; 3D geride.
 - 63 (çizgi film, hız göstergesi, CSE1QGwd8_0): 3. saat 755 izlenme, 13 beğeni, 0 yorum (API, 22:35). Karşılaştırma: 62 736, 61 702.
+- 64 (çizgi film, far zayıf, 2mqBoTRaEEE; ilk abone nedeni cümlesi + CTA yazısı): 3. saat 8 izlenme, 0 beğeni, 0 yorum (API, 15:05). Karşılaştırma: 63 755, 62 736.
