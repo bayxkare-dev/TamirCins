@@ -79,3 +79,4 @@ Instagram: takip 2026-12-04 başladı; o tarihte hiç yorum yoktu. Kayıt satır
 - 2027-01-01 09:20 · IG/TT · okunamadı (Windsor okumaları ücretsiz plan hesap sınırı yüzünden duruyor; plan/ödeme kullanıcının işi)
 - 2027-01-01 13:20 · YT · yeni yorum yok · IG/TT: okunamadı (Windsor plan sınırı)
 - 2027-01-01 21:20 · YT · yeni yorum yok · IG/TT: okunamadı (Windsor plan sınırı)
+- 2027-01-02 09:20 · YT · yeni yorum yok · IG/TT: okunamadı (Windsor plan sınırı)
